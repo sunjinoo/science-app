@@ -1,13 +1,17 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
+importScripts('./assets/version.js');
 const PREFIX = 'sci-app-';
-const CACHE = PREFIX + 'v3';   /* كل مرة تنشر تعديل غيّر الرقم ده، عشان التحديث يوصل */
+const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
+/* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
+const BUILD_STAMP = 'v6';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
   './assets/app.css',
+  './assets/version.js',
   './assets/app.js',
   './lessons/manifest.json',
   './lessons/search.json',

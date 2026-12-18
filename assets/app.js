@@ -2,7 +2,13 @@
 (function () {
   'use strict';
 
-  var CACHE_NAME = 'sci-app-v5';   /* لازم يطابق CACHE في sw.js */
+  /* رقم الكاش مصدره assets/version.js؛ ممنوع تكتب رقم هنا. */
+  var CACHE_NAME = self.SCI_CACHE_VERSION;
+
+  function cacheOpen() {
+    if (!CACHE_NAME) return Promise.reject(new Error('cache version missing'));
+    return caches.open(CACHE_NAME);
+  }
   var STORE_KEY = 'sci.progress.v1';
   var THEME_KEY = 'sci.theme';
   var PASS_DEFAULT = 7;
@@ -234,7 +240,7 @@
     /* بنسحب الملف كامل مرة واحدة عشان الـservice worker يخزنه، فيشتغل من غير نت
        حتى لو المتصفح مسح الكاش العادي بتاعه. درس واحد بس اللي بيتحمّل كده. */
     if (navigator.onLine && window.caches) {
-      caches.open(CACHE_NAME).then(function (cache) {
+      cacheOpen().then(function (cache) {
         return cache.match(src).then(function (hit) {
           if (!hit) return cache.add(src);
         });
@@ -854,7 +860,7 @@
       var files = ['./index.html', './assets/app.css', './assets/app.js', './lessons/manifest.json'];
       state.manifest.lessons.forEach(function (l) { files.push('./' + l.file); });
       state.manifest.lessons.forEach(function (l) { if (l.audio) files.push('./' + l.audio); });
-      caches.open(CACHE_NAME).then(function (cache) {
+      cacheOpen().then(function (cache) {
         var done = 0, failed = 0;
         return Promise.all(files.map(function (f) {
           return cache.add(f).then(function () { done++; }, function () { failed++; });
