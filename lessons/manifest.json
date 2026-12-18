@@ -2,7 +2,7 @@
  "app": {
   "name": "علوم",
   "tagline": "شرح صوتي، أمثلة محلولة، وامتحان بعد كل درس",
-  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع وخامس ابتدائي"
+  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع وخامس وسادس ابتدائي"
  },
  "branches": [
   {
@@ -289,6 +289,138 @@
     {
      "title": "إلى أين يذهب الماء؟",
      "lesson": "g5-28"
+    }
+   ]
+  },
+  {
+   "id": "g6-t1",
+   "grade": "g6",
+   "stage": "g",
+   "name": "الفصل الدراسي الأول",
+   "blurb": "٢٣ درسًا في ترتيب كتاب الوزارة نفسه، ١٠ فصول",
+   "icon": "flask",
+   "curriculum": [
+    {
+     "heading": "الفصل ١: شروط الاحتراق"
+    },
+    {
+     "title": "الهواء واشتعال الأشياء",
+     "lesson": "g6-01"
+    },
+    {
+     "title": "دور الأكسجين",
+     "lesson": "g6-02"
+    },
+    {
+     "title": "الهواء بعد الاحتراق",
+     "lesson": "g6-03"
+    },
+    {
+     "heading": "الفصل ٢: التنفس"
+    },
+    {
+     "title": "كيف يحدث التنفس؟",
+     "lesson": "g6-04"
+    },
+    {
+     "title": "كيف تعمل الرئتان؟",
+     "lesson": "g6-05"
+    },
+    {
+     "heading": "الفصل ٣: الهضم"
+    },
+    {
+     "title": "أين يذهب الطعام؟",
+     "lesson": "g6-06"
+    },
+    {
+     "title": "وظيفة اللعاب",
+     "lesson": "g6-07"
+    },
+    {
+     "title": "كيف يتم الامتصاص؟",
+     "lesson": "g6-08"
+    },
+    {
+     "heading": "الفصل ٤: الدورة الدموية والإخراج"
+    },
+    {
+     "title": "الدورة الدموية وضربات القلب",
+     "lesson": "g6-09"
+    },
+    {
+     "title": "الكليتان والتخلص من الفضلات",
+     "lesson": "g6-10"
+    },
+    {
+     "title": "أعضاء الجسم وتكامل عملها",
+     "lesson": "g6-11"
+    },
+    {
+     "heading": "الفصل ٥: البناء الضوئي"
+    },
+    {
+     "title": "البناء الضوئي والنشا",
+     "lesson": "g6-12"
+    },
+    {
+     "title": "تبادل الغازات",
+     "lesson": "g6-13"
+    },
+    {
+     "heading": "الفصل ٦: انتقال الماء في النبات"
+    },
+    {
+     "title": "النتح",
+     "lesson": "g6-14"
+    },
+    {
+     "title": "مسار الماء في النبات",
+     "lesson": "g6-15"
+    },
+    {
+     "heading": "الفصل ٧: السلسلة الغذائية"
+    },
+    {
+     "title": "السلسلة الغذائية",
+     "lesson": "g6-16"
+    },
+    {
+     "title": "دور الهواء والماء",
+     "lesson": "g6-17"
+    },
+    {
+     "heading": "الفصل ٨: السلاسل الغذائية في مصر"
+    },
+    {
+     "title": "الأنظمة البيئية في مصر",
+     "lesson": "g6-18"
+    },
+    {
+     "title": "مستويات السلسلة الغذائية",
+     "lesson": "g6-19"
+    },
+    {
+     "heading": "الفصل ٩: خصائص المحاليل"
+    },
+    {
+     "title": "تصنيف المحاليل",
+     "lesson": "g6-20"
+    },
+    {
+     "title": "ما الذي يذوب في المحاليل؟",
+     "lesson": "g6-21"
+    },
+    {
+     "heading": "الفصل ١٠: تفاعل المحاليل مع الفلزات"
+    },
+    {
+     "title": "المحاليل المائية والفلزات",
+     "lesson": "g6-22"
+    },
+    {
+     "title": "ماذا يتبقى بعد التبخير؟",
+     "lesson": "g6-23"
     }
    ]
   }
@@ -1049,6 +1181,328 @@
    "pass": 7,
    "file": "lessons/g5-28.json",
    "audio": "audio/g5-28.mp3"
+  },
+  {
+   "id": "g6-01",
+   "branch": "g6-t1",
+   "order": 1,
+   "title": "الهواء واشتعال الأشياء",
+   "subtitle": "ليه الشمعة بتنطفي لما نغطيها؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-01.json",
+   "audio": "audio/g6-01.mp3"
+  },
+  {
+   "id": "g6-02",
+   "branch": "g6-t1",
+   "order": 2,
+   "title": "دور الأكسجين",
+   "subtitle": "مين الغاز اللي بيساعد على الاحتراق؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-02.json",
+   "audio": "audio/g6-02.mp3"
+  },
+  {
+   "id": "g6-03",
+   "branch": "g6-t1",
+   "order": 3,
+   "title": "الهواء بعد الاحتراق",
+   "subtitle": "إيه اللي بيتغير في الهواء لما حاجة تحترق؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-03.json",
+   "audio": "audio/g6-03.mp3"
+  },
+  {
+   "id": "g6-04",
+   "branch": "g6-t1",
+   "order": 4,
+   "title": "كيف يحدث التنفس؟",
+   "subtitle": "إيه اللي بيحصل لما بنشهق ونزفر؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-04.json",
+   "audio": "audio/g6-04.mp3"
+  },
+  {
+   "id": "g6-05",
+   "branch": "g6-t1",
+   "order": 5,
+   "title": "كيف تعمل الرئتان؟",
+   "subtitle": "رحلة الهواء جوه الجسم",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-05.json",
+   "audio": "audio/g6-05.mp3"
+  },
+  {
+   "id": "g6-06",
+   "branch": "g6-t1",
+   "order": 6,
+   "title": "أين يذهب الطعام؟",
+   "subtitle": "رحلة الطعام جوه الجسم",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-06.json",
+   "audio": "audio/g6-06.mp3"
+  },
+  {
+   "id": "g6-07",
+   "branch": "g6-t1",
+   "order": 7,
+   "title": "وظيفة اللعاب",
+   "subtitle": "ليه الخبز بيبقى حلو لما نمضغه؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-07.json",
+   "audio": "audio/g6-07.mp3"
+  },
+  {
+   "id": "g6-08",
+   "branch": "g6-t1",
+   "order": 8,
+   "title": "كيف يتم الامتصاص؟",
+   "subtitle": "الخملات والكبد",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-08.json",
+   "audio": "audio/g6-08.mp3"
+  },
+  {
+   "id": "g6-09",
+   "branch": "g6-t1",
+   "order": 9,
+   "title": "الدورة الدموية وضربات القلب",
+   "subtitle": "القلب هو المضخة اللي بتوصّل الدم لكل حتة في جسمك",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-09.json",
+   "audio": "audio/g6-09.mp3"
+  },
+  {
+   "id": "g6-10",
+   "branch": "g6-t1",
+   "order": 10,
+   "title": "الكليتان والتخلص من الفضلات",
+   "subtitle": "مين اللي بينضّف الدم من الفضلات؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-10.json",
+   "audio": "audio/g6-10.mp3"
+  },
+  {
+   "id": "g6-11",
+   "branch": "g6-t1",
+   "order": 11,
+   "title": "أعضاء الجسم وتكامل عملها",
+   "subtitle": "كل عضو في مكانه، وكلهم شغالين مع بعض",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-11.json",
+   "audio": "audio/g6-11.mp3"
+  },
+  {
+   "id": "g6-12",
+   "branch": "g6-t1",
+   "order": 12,
+   "title": "البناء الضوئي والنشا",
+   "subtitle": "إزاي نثبت إن الورقة صنعت نشا؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-12.json",
+   "audio": "audio/g6-12.mp3"
+  },
+  {
+   "id": "g6-13",
+   "branch": "g6-t1",
+   "order": 13,
+   "title": "تبادل الغازات",
+   "subtitle": "النبات بياخد ويدي مع الهواء إيه؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-13.json",
+   "audio": "audio/g6-13.mp3"
+  },
+  {
+   "id": "g6-14",
+   "branch": "g6-t1",
+   "order": 14,
+   "title": "النتح",
+   "subtitle": "الماء اللي بيخرج من الورقة في صورة بخار",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-14.json",
+   "audio": "audio/g6-14.mp3"
+  },
+  {
+   "id": "g6-15",
+   "branch": "g6-t1",
+   "order": 15,
+   "title": "مسار الماء في النبات",
+   "subtitle": "من الجذور للسيقان للأوراق",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-15.json",
+   "audio": "audio/g6-15.mp3"
+  },
+  {
+   "id": "g6-16",
+   "branch": "g6-t1",
+   "order": 16,
+   "title": "السلسلة الغذائية",
+   "subtitle": "مين بياكل مين؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-16.json",
+   "audio": "audio/g6-16.mp3"
+  },
+  {
+   "id": "g6-17",
+   "branch": "g6-t1",
+   "order": 17,
+   "title": "دور الهواء والماء",
+   "subtitle": "إزاي الكائنات الحية مرتبطة بالهواء والماء؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-17.json",
+   "audio": "audio/g6-17.mp3"
+  },
+  {
+   "id": "g6-18",
+   "branch": "g6-t1",
+   "order": 18,
+   "title": "الأنظمة البيئية في مصر",
+   "subtitle": "نهر النيل والصحراء",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-18.json",
+   "audio": "audio/g6-18.mp3"
+  },
+  {
+   "id": "g6-19",
+   "branch": "g6-t1",
+   "order": 19,
+   "title": "مستويات السلسلة الغذائية",
+   "subtitle": "منتج ومستهلك أول وتاني وتالت",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-19.json",
+   "audio": "audio/g6-19.mp3"
+  },
+  {
+   "id": "g6-20",
+   "branch": "g6-t1",
+   "order": 20,
+   "title": "تصنيف المحاليل",
+   "subtitle": "حمضية ومتعدلة وقلوية",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-20.json",
+   "audio": "audio/g6-20.mp3"
+  },
+  {
+   "id": "g6-21",
+   "branch": "g6-t1",
+   "order": 21,
+   "title": "ما الذي يذوب في المحاليل؟",
+   "subtitle": "تبخير المحلول يكشف الذائب",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-21.json",
+   "audio": "audio/g6-21.mp3"
+  },
+  {
+   "id": "g6-22",
+   "branch": "g6-t1",
+   "order": 22,
+   "title": "المحاليل المائية والفلزات",
+   "subtitle": "إيه اللي بيحصل لما حمض يقابل فلز؟",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-22.json",
+   "audio": "audio/g6-22.mp3"
+  },
+  {
+   "id": "g6-23",
+   "branch": "g6-t1",
+   "order": 23,
+   "title": "ماذا يتبقى بعد التبخير؟",
+   "subtitle": "المادة الجديدة",
+   "level": "السادس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g6-23.json",
+   "audio": "audio/g6-23.mp3"
   }
  ],
  "grades": [
@@ -1064,6 +1518,13 @@
    "name": "الخامس الابتدائي",
    "tracks": [
     "g5-t1"
+   ]
+  },
+  {
+   "id": "g6",
+   "name": "السادس الابتدائي",
+   "tracks": [
+    "g6-t1"
    ]
   }
  ]
