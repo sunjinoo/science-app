@@ -1,0 +1,522 @@
+{
+ "app": {
+  "name": "علوم",
+  "tagline": "شرح صوتي، أمثلة محلولة، وامتحان بعد كل درس",
+  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع ابتدائي"
+ },
+ "branches": [
+  {
+   "id": "g4-t1",
+   "grade": "g4",
+   "stage": "g",
+   "name": "الفصل الدراسي الأول",
+   "blurb": "٢٦ درسًا في ترتيب كتاب الوزارة نفسه، ٨ فصول",
+   "icon": "flask",
+   "curriculum": [
+    {
+     "heading": "الفصل ١: الطبيعة من حولنا"
+    },
+    {
+     "title": "لنبحث عن الكائنات الحية",
+     "lesson": "g4-01"
+    },
+    {
+     "title": "كيف نلاحظ؟",
+     "lesson": "g4-02"
+    },
+    {
+     "title": "ألوان وأشكال الكائنات الحية",
+     "lesson": "g4-03"
+    },
+    {
+     "title": "أماكن مختلفة كائنات حية مختلفة",
+     "lesson": "g4-04"
+    },
+    {
+     "title": "الكائنات الحية الصحراوية",
+     "lesson": "g4-05"
+    },
+    {
+     "heading": "الفصل ٢: كيف تنمو الحشرات؟"
+    },
+    {
+     "title": "البيض واليرقات",
+     "lesson": "g4-06"
+    },
+    {
+     "title": "الشرنقة والحشرات البالغة",
+     "lesson": "g4-07"
+    },
+    {
+     "title": "تركيب جسم الحشرات البالغة",
+     "lesson": "g4-08"
+    },
+    {
+     "heading": "الفصل ٣: كيف تنمو النباتات؟"
+    },
+    {
+     "title": "زراعة البذور",
+     "lesson": "g4-09"
+    },
+    {
+     "title": "بعد الإنبات",
+     "lesson": "g4-10"
+    },
+    {
+     "title": "الأزهار والثمار",
+     "lesson": "g4-11"
+    },
+    {
+     "title": "أجزاء النبات",
+     "lesson": "g4-12"
+    },
+    {
+     "heading": "الفصل ٤: خصائص الضوء"
+    },
+    {
+     "title": "كيف ينتقل ضوء الشمس؟",
+     "lesson": "g4-13"
+    },
+    {
+     "title": "تجميع الضوء",
+     "lesson": "g4-14"
+    },
+    {
+     "title": "الظلال والشمس (١)",
+     "lesson": "g4-15"
+    },
+    {
+     "title": "الظلال والشمس (٢)",
+     "lesson": "g4-16"
+    },
+    {
+     "title": "الشمس والظل",
+     "lesson": "g4-17"
+    },
+    {
+     "heading": "الفصل ٥: خصائص الصوت"
+    },
+    {
+     "title": "كيف ينتج الصوت؟",
+     "lesson": "g4-18"
+    },
+    {
+     "title": "شدة الصوت والاهتزاز",
+     "lesson": "g4-19"
+    },
+    {
+     "title": "كيف ينتقل الصوت؟",
+     "lesson": "g4-20"
+    },
+    {
+     "heading": "الفصل ٦: قوة الرياح"
+    },
+    {
+     "title": "السيارات التي تعمل بقوة الرياح",
+     "lesson": "g4-21"
+    },
+    {
+     "title": "حجم الشراع",
+     "lesson": "g4-22"
+    },
+    {
+     "heading": "الفصل ٧: قوة المطاط"
+    },
+    {
+     "title": "السيارات التي تعمل بقوة المطاط",
+     "lesson": "g4-23"
+    },
+    {
+     "title": "قوة الأشرطة المطاطية",
+     "lesson": "g4-24"
+    },
+    {
+     "heading": "الفصل ٨: التربة والماء والحياة في مصر"
+    },
+    {
+     "title": "العلاقة بين اليابسة والماء",
+     "lesson": "g4-25"
+    },
+    {
+     "title": "نقل التماثيل الحجرية الضخمة",
+     "lesson": "g4-26"
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "g4-01",
+   "branch": "g4-t1",
+   "order": 1,
+   "title": "لنبحث عن الكائنات الحية",
+   "subtitle": "فين بنلاقي الكائنات الحية؟",
+   "level": "الرابع الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-01.json",
+   "audio": "audio/g4-01.mp3"
+  },
+  {
+   "id": "g4-02",
+   "branch": "g4-t1",
+   "order": 2,
+   "title": "كيف نلاحظ؟",
+   "subtitle": "العدسة المكبرة وبطاقة التسجيل",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-02.json",
+   "audio": "audio/g4-02.mp3"
+  },
+  {
+   "id": "g4-03",
+   "branch": "g4-t1",
+   "order": 3,
+   "title": "ألوان وأشكال الكائنات الحية",
+   "subtitle": "بنصنّف عشان نفهم",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-03.json",
+   "audio": "audio/g4-03.mp3"
+  },
+  {
+   "id": "g4-04",
+   "branch": "g4-t1",
+   "order": 4,
+   "title": "أماكن مختلفة كائنات حية مختلفة",
+   "subtitle": "الموطن والتكيف",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-04.json",
+   "audio": "audio/g4-04.mp3"
+  },
+  {
+   "id": "g4-05",
+   "branch": "g4-t1",
+   "order": 5,
+   "title": "الكائنات الحية الصحراوية",
+   "subtitle": "إزاي بتعيش في الحرارة والجفاف؟",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-05.json",
+   "audio": "audio/g4-05.mp3"
+  },
+  {
+   "id": "g4-06",
+   "branch": "g4-t1",
+   "order": 6,
+   "title": "البيض واليرقات",
+   "subtitle": "أول مراحل حياة الحشرات",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-06.json",
+   "audio": "audio/g4-06.mp3"
+  },
+  {
+   "id": "g4-07",
+   "branch": "g4-t1",
+   "order": 7,
+   "title": "الشرنقة والحشرات البالغة",
+   "subtitle": "من يرقة لحشرة كاملة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-07.json",
+   "audio": "audio/g4-07.mp3"
+  },
+  {
+   "id": "g4-08",
+   "branch": "g4-t1",
+   "order": 8,
+   "title": "تركيب جسم الحشرات البالغة",
+   "subtitle": "الرأس والصدر والبطن",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-08.json",
+   "audio": "audio/g4-08.mp3"
+  },
+  {
+   "id": "g4-09",
+   "branch": "g4-t1",
+   "order": 9,
+   "title": "زراعة البذور",
+   "subtitle": "من بذرة لنبتة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-09.json",
+   "audio": "audio/g4-09.mp3"
+  },
+  {
+   "id": "g4-10",
+   "branch": "g4-t1",
+   "order": 10,
+   "title": "بعد الإنبات",
+   "subtitle": "الأوراق البذرية والأوراق الحقيقية",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-10.json",
+   "audio": "audio/g4-10.mp3"
+  },
+  {
+   "id": "g4-11",
+   "branch": "g4-t1",
+   "order": 11,
+   "title": "الأزهار والثمار",
+   "subtitle": "دورة حياة النبات من جيل لجيل",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-11.json",
+   "audio": "audio/g4-11.mp3"
+  },
+  {
+   "id": "g4-12",
+   "branch": "g4-t1",
+   "order": 12,
+   "title": "أجزاء النبات",
+   "subtitle": "الجذر والساق والورقة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-12.json",
+   "audio": "audio/g4-12.mp3"
+  },
+  {
+   "id": "g4-13",
+   "branch": "g4-t1",
+   "order": 13,
+   "title": "كيف ينتقل ضوء الشمس؟",
+   "subtitle": "الانعكاس والخطوط المستقيمة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-13.json",
+   "audio": "audio/g4-13.mp3"
+  },
+  {
+   "id": "g4-14",
+   "branch": "g4-t1",
+   "order": 14,
+   "title": "تجميع الضوء",
+   "subtitle": "العدسة المكبرة والنقطة الساخنة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-14.json",
+   "audio": "audio/g4-14.mp3"
+  },
+  {
+   "id": "g4-15",
+   "branch": "g4-t1",
+   "order": 15,
+   "title": "الظلال والشمس (١)",
+   "subtitle": "اتجاه الظل",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-15.json",
+   "audio": "audio/g4-15.mp3"
+  },
+  {
+   "id": "g4-16",
+   "branch": "g4-t1",
+   "order": 16,
+   "title": "الظلال والشمس (٢)",
+   "subtitle": "الساعة الشمسية وطول الظل",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-16.json",
+   "audio": "audio/g4-16.mp3"
+  },
+  {
+   "id": "g4-17",
+   "branch": "g4-t1",
+   "order": 17,
+   "title": "الشمس والظل",
+   "subtitle": "الأرض المشمسة والأرض الظليلة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-17.json",
+   "audio": "audio/g4-17.mp3"
+  },
+  {
+   "id": "g4-18",
+   "branch": "g4-t1",
+   "order": 18,
+   "title": "كيف ينتج الصوت؟",
+   "subtitle": "الاهتزاز أصل كل صوت",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-18.json",
+   "audio": "audio/g4-18.mp3"
+  },
+  {
+   "id": "g4-19",
+   "branch": "g4-t1",
+   "order": 19,
+   "title": "شدة الصوت والاهتزاز",
+   "subtitle": "صوت عالي وصوت واطي",
+   "level": "الرابع الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-19.json",
+   "audio": "audio/g4-19.mp3"
+  },
+  {
+   "id": "g4-20",
+   "branch": "g4-t1",
+   "order": 20,
+   "title": "كيف ينتقل الصوت؟",
+   "subtitle": "الأجسام الصلبة وهاتف الخيط",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-20.json",
+   "audio": "audio/g4-20.mp3"
+  },
+  {
+   "id": "g4-21",
+   "branch": "g4-t1",
+   "order": 21,
+   "title": "السيارات التي تعمل بقوة الرياح",
+   "subtitle": "القوة بتغيّر الحركة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-21.json",
+   "audio": "audio/g4-21.mp3"
+  },
+  {
+   "id": "g4-22",
+   "branch": "g4-t1",
+   "order": 22,
+   "title": "حجم الشراع",
+   "subtitle": "مساحة أكبر = قوة أكبر",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-22.json",
+   "audio": "audio/g4-22.mp3"
+  },
+  {
+   "id": "g4-23",
+   "branch": "g4-t1",
+   "order": 23,
+   "title": "السيارات التي تعمل بقوة المطاط",
+   "subtitle": "الشريط المطاطي كقوة دافعة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-23.json",
+   "audio": "audio/g4-23.mp3"
+  },
+  {
+   "id": "g4-24",
+   "branch": "g4-t1",
+   "order": 24,
+   "title": "قوة الأشرطة المطاطية",
+   "subtitle": "شد أكبر وأشرطة أكتر",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-24.json",
+   "audio": "audio/g4-24.mp3"
+  },
+  {
+   "id": "g4-25",
+   "branch": "g4-t1",
+   "order": 25,
+   "title": "العلاقة بين اليابسة والماء",
+   "subtitle": "الرمل والطمي وتسرب الماء",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-25.json",
+   "audio": "audio/g4-25.mp3"
+  },
+  {
+   "id": "g4-26",
+   "branch": "g4-t1",
+   "order": 26,
+   "title": "نقل التماثيل الحجرية الضخمة",
+   "subtitle": "تجميع القوى وتسهيل الحركة",
+   "level": "الرابع الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g4-26.json",
+   "audio": "audio/g4-26.mp3"
+  }
+ ],
+ "grades": [
+  {
+   "id": "g4",
+   "name": "الرابع الابتدائي",
+   "tracks": [
+    "g4-t1"
+   ]
+  }
+ ]
+}
