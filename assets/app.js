@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var CACHE_NAME = 'sci-app-v2';   /* لازم يطابق CACHE في sw.js */
+  var CACHE_NAME = 'sci-app-v3';   /* لازم يطابق CACHE في sw.js */
   var STORE_KEY = 'sci.progress.v1';
   var THEME_KEY = 'sci.theme';
   var PASS_DEFAULT = 7;
