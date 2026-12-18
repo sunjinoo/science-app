@@ -109,6 +109,8 @@ self.addEventListener('fetch', (event) => {
       const res = await fetch(new Request(url.href, { cache: 'no-store' }));
       if (res.status === 200) {
         try { await cache.put(url.href, res.clone()); } catch (e) {}
+        /* لو الطلب كان بيطلب جزء، بنرد عليه من النسخة الكاملة اللي لسه خزناها */
+        if (media && req.headers.get('range')) return serveFromCache(req, res.clone());
       }
       return res;
     } catch (e) {
