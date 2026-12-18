@@ -1,4 +1,7 @@
-const CACHE = 'science-app-v1';
+/* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
+   على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
+const PREFIX = 'sci-app-';
+const CACHE = PREFIX + 'v2';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
@@ -12,7 +15,8 @@ const SHELL = [
   './manifest.webmanifest'
 ];
 
-/* الدروس كلها بتتحفظ أوتوماتيك من المانيفست، فمش محتاج تضيف حاجة هنا. */
+/* الدروس كلها بتتحفظ أوتوماتيك من المانيفست، فمش محتاج تضيف حاجة هنا.
+   الصوت مش بيتحفظ هنا: بيتحفظ أول ما الدرس يتفتح، أو من زرار «حمّل كل الدروس». */
 async function precache() {
   const cache = await caches.open(CACHE);
   await cache.addAll(SHELL);
@@ -33,13 +37,51 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(
+        keys
+          .filter((k) => (k.indexOf(PREFIX) === 0 || k === 'science-app-v1') && k !== CACHE) /* كاشاتنا القديمة بس */
+          .map((k) => caches.delete(k))
+      ))
       .then(() => self.clients.claim())
   );
 });
 
-function cacheKey(url) {
-  return new Request(url, { method: 'GET' });
+function isMedia(url) {
+  return /\.(mp3|wav|m4a|ogg)$/i.test(url.pathname);
+}
+
+/* الصوت بيتطلب بـRange، ورد الـ206 مش بينفع يتخزن. فبنخزن الملف كامل،
+   وبنقطّع الرد بنفسنا لما الطلب بيطلب جزء. */
+async function serveFromCache(req, cached) {
+  const buf = await cached.clone().arrayBuffer();
+  const type = cached.headers.get('content-type') || 'audio/mpeg';
+  const total = buf.byteLength;
+  const range = req.headers.get('range');
+  if (!range) {
+    return new Response(buf, {
+      status: 200,
+      headers: { 'Content-Type': type, 'Content-Length': String(total), 'Accept-Ranges': 'bytes' }
+    });
+  }
+  const m = /bytes=(\d*)-(\d*)/.exec(range);
+  let start = m && m[1] ? parseInt(m[1], 10) : 0;
+  let end = m && m[2] ? parseInt(m[2], 10) : total - 1;
+  if (!isFinite(start) || start < 0) start = 0;
+  if (!isFinite(end) || end >= total) end = total - 1;
+  if (start > end) {
+    return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + total } });
+  }
+  const slice = buf.slice(start, end + 1);
+  return new Response(slice, {
+    status: 206,
+    statusText: 'Partial Content',
+    headers: {
+      'Content-Type': type,
+      'Content-Length': String(slice.byteLength),
+      'Content-Range': 'bytes ' + start + '-' + end + '/' + total,
+      'Accept-Ranges': 'bytes'
+    }
+  });
 }
 
 self.addEventListener('fetch', (event) => {
@@ -55,22 +97,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  const isMedia = /\.(mp3|wav|m4a|ogg)$/i.test(url.pathname);
+  const media = isMedia(url);
 
-  event.respondWith(
-    caches.match(cacheKey(url.href), { ignoreVary: true }).then((hit) => {
-      if (hit) return hit;
-      return fetch(req).then((res) => {
-        /* بنحفظ الردود الكاملة بس: ردود الـ206 بتاعة الصوت مبتنفعش تتحفظ. */
-        if (res.status === 200) {
-          const copy = res.clone();
-          caches.open(CACHE).then((cache) => cache.put(cacheKey(url.href), copy)).catch(() => {});
-        }
-        return res;
-      }).catch(() => {
-        if (isMedia) return new Response('', { status: 504 });
-        throw new Error('offline');
-      });
-    })
-  );
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    const hit = await cache.match(url.href, { ignoreVary: true });
+    if (hit) return media ? serveFromCache(req, hit) : hit;
+
+    try {
+      /* بنسحب الملف كامل (من غير Range) عشان ينفع يتخزن. */
+      const res = await fetch(new Request(url.href, { cache: 'no-store' }));
+      if (res.status === 200) {
+        try { await cache.put(url.href, res.clone()); } catch (e) {}
+      }
+      return res;
+    } catch (e) {
+      if (media) return new Response('', { status: 504, statusText: 'Offline' });
+      throw new Error('offline');
+    }
+  })());
 });

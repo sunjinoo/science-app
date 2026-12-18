@@ -2,6 +2,7 @@
 (function () {
   'use strict';
 
+  var CACHE_NAME = 'sci-app-v2';   /* لازم يطابق CACHE في sw.js */
   var STORE_KEY = 'sci.progress.v1';
   var THEME_KEY = 'sci.theme';
   var PASS_DEFAULT = 7;
@@ -233,7 +234,7 @@
     /* بنسحب الملف كامل مرة واحدة عشان الـservice worker يخزنه، فيشتغل من غير نت
        حتى لو المتصفح مسح الكاش العادي بتاعه. درس واحد بس اللي بيتحمّل كده. */
     if (navigator.onLine && window.caches) {
-      caches.open('science-app-v1').then(function (cache) {
+      caches.open(CACHE_NAME).then(function (cache) {
         return cache.match(src).then(function (hit) {
           if (!hit) return cache.add(src);
         });
@@ -258,7 +259,7 @@
     playBtn.addEventListener('click', function () {
       if (audio.paused) {
         var p = audio.play();
-        if (p && p.catch) p.catch(function () { showNote('الصوت مش راضي يشتغل. جرّب تضغط تاني.'); });
+        if (p && p.catch) p.catch(function () { showNote(navigator.onLine === false ? audioProblemNote() : 'الصوت مش راضي يشتغل. جرّب تضغط تاني.'); });
       } else {
         audio.pause();
       }
@@ -274,8 +275,15 @@
     });
     audio.addEventListener('timeupdate', paint);
     audio.addEventListener('loadedmetadata', function () { paint(); if (note) note.hidden = true; });
+    function audioProblemNote() {
+      if (navigator.onLine === false) {
+        return 'الصوت مش محمّل على الجهاز، فمش هيشتغل من غير نت. وصّل النت وشغّله مرة، أو اضغط «حمّل كل الدروس» في الإعدادات.';
+      }
+      return 'الشرح الصوتي مش متاح دلوقتي. النص موجود تحت زي ما هو.';
+    }
+
     audio.addEventListener('error', function () {
-      showNote('الشرح الصوتي مش متاح دلوقتي. النص موجود تحت زي ما هو.');
+      showNote(audioProblemNote());
       playBtn.disabled = true;
       playBtn.style.opacity = '0.5';
     });
@@ -846,7 +854,7 @@
       var files = ['./index.html', './assets/app.css', './assets/app.js', './lessons/manifest.json'];
       state.manifest.lessons.forEach(function (l) { files.push('./' + l.file); });
       state.manifest.lessons.forEach(function (l) { if (l.audio) files.push('./' + l.audio); });
-      caches.open('science-app-v1').then(function (cache) {
+      caches.open(CACHE_NAME).then(function (cache) {
         var done = 0, failed = 0;
         return Promise.all(files.map(function (f) {
           return cache.add(f).then(function () { done++; }, function () { failed++; });
