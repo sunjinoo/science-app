@@ -2,7 +2,7 @@
  "app": {
   "name": "علوم",
   "tagline": "شرح صوتي، أمثلة محلولة، وامتحان بعد كل درس",
-  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع وخامس وسادس ابتدائي"
+  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع وخامس وسادس ابتدائي وأولى إعدادي"
  },
  "branches": [
   {
@@ -421,6 +421,76 @@
     {
      "title": "ماذا يتبقى بعد التبخير؟",
      "lesson": "g6-23"
+    }
+   ]
+  },
+  {
+   "id": "p1-t1",
+   "grade": "m1",
+   "stage": "m",
+   "name": "الفصل الدراسي الأول",
+   "blurb": "١٢ درسًا في ترتيب كتاب الوزارة نفسه، ٤ وحدات",
+   "icon": "flask",
+   "curriculum": [
+    {
+     "heading": "الوحدة ١: المادة"
+    },
+    {
+     "title": "تركيب الذرة",
+     "lesson": "p1-01"
+    },
+    {
+     "title": "الجدول الدوري لتصنيف العناصر",
+     "lesson": "p1-02"
+    },
+    {
+     "title": "المادة وخصائصها",
+     "lesson": "p1-03"
+    },
+    {
+     "title": "الروابط الكيميائية",
+     "lesson": "p1-04"
+    },
+    {
+     "heading": "الوحدة ٢: مجالات القوى"
+    },
+    {
+     "title": "القوى الكهربية",
+     "lesson": "p1-05"
+    },
+    {
+     "title": "القوى المغناطيسية",
+     "lesson": "p1-06"
+    },
+    {
+     "title": "قوى الجاذبية",
+     "lesson": "p1-07"
+    },
+    {
+     "heading": "الوحدة ٣: الكائنات الحية تركيبها وعملياتها"
+    },
+    {
+     "title": "الخلايا والحياة",
+     "lesson": "p1-08"
+    },
+    {
+     "title": "الصفات العامة للكائنات الحية",
+     "lesson": "p1-09"
+    },
+    {
+     "title": "الميكروبات",
+     "lesson": "p1-10"
+    },
+    {
+     "heading": "الوحدة ٤: نظام (الأرض-الشمس-القمر)"
+    },
+    {
+     "title": "الأرض والنظام الشمسي",
+     "lesson": "p1-11"
+    },
+    {
+     "title": "خسوف القمر",
+     "lesson": "p1-12"
     }
    ]
   }
@@ -1503,6 +1573,174 @@
    "pass": 7,
    "file": "lessons/g6-23.json",
    "audio": "audio/g6-23.mp3"
+  },
+  {
+   "id": "p1-01",
+   "branch": "p1-t1",
+   "order": 1,
+   "title": "تركيب الذرة",
+   "subtitle": "إيه اللي جوه الذرة؟",
+   "level": "الأول الإعدادي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-01.json",
+   "audio": "audio/p1-01.mp3"
+  },
+  {
+   "id": "p1-02",
+   "branch": "p1-t1",
+   "order": 2,
+   "title": "الجدول الدوري لتصنيف العناصر",
+   "subtitle": "إزاي العناصر اترتبت في جدول؟",
+   "level": "الأول الإعدادي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-02.json",
+   "audio": "audio/p1-02.mp3"
+  },
+  {
+   "id": "p1-03",
+   "branch": "p1-t1",
+   "order": 3,
+   "title": "المادة وخصائصها",
+   "subtitle": "مخاليط ولا مواد نقية؟",
+   "level": "الأول الإعدادي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-03.json",
+   "audio": "audio/p1-03.mp3"
+  },
+  {
+   "id": "p1-04",
+   "branch": "p1-t1",
+   "order": 4,
+   "title": "الروابط الكيميائية",
+   "subtitle": "أيوني ولا تساهمي؟",
+   "level": "الأول الإعدادي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-04.json",
+   "audio": "audio/p1-04.mp3"
+  },
+  {
+   "id": "p1-05",
+   "branch": "p1-t1",
+   "order": 5,
+   "title": "القوى الكهربية",
+   "subtitle": "الكهربية الساكنة والمجال الكهربي",
+   "level": "الأول الإعدادي",
+   "minutes": 7,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-05.json",
+   "audio": "audio/p1-05.mp3"
+  },
+  {
+   "id": "p1-06",
+   "branch": "p1-t1",
+   "order": 6,
+   "title": "القوى المغناطيسية",
+   "subtitle": "المغناطيس وقطباه ومجاله",
+   "level": "الأول الإعدادي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-06.json",
+   "audio": "audio/p1-06.mp3"
+  },
+  {
+   "id": "p1-07",
+   "branch": "p1-t1",
+   "order": 7,
+   "title": "قوى الجاذبية",
+   "subtitle": "الوزن والكتلة والحركة المدارية",
+   "level": "الأول الإعدادي",
+   "minutes": 7,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-07.json",
+   "audio": "audio/p1-07.mp3"
+  },
+  {
+   "id": "p1-08",
+   "branch": "p1-t1",
+   "order": 8,
+   "title": "الخلايا والحياة",
+   "subtitle": "الخلية وحدة البناء والوظيفة وتصنيف الكائنات الحية",
+   "level": "الأول الإعدادي",
+   "minutes": 7,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-08.json",
+   "audio": "audio/p1-08.mp3"
+  },
+  {
+   "id": "p1-09",
+   "branch": "p1-t1",
+   "order": 9,
+   "title": "الصفات العامة للكائنات الحية",
+   "subtitle": "التغذية والتنفس والنقل والإخراج والحركة",
+   "level": "الأول الإعدادي",
+   "minutes": 8,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-09.json",
+   "audio": "audio/p1-09.mp3"
+  },
+  {
+   "id": "p1-10",
+   "branch": "p1-t1",
+   "order": 10,
+   "title": "الميكروبات",
+   "subtitle": "الميكروبات النافعة والضارة وأمراض الغذاء",
+   "level": "الأول الإعدادي",
+   "minutes": 8,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-10.json",
+   "audio": "audio/p1-10.mp3"
+  },
+  {
+   "id": "p1-11",
+   "branch": "p1-t1",
+   "order": 11,
+   "title": "الأرض والنظام الشمسي",
+   "subtitle": "كواكب المجموعة الشمسية ودوران الأرض وفصول السنة",
+   "level": "الأول الإعدادي",
+   "minutes": 8,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-11.json",
+   "audio": "audio/p1-11.mp3"
+  },
+  {
+   "id": "p1-12",
+   "branch": "p1-t1",
+   "order": 12,
+   "title": "خسوف القمر",
+   "subtitle": "أطوار القمر والظل وشبه الظل وكسوف الشمس",
+   "level": "الأول الإعدادي",
+   "minutes": 8,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/p1-12.json",
+   "audio": "audio/p1-12.mp3"
   }
  ],
  "grades": [
@@ -1525,6 +1763,13 @@
    "name": "السادس الابتدائي",
    "tracks": [
     "g6-t1"
+   ]
+  },
+  {
+   "id": "m1",
+   "name": "الأول الإعدادي",
+   "tracks": [
+    "p1-t1"
    ]
   }
  ]
