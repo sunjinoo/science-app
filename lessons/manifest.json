@@ -2,7 +2,7 @@
  "app": {
   "name": "علوم",
   "tagline": "شرح صوتي، أمثلة محلولة، وامتحان بعد كل درس",
-  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع ابتدائي"
+  "note": "منهج الوزارة، الفصل الدراسي الأول — رابع وخامس ابتدائي"
  },
  "branches": [
   {
@@ -140,6 +140,155 @@
     {
      "title": "نقل التماثيل الحجرية الضخمة",
      "lesson": "g4-26"
+    }
+   ]
+  },
+  {
+   "id": "g5-t1",
+   "grade": "g5",
+   "stage": "g",
+   "name": "الفصل الدراسي الأول",
+   "blurb": "٢٨ درسًا في ترتيب كتاب الوزارة نفسه، ٩ فصول",
+   "icon": "flask",
+   "curriculum": [
+    {
+     "heading": "الفصل ١: العظام والعضلات"
+    },
+    {
+     "title": "العظام والعضلات",
+     "lesson": "g5-01"
+    },
+    {
+     "title": "تركيب العظام",
+     "lesson": "g5-02"
+    },
+    {
+     "title": "الهيكل العظمي الكامل",
+     "lesson": "g5-03"
+    },
+    {
+     "heading": "الفصل ٢: التغيرات في الفصول"
+    },
+    {
+     "title": "أجسام الحيوانات",
+     "lesson": "g5-04"
+    },
+    {
+     "title": "التغيرات خلال السنة",
+     "lesson": "g5-05"
+    },
+    {
+     "title": "الحيوانات ودورة الحياة",
+     "lesson": "g5-06"
+    },
+    {
+     "heading": "الفصل ٣: شروط الإنبات"
+    },
+    {
+     "title": "ما بداخل البذرة",
+     "lesson": "g5-07"
+    },
+    {
+     "title": "الماء والإنبات",
+     "lesson": "g5-08"
+    },
+    {
+     "title": "الهواء والإنبات",
+     "lesson": "g5-09"
+    },
+    {
+     "title": "درجة الحرارة والإنبات",
+     "lesson": "g5-10"
+    },
+    {
+     "title": "ملخص الإنبات",
+     "lesson": "g5-11"
+    },
+    {
+     "heading": "الفصل ٤: شروط النمو"
+    },
+    {
+     "title": "ضوء الشمس والنمو",
+     "lesson": "g5-12"
+    },
+    {
+     "title": "السماد والنمو",
+     "lesson": "g5-13"
+    },
+    {
+     "heading": "الفصل ٥: من الزهرة إلى الثمرة"
+    },
+    {
+     "title": "تركيب زهرة نبات اللوف",
+     "lesson": "g5-14"
+    },
+    {
+     "title": "كيف نستخدم المجهر؟",
+     "lesson": "g5-15"
+    },
+    {
+     "title": "التلقيح وكيف تنمو الثمار",
+     "lesson": "g5-16"
+    },
+    {
+     "heading": "الفصل ٦: نمو الإنسان والتكاثر"
+    },
+    {
+     "title": "مراحل نمو الإنسان",
+     "lesson": "g5-17"
+    },
+    {
+     "title": "أوجه التشابه بين الآباء والأبناء",
+     "lesson": "g5-18"
+    },
+    {
+     "title": "شروط النمو الصحي",
+     "lesson": "g5-19"
+    },
+    {
+     "heading": "الفصل ٧: نمو الحيوانات وتكاثرها"
+    },
+    {
+     "title": "حيوانات تلد صغارًا",
+     "lesson": "g5-20"
+    },
+    {
+     "title": "حيوانات تضع البيض",
+     "lesson": "g5-21"
+    },
+    {
+     "title": "مقارنة الحيوانات والحفاظ على النوع",
+     "lesson": "g5-22"
+    },
+    {
+     "heading": "الفصل ٨: تغيرات الطقس"
+    },
+    {
+     "title": "السحب والطقس",
+     "lesson": "g5-23"
+    },
+    {
+     "title": "حركة السحب",
+     "lesson": "g5-24"
+    },
+    {
+     "title": "التنبؤ بالطقس",
+     "lesson": "g5-25"
+    },
+    {
+     "heading": "الفصل ٩: دورة الماء"
+    },
+    {
+     "title": "تبخر الماء",
+     "lesson": "g5-26"
+    },
+    {
+     "title": "بخار الماء في الهواء",
+     "lesson": "g5-27"
+    },
+    {
+     "title": "إلى أين يذهب الماء؟",
+     "lesson": "g5-28"
     }
    ]
   }
@@ -508,6 +657,398 @@
    "pass": 7,
    "file": "lessons/g4-26.json",
    "audio": "audio/g4-26.mp3"
+  },
+  {
+   "id": "g5-01",
+   "branch": "g5-t1",
+   "order": 1,
+   "title": "العظام والعضلات",
+   "subtitle": "إزاي جسمك بيتحرك؟",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-01.json",
+   "audio": "audio/g5-01.mp3"
+  },
+  {
+   "id": "g5-02",
+   "branch": "g5-t1",
+   "order": 2,
+   "title": "تركيب العظام",
+   "subtitle": "المفاصل والغضاريف",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-02.json",
+   "audio": "audio/g5-02.mp3"
+  },
+  {
+   "id": "g5-03",
+   "branch": "g5-t1",
+   "order": 3,
+   "title": "الهيكل العظمي الكامل",
+   "subtitle": "٢٠٦ عظمة بتحميك",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-03.json",
+   "audio": "audio/g5-03.mp3"
+  },
+  {
+   "id": "g5-04",
+   "branch": "g5-t1",
+   "order": 4,
+   "title": "أجسام الحيوانات",
+   "subtitle": "نفس الخطة بشكل مختلف",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-04.json",
+   "audio": "audio/g5-04.mp3"
+  },
+  {
+   "id": "g5-05",
+   "branch": "g5-t1",
+   "order": 5,
+   "title": "التغيرات خلال السنة",
+   "subtitle": "النبات في الصيف والشتاء",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-05.json",
+   "audio": "audio/g5-05.mp3"
+  },
+  {
+   "id": "g5-06",
+   "branch": "g5-t1",
+   "order": 6,
+   "title": "الحيوانات ودورة الحياة",
+   "subtitle": "السحالي والبيات الشتوي",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-06.json",
+   "audio": "audio/g5-06.mp3"
+  },
+  {
+   "id": "g5-07",
+   "branch": "g5-t1",
+   "order": 7,
+   "title": "ما بداخل البذرة",
+   "subtitle": "الفلقة والجنين والنشا",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-07.json",
+   "audio": "audio/g5-07.mp3"
+  },
+  {
+   "id": "g5-08",
+   "branch": "g5-t1",
+   "order": 8,
+   "title": "الماء والإنبات",
+   "subtitle": "تجربة عادلة بكوبين",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-08.json",
+   "audio": "audio/g5-08.mp3"
+  },
+  {
+   "id": "g5-09",
+   "branch": "g5-t1",
+   "order": 9,
+   "title": "الهواء والإنبات",
+   "subtitle": "ليه البذرة محتاجة هوا؟",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-09.json",
+   "audio": "audio/g5-09.mp3"
+  },
+  {
+   "id": "g5-10",
+   "branch": "g5-t1",
+   "order": 10,
+   "title": "درجة الحرارة والإنبات",
+   "subtitle": "الدافي والثلاجة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-10.json",
+   "audio": "audio/g5-10.mp3"
+  },
+  {
+   "id": "g5-11",
+   "branch": "g5-t1",
+   "order": 11,
+   "title": "ملخص الإنبات",
+   "subtitle": "الشروط الثلاثة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-11.json",
+   "audio": "audio/g5-11.mp3"
+  },
+  {
+   "id": "g5-12",
+   "branch": "g5-t1",
+   "order": 12,
+   "title": "ضوء الشمس والنمو",
+   "subtitle": "النبات بيصنع أكله بنفسه",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-12.json",
+   "audio": "audio/g5-12.mp3"
+  },
+  {
+   "id": "g5-13",
+   "branch": "g5-t1",
+   "order": 13,
+   "title": "السماد والنمو",
+   "subtitle": "مكمل غذائي للنبات",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-13.json",
+   "audio": "audio/g5-13.mp3"
+  },
+  {
+   "id": "g5-14",
+   "branch": "g5-t1",
+   "order": 14,
+   "title": "تركيب زهرة نبات اللوف",
+   "subtitle": "زهرة مذكرة وزهرة مؤنثة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-14.json",
+   "audio": "audio/g5-14.mp3"
+  },
+  {
+   "id": "g5-15",
+   "branch": "g5-t1",
+   "order": 15,
+   "title": "كيف نستخدم المجهر؟",
+   "subtitle": "نشوف اللي العين مش شايفاه",
+   "level": "الخامس الابتدائي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-15.json",
+   "audio": "audio/g5-15.mp3"
+  },
+  {
+   "id": "g5-16",
+   "branch": "g5-t1",
+   "order": 16,
+   "title": "التلقيح وكيف تنمو الثمار",
+   "subtitle": "من الزهرة للثمرة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-16.json",
+   "audio": "audio/g5-16.mp3"
+  },
+  {
+   "id": "g5-17",
+   "branch": "g5-t1",
+   "order": 17,
+   "title": "مراحل نمو الإنسان",
+   "subtitle": "من الرضاعة للشيخوخة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-17.json",
+   "audio": "audio/g5-17.mp3"
+  },
+  {
+   "id": "g5-18",
+   "branch": "g5-t1",
+   "order": 18,
+   "title": "أوجه التشابه بين الآباء والأبناء",
+   "subtitle": "بنشبه مين وليه؟",
+   "level": "الخامس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-18.json",
+   "audio": "audio/g5-18.mp3"
+  },
+  {
+   "id": "g5-19",
+   "branch": "g5-t1",
+   "order": 19,
+   "title": "شروط النمو الصحي",
+   "subtitle": "غذاء ونوم وتمرين",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-19.json",
+   "audio": "audio/g5-19.mp3"
+  },
+  {
+   "id": "g5-20",
+   "branch": "g5-t1",
+   "order": 20,
+   "title": "حيوانات تلد صغارًا",
+   "subtitle": "القطة وأصحابها",
+   "level": "الخامس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-20.json",
+   "audio": "audio/g5-20.mp3"
+  },
+  {
+   "id": "g5-21",
+   "branch": "g5-t1",
+   "order": 21,
+   "title": "حيوانات تضع البيض",
+   "subtitle": "الأسماك والدجاج",
+   "level": "الخامس الابتدائي",
+   "minutes": 4,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-21.json",
+   "audio": "audio/g5-21.mp3"
+  },
+  {
+   "id": "g5-22",
+   "branch": "g5-t1",
+   "order": 22,
+   "title": "مقارنة الحيوانات والحفاظ على النوع",
+   "subtitle": "يلد ولا يبيض؟",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-22.json",
+   "audio": "audio/g5-22.mp3"
+  },
+  {
+   "id": "g5-23",
+   "branch": "g5-t1",
+   "order": 23,
+   "title": "السحب والطقس",
+   "subtitle": "نقيس غطاء السحب",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-23.json",
+   "audio": "audio/g5-23.mp3"
+  },
+  {
+   "id": "g5-24",
+   "branch": "g5-t1",
+   "order": 24,
+   "title": "حركة السحب",
+   "subtitle": "من الغرب إلى الشرق",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-24.json",
+   "audio": "audio/g5-24.mp3"
+  },
+  {
+   "id": "g5-25",
+   "branch": "g5-t1",
+   "order": 25,
+   "title": "التنبؤ بالطقس",
+   "subtitle": "نتوقع بكرة",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-25.json",
+   "audio": "audio/g5-25.mp3"
+  },
+  {
+   "id": "g5-26",
+   "branch": "g5-t1",
+   "order": 26,
+   "title": "تبخر الماء",
+   "subtitle": "الماء بيسيب المكان",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-26.json",
+   "audio": "audio/g5-26.mp3"
+  },
+  {
+   "id": "g5-27",
+   "branch": "g5-t1",
+   "order": 27,
+   "title": "بخار الماء في الهواء",
+   "subtitle": "التبخر والتكثف",
+   "level": "الخامس الابتدائي",
+   "minutes": 5,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-27.json",
+   "audio": "audio/g5-27.mp3"
+  },
+  {
+   "id": "g5-28",
+   "branch": "g5-t1",
+   "order": 28,
+   "title": "إلى أين يذهب الماء؟",
+   "subtitle": "دورة الماء",
+   "level": "الخامس الابتدائي",
+   "minutes": 6,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/g5-28.json",
+   "audio": "audio/g5-28.mp3"
   }
  ],
  "grades": [
@@ -516,6 +1057,13 @@
    "name": "الرابع الابتدائي",
    "tracks": [
     "g4-t1"
+   ]
+  },
+  {
+   "id": "g5",
+   "name": "الخامس الابتدائي",
+   "tracks": [
+    "g5-t1"
    ]
   }
  ]
