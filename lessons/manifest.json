@@ -906,7 +906,8 @@
      "lesson": "ch1-01"
     },
     {
-     "title": "اتزان السائل والبخار وضغط البخار"
+     "title": "اتزان السائل والبخار وضغط البخار",
+     "lesson": "ch1-02"
     },
     {
      "title": "مخطط الطور"
@@ -3769,6 +3770,24 @@
    "audioBytes": 3463568,
    "jsonHash": "fb58e9dad4",
    "audioHash": "b4de06b2fd"
+  },
+  {
+   "id": "ch1-02",
+   "branch": "s2b-t1",
+   "order": 25,
+   "title": "اتزان السائل والبخار وضغط البخار",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 34,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-02.json",
+   "audio": null,
+   "bytes": 24488,
+   "audioBytes": 0,
+   "jsonHash": "e133eab8e8",
+   "audioHash": ""
   }
  ],
  "grades": [
