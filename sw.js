@@ -1,20 +1,20 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=95');
+importScripts('./assets/version.js?v=96');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
-const OFFLINE = 'sci-offline-' + self.SCI_CACHE_VERSION;
+const OFFLINE = 'sci-offline';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v95';
+const BUILD_STAMP = 'v96';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=95',
-  './assets/version.js?v=95',
-  './assets/app.js?v=95',
+  './assets/app.css?v=96',
+  './assets/version.js?v=96',
+  './assets/app.js?v=96',
   './lessons/manifest.json',
   './lessons/search.json',
   './icon.svg',
@@ -144,7 +144,10 @@ self.addEventListener('fetch', (event) => {
     if (!hit) {
       try {
         const off = await caches.open(OFFLINE);
-        hit = await off.match(url.href, { ignoreVary: true });
+        /* التحميل بيتخزن بمفتاح من غير رقم النسخة، فبندوّر بالشكل ده كمان */
+        const bare = new URL(url.href);
+        bare.searchParams.delete('v');
+        hit = await off.match(url.href, { ignoreVary: true }) || await off.match(bare.href, { ignoreVary: true });
       } catch (e) { /* المتصفح مش بيدعم caches: كمّل عادي */ }
     }
     if (hit) return media ? serveFromCache(req, hit) : hit;

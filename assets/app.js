@@ -13,9 +13,10 @@
 
   /* كاش مستقل عن كاش التطبيق: تحديث التطبيق بيمسح كاشه هو، لكن اللي المستخدم
      حمّله بنفسه بيفضل محفوظ. */
-  /* كاش التحميل بياخد رقم نسخة التطبيق: تحديث الموقع بيمسح اللي قبله، فمفيش درس
-     محفوظ ممكن يفضل على نسخة قديمة من الشرح أو الصوت. */
-  var OFFLINE_CACHE = 'sci-offline-' + (self.SCI_CACHE_VERSION || 'v1');
+  /* كاش التحميل عايش بين النسخ: التحديث مش بيمسحه. والملفات اللي بتتغير فعلاً
+     (شرح اتعدّل أو صوت اتسجل تاني) بس هي اللي بتتنزّل تاني، عن طريق بصمة محتوى
+     (jsonHash / audioHash) جاية من المانيفست. */
+  var OFFLINE_CACHE = 'sci-offline';
   var DL_KEY = 'sci.downloads.v1';
 
   function offlineCache() { return caches.open(OFFLINE_CACHE); }
@@ -32,12 +33,12 @@
   function dlRead() {
     try {
       var o = JSON.parse(localStorage.getItem(DL_KEY) || '{}') || {};
-      if (o.v !== OFFLINE_CACHE) return {};   /* نسخة قديمة: الملفات اتمسحت معاها */
-      return o.items || {};
+      if (o.items) return o.items;          /* صيغة النسخ القديمة اللي كانت برقم نسخة */
+      return o;
     } catch (e) { return {}; }
   }
   function dlWrite(o) {
-    try { localStorage.setItem(DL_KEY, JSON.stringify({ v: OFFLINE_CACHE, items: o })); } catch (e) {}
+    try { localStorage.setItem(DL_KEY, JSON.stringify({ items: o })); } catch (e) {}
   }
   function dlHas(id) { return !!dlRead()[id]; }
   function dlSaved() {
@@ -81,12 +82,18 @@
         var id = list[i++];
         var meta = metaById(id);
         if (!meta) { dlRun.failed.push(id); dlRun.done++; tick(); return step(); }
-        var files = [absPath(avUrl('./' + meta.file))];
-        if (meta.audio) files.push(absPath(avUrl('./' + meta.audio)));
+        /* كل ملف ليه مفتاح ثابت (من غير رقم نسخة) عشان يعيش بعد التحديث،
+           وبصمة محتوى عشان نعرف هل اتغير فعلاً ولا لأ. */
+        var files = [{ key: absPath('./' + meta.file), url: absPath(avUrl('./' + meta.file)), hash: meta.jsonHash || '' }];
+        if (meta.audio) files.push({ key: absPath('./' + meta.audio), url: absPath(avUrl('./' + meta.audio)), hash: meta.audioHash || '' });
+        var old = rec[id] || {};
         var j = 0;
         function nextFile() {
           if (j >= files.length) {
-            rec[id] = { bytes: lessonBytes(meta), at: Date.now() };
+            rec[id] = {
+              bytes: lessonBytes(meta), at: Date.now(),
+              jh: meta.jsonHash || '', ah: meta.audioHash || ''
+            };
             dlWrite(rec);
             dlRun.bytes += lessonBytes(meta);
             dlRun.done++;
@@ -94,15 +101,26 @@
             return step();
           }
           var f = files[j++];
-          return fetch(f, { cache: 'no-store' }).then(function (res) {
+          /* الملف اللي بصمته زي القديمة: سايبه زي ما هو في الكاش */
+          var same = (j === 1 ? old.jh : old.ah) && (j === 1 ? old.jh === f.hash : old.ah === f.hash);
+          if (same) {
+            return cache.match(f.key).then(function (hit) {
+              if (hit) return nextFile();
+              return grab(f);
+            });
+          }
+          return grab(f);
+        }
+        function grab(f) {
+          return fetch(f.url, { cache: 'no-store' }).then(function (res) {
             if (!res || !res.ok) throw new Error('bad');
-            return cache.put(f, res.clone()).then(nextFile);
+            return cache.put(f.key, res.clone()).then(nextFile);
           }).catch(function () {
             dlRun.failed.push(id);
             dlRun.done++;
             tick();
-            return Promise.all(files.map(function (u) {
-              return cache.delete(u).catch(function () {});
+            return Promise.all(files.map(function (x) {
+              return cache.delete(x.key).catch(function () {});
             })).then(step);
           });
         }
@@ -124,8 +142,8 @@
         delete rec[id];
         var urls = [];
         if (meta) {
-          urls.push(absPath(avUrl('./' + meta.file)));
-          if (meta.audio) urls.push(absPath(avUrl('./' + meta.audio)));
+          urls.push(absPath('./' + meta.file));
+          if (meta.audio) urls.push(absPath('./' + meta.audio));
         }
         return Promise.all(urls.map(function (u) { return cache.delete(u).catch(function () {}); }));
       })).then(function () { dlWrite(rec); });
@@ -324,6 +342,24 @@
       }
     };
     refresh();
+  }
+
+  /* بعد أي تحديث: بنقارن بصمات المحتوى. الملف اللي اتغير بس هو اللي بيتنزّل تاني،
+     واللي اتشال من الموقع بيتشال من الكاش، والباقي بيفضل زي ما هو. */
+  function refreshDownloads() {
+    var rec = dlRead();
+    var ids = Object.keys(rec);
+    if (!ids.length || !state.manifest) return;
+    var byId = {};
+    (state.manifest.lessons || []).forEach(function (l) { byId[l.id] = l; });
+    var gone = [], stale = [];
+    ids.forEach(function (id) {
+      var m = byId[id];
+      if (!m) { gone.push(id); return; }
+      if ((rec[id].jh || '') !== (m.jsonHash || '') || (rec[id].ah || '') !== (m.audioHash || '')) stale.push(id);
+    });
+    if (gone.length) removeLessons(gone);
+    if (stale.length) downloadLessons(stale).catch(function () {});
   }
 
   /* شاشة درس واحد: تحميل أو إزالة. */
@@ -2507,6 +2543,7 @@
     }
     window.addEventListener('hashchange', render);
     render();
+    setTimeout(refreshDownloads, 2500);
   }
 
   boot();
