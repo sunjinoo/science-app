@@ -2018,7 +2018,10 @@
   function figSvg(f) {
     if (!f || !f.svg) return '';
     return '<figure class="figure">' +
-      '<div class="fig-wrap" role="img" aria-label="' + esc(f.alt || f.title || '') + '">' + f.svg + '</div>' +
+      '<button class="fig-btn" type="button" aria-label="كبّر الرسمة">' +
+        '<span class="fig-wrap" role="img" aria-label="' + esc(f.alt || f.title || '') + '">' + f.svg + '</span>' +
+        '<span class="fig-zoom-icon" aria-hidden="true">+</span>' +
+      '</button>' +
       (f.title ? '<figcaption>' + esc(f.title) + '</figcaption>' : '') +
     '</figure>';
   }
