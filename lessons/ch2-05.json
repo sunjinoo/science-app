@@ -1,0 +1,280 @@
+{
+ "id": "ch2-05",
+ "branch": "s2b-t1",
+ "order": 5,
+ "title": "التفاعلات عند الأقطاب الكهربائية (١)",
+ "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+ "level": "الثانية بكالوريا",
+ "minutes": 45,
+ "rule": {
+  "label": "القاعدة",
+  "lines": [
+   "التحليل الكهربي عملية بتستخدم الطاقة الكهربائية عشان تحدث تفاعلات أكسدة واختزال غير تلقائية.",
+   "اللي بيتحدد عند كل قطب حاجتين: نوع القطب، ونوع الأيونات الموجودة في المحلول المائي.",
+   "عند الأنود الخامل: الهاليدات بتتأكسد لعناصرها، وغير كده الماء أو أيونات الهيدروكسيد بيتأكسدوا ويتصاعد أكسجين، والقطب الفلزي النشط بيتأكسد هو نفسه.",
+   "عند الكاثود: أيونات الفلزات الأقل نشاطًا من الهيدروجين بتترسب فلز، والأنشط من الهيدروجين بتسيب مكانها للماء أو لأيونات الهيدروجين فيتصاعد هيدروجين."
+  ],
+  "note": "غشاء التبادل الكاتيوني بيسمح بمرور الكاتيونات الموجبة بس، وعشان كده بنحصل على هيدروكسيد صوديوم نقي في غرفة الكاثود."
+ },
+ "audio": null,
+ "explain": [
+  "التحليل الكهربي هو استخدام الطاقة الكهربائية عشان نعمل تفاعل أكسدة واختزال غير تلقائي، زي ما بيحصل في تحليل الماء أو محلول ملح الطعام.",
+  "التفاعلات اللي بتحصل عند الأقطاب مش واحدة في كل الحالات، لأنها بتتوقف على نوع القطب المستخدم ونوع الأيونات الموجودة في المحلول المائي.",
+  "عند الأنود، لو القطب خامل زي البلاتين أو الكربون وفيه أيونات هاليد زي اليوديد أو الكلوريد، الأيونات دي بتتأكسد وتتحول لعناصرها: 2I⁻ → I₂ + 2e⁻.",
+  "ولو مفيش هاليدات، والمحلول حمضي أو متعادل، الماء هو اللي بيتأكسد ويتصاعد الأكسجين: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+  "ولو المحلول قاعدي، أيونات الهيدروكسيد بتتأكسد ويتصاعد الأكسجين برضه: 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
+  "أما لو القطب نفسه فلز غير البلاتين والكربون، فالقطب بيتأكسد هو نفسه وبيذوب في المحلول في صورة أيونات موجبة: Cu → Cu²⁺ + 2e⁻.",
+  "عند الكاثود الوضع أبسط: نوع القطب مش بيأثر على الناتج، اللي بيحدد هو الأيونات الموجودة.",
+  "لو فيه أيونات فلز أقل نشاطًا من الهيدروجين زي الفضة أو النحاس، الأيونات دي بتُختزل وتترسب في صورة فلز: Ag⁺ + e⁻ → Ag.",
+  "ولو الأيونات لفلز أنشط من الهيدروجين، الماء هو اللي بيُختزل بدلًا منها ويتصاعد غاز الهيدروجين: 2H₂O + 2e⁻ → H₂ + 2OH⁻.",
+  "ولو المحلول حمضي، أيونات الهيدروجين هي اللي بتُختزل ويتصاعد الهيدروجين: 2H⁺ + 2e⁻ → H₂.",
+  "مثال على التحليل الكهربي: لو حللنا حمض كبريتيك مخفف بأقطاب بلاتين، عند الأنود 2H₂O → O₂ + 4H⁺ + 4e⁻، وعند الكاثود 2H⁺ + 2e⁻ → H₂.",
+  "غشاء التبادل الأيوني غشاء بيسمح بمرور نوع واحد من الأيونات. النوع الكاتيوني بيسمح للكاتيونات الموجبة بالمرور ويمنع الأنيونات.",
+  "في تصنيع هيدروكسيد الصوديوم بنحلل محلول كلوريد الصوديوم بقطب كربون كمصعد وقطب حديد كمهبط مع غشاء كاتيوني: الكلور بيتصاعد عند المصعد، والهيدروجين عند المهبط، وأيونات الصوديوم بتعبر الغشاء للكاثود، فتركيز الهيدروكسيد بيزيد هناك ونحصل على هيدروكسيد صوديوم عالي النقاء.",
+  "وتطبيق حياتي: اقتصاد الهيدروجين قايم على التحليل الكهربي للماء وخلايا الوقود، لأن التحليل بيدي هيدروجين من غير كربون."
+ ],
+ "steps": [
+  {
+   "title": "حدد نوع القطب",
+   "detail": "خامل زي البلاتين أو الكربون، ولا فلز نشط بيتأكسد هو نفسه."
+  },
+  {
+   "title": "اكتب أنصاف التفاعل عند الأنود",
+   "detail": "هاليد؟ ماء أو هيدروكسيد؟ ولا القطب نفسه؟"
+  },
+  {
+   "title": "اكتب أنصاف التفاعل عند الكاثود",
+   "detail": "فلز أقل نشاطًا من الهيدروجين، ولا ماء أو أيونات هيدروجين؟"
+  },
+  {
+   "title": "وازن الإلكترونات",
+   "detail": "اضرب نصفي التفاعل في أرقام تخلي الإلكترونات المكتسبة مساوية للمفقودة، واجمعهم في معادلة كلية."
+  }
+ ],
+ "examples": [
+  {
+   "title": "المثال المحلول: تحليل يوديد البوتاسيوم بأقطاب بلاتين",
+   "problem": "اكتب نصفي التفاعل عند الأنود والكاثود والمعادلة الكلية.",
+   "lines": [
+    {
+     "label": "الأنود",
+     "expr": "2I⁻ → I₂ + 2e⁻"
+    },
+    {
+     "label": "الكاثود",
+     "expr": "2H₂O + 2e⁻ → H₂ + 2OH⁻"
+    },
+    {
+     "label": "المعادلة الكلية",
+     "expr": "2I⁻ + 2H₂O → I₂ + H₂ + 2OH⁻"
+    }
+   ],
+   "check": "البلاتين خامل، فاليوديد بيتأكسد والماء بيتختزل، واليود بيتكوّن عند الأنود والهيدروجين عند الكاثود."
+  },
+  {
+   "title": "المثال المحلول: تحليل كبريتات النحاس بأقطاب نحاس",
+   "problem": "إيه اللي بيحصل عند كل قطب؟",
+   "lines": [
+    {
+     "label": "الأنود",
+     "expr": "Cu → Cu²⁺ + 2e⁻"
+    },
+    {
+     "label": "الكاثود",
+     "expr": "Cu²⁺ + 2e⁻ → Cu"
+    },
+    {
+     "label": "النتيجة",
+     "expr": "نحاس بيتأكسد عند الأنود ونحاس بيترسب عند الكاثود"
+    }
+   ],
+   "check": "القطب هنا نشط، فالنحاس بيتأكسد من الأنود ويتحرك ويتنقل ويتقفل على الكاثود، والمحلول تركيزه ثابت."
+  },
+  {
+   "title": "المثال المحلول: تحليل كلوريد الصوديوم بقطب كربون وحديد",
+   "problem": "اكتب نصفي التفاعل، وفسّر ليه بنحصل على هيدروكسيد صوديوم.",
+   "lines": [
+    {
+     "label": "المصعد (كربون)",
+     "expr": "2Cl⁻ → Cl₂ + 2e⁻"
+    },
+    {
+     "label": "المهبط (حديد)",
+     "expr": "2H₂O + 2e⁻ → H₂ + 2OH⁻"
+    },
+    {
+     "label": "الكلية",
+     "expr": "2Cl⁻ + 2H₂O → Cl₂ + H₂ + 2OH⁻"
+    }
+   ],
+   "check": "أيونات الصوديوم بتعبر الغشاء الكاتيوني للكاثود، فتتراكم مع الهيدروكسيد ويدينا هيدروكسيد صوديوم."
+  }
+ ],
+ "warn": {
+  "title": "خد بالك",
+  "items": [
+   "لو الأيونات في المحلول لفلز أقل نشاطًا من الهيدروجين زي النحاس والفضة، الهيدروجين مش بيتصاعد عند الكاثود، الفلز هو اللي بيترسب.",
+   "البلاتين والكربون أقطاب خاملة، يعني مش بيتأكسدوا ومش بيدوبوا في المحلول.",
+   "الأكسجين بيتصاعد عند الأنود دايمًا، ومش بيتصاعد عند الكاثود في أي حالة من حالات الدرس.",
+   "غشاء التبادل الكاتيوني بيعدي الكاتيونات الموجبة بس، ولو فكرت إنه بيعدي الأنيونات هتغلط في تفسير تكوّن الهيدروكسيد."
+  ]
+ },
+ "quiz": {
+  "size": 10,
+  "pass": 7,
+  "questions": [
+   {
+    "q": "التحليل الكهربي هو عملية تستخدم الطاقة الكهربائية في:",
+    "options": [
+     "تفاعلات أكسدة واختزال غير تلقائية",
+     "تفاعلات تلقائية فقط",
+     "تفاعلات تعادل حمض وقاعدة",
+     "تفاعلات ترسيب فقط"
+    ],
+    "answer": 0,
+    "why": "هو تحفيز تفاعل غير تلقائي بالكهرباء."
+   },
+   {
+    "q": "عند الأنود الخامل، وجود أيونات اليوديد I⁻ يؤدي إلى:",
+    "options": [
+     "تأكسدها وتكوّن اليود",
+     "اختزالها وتكوّن اليود",
+     "بقائها كما هي",
+     "ترسبها فلزًا"
+    ],
+    "answer": 0,
+    "why": "الهاليدات تتأكسد عند الأنود."
+   },
+   {
+    "q": "في محلول مائي متعادل عند أنود خامل، المادة التي تتأكسد هي:",
+    "options": [
+     "الماء",
+     "أيونات الكلوريد",
+     "أيونات النترات",
+     "القطب نفسه"
+    ],
+    "answer": 0,
+    "why": "الماء يتأكسد ويتصاعد الأكسجين."
+   },
+   {
+    "q": "نصف تفاعل تأكسد الماء في وسط متعادل أو حمضي:",
+    "options": [
+     "2H₂O → O₂ + 4H⁺ + 4e⁻",
+     "2H⁺ + 2e⁻ → H₂",
+     "4OH⁻ → O₂ + 2H₂O + 4e⁻",
+     "Cu → Cu²⁺ + 2e⁻"
+    ],
+    "answer": 0,
+    "why": "ده نصف تفاعل الماء عند الأنود."
+   },
+   {
+    "q": "في وسط قاعدي، عند الأنود تتأكسد:",
+    "options": [
+     "أيونات OH⁻",
+     "أيونات H⁺",
+     "أيونات Na⁺",
+     "جزيئات الماء فقط"
+    ],
+    "answer": 0,
+    "why": "في القاعدي تتأكسد أيونات الهيدروكسيد."
+   },
+   {
+    "q": "عند استخدام قطب نحاس كأنود في محلول كبريتات النحاس:",
+    "options": [
+     "النحاس يتأكسد ويذوب",
+     "النحاس لا يتغير",
+     "الماء يتأكسد",
+     "الكلور يتصاعد"
+    ],
+    "answer": 0,
+    "why": "القطب النشط يتأكسد هو نفسه."
+   },
+   {
+    "q": "أي أيون يترسب في صورة فلز عند الكاثود؟",
+    "options": [
+     "Ag⁺",
+     "Na⁺",
+     "K⁺",
+     "Ca²⁺"
+    ],
+    "answer": 0,
+    "why": "الفضة أقل نشاطًا من الهيدروجين فتترسب."
+   },
+   {
+    "q": "وجود أيونات فلز أنشط من الهيدروجين عند الكاثود يؤدي إلى:",
+    "options": [
+     "اختزال الماء وتصاعد الهيدروجين",
+     "ترسب الفلز",
+     "تصاعد الأكسجين",
+     "تأكسد القطب"
+    ],
+    "answer": 0,
+    "why": "الماء يُختزل بدلًا من الأيونات الأنشط."
+   },
+   {
+    "q": "نصف التفاعل عند الكاثود في محلول حمضي:",
+    "options": [
+     "2H⁺ + 2e⁻ → H₂",
+     "2H₂O → O₂ + 4H⁺ + 4e⁻",
+     "Cu → Cu²⁺ + 2e⁻",
+     "4OH⁻ → O₂ + 2H₂O + 4e⁻"
+    ],
+    "answer": 0,
+    "why": "أيونات الهيدروجين تُختزل لهيدروجين."
+   },
+   {
+    "q": "غشاء التبادل الكاتيوني يسمح بمرور:",
+    "options": [
+     "الكاتيونات الموجبة",
+     "الأنيونات السالبة",
+     "كل الأيونات",
+     "الجزيئات غير المتأينة فقط"
+    ],
+    "answer": 0,
+    "why": "الكاتيوني بيعدي الكاتيونات فقط."
+   },
+   {
+    "q": "عند تحليل محلول كلوريد الصوديوم بغشاء كاتيوني، الغاز المتصاعد عند المصعد هو:",
+    "options": [
+     "الكلور",
+     "الهيدروجين",
+     "الأكسجين",
+     "ثاني أكسيد الكربون"
+    ],
+    "answer": 0,
+    "why": "أيونات الكلوريد تتأكسد فيتصاعد الكلور."
+   },
+   {
+    "q": "في خلية تحليل حمض كبريتيك مخفف بأقطاب بلاتين، الغاز المتصاعد عند الكاثود:",
+    "options": [
+     "الهيدروجين",
+     "الأكسجين",
+     "ثاني أكسيد الكبريت",
+     "لا يتصاعد غاز"
+    ],
+    "answer": 0,
+    "why": "أيونات الهيدروجين تُختزل ويتصاعد الهيدروجين."
+   }
+  ]
+ },
+ "figures": [
+  {
+   "title": "مين بيتأكسد ومين بيتختزل عند الأقطاب",
+   "alt": "مخطط بيقارن الأنود الموجب والكاثود السالب: عند الأنود تتأكسد أيونات الهاليد لعناصرها، ولو مفيش هاليد يتأكسد الماء أو الهيدروكسيد ويتصاعد الأكسجين، والقطب الفلزي النشط يتأكسد هو نفسه. وعند الكاثود تترسب أيونات الفلزات الأقل نشاطًا من الهيدروجين، والفلزات الأنشط تسيب مكانها للماء أو لأيونات الهيدروجين فيتصاعد هيدروجين.",
+   "after": 6,
+   "svg": "<svg viewBox=\"0 0 720 380\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <defs>\n    <marker id=\"a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M0 0 L10 5 L0 10 Z\" fill=\"currentColor\" stroke=\"none\"/>\n    </marker>\n  </defs>\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مين بيتأكسد ومين بيتختزل عند الأقطاب</text>\n  <rect x=\"380\" y=\"48\" width=\"300\" height=\"250\" rx=\"10\"/>\n  <rect x=\"40\" y=\"48\" width=\"300\" height=\"250\" rx=\"10\"/>\n  <text x=\"530\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الأنود (+): أكسدة</text>\n  <text x=\"190\" y=\"74\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الكاثود (−): اختزال</text>\n  <text x=\"666\" y=\"102\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">أيونات الهاليد I⁻ أو Cl⁻</text>\n  <text x=\"666\" y=\"124\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">بتتأكسد وتطلع الهالوجين</text>\n  <text x=\"666\" y=\"158\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">مفيش هاليد: الماء أو OH⁻</text>\n  <text x=\"666\" y=\"180\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">بتتأكسد ويتصاعد أكسجين</text>\n  <text x=\"666\" y=\"214\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">قطب فلزي غير خامل</text>\n  <text x=\"666\" y=\"236\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">هو نفسه اللي بيتأكسد ويذوب</text>\n  <text x=\"54\" y=\"102\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">فلز أقل نشاطًا من الهيدروجين</text>\n  <text x=\"54\" y=\"124\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">زي النحاس والفضة بيترسب فلز</text>\n  <text x=\"54\" y=\"158\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">فلز أنشط من الهيدروجين</text>\n  <text x=\"54\" y=\"180\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">الماء بيتختزل ويتصاعد هيدروجين</text>\n  <text x=\"54\" y=\"214\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">محلول حمضي</text>\n  <text x=\"54\" y=\"236\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">أيونات H⁺ بتتختزل لهيدروجين</text>\n  <path d=\"M372 172h-70\" stroke-width=\"1.8\" marker-end=\"url(#a1)\"/>\n  <text x=\"337\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">e⁻</text>\n  <text x=\"360\" y=\"326\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">نوع الكاثود مش بيغيّر الناتج، اللي بيحدده هو الأيونات الموجودة في المحلول</text>\n  <text x=\"360\" y=\"352\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الإلكترونات بتسير في السلك الخارجي من الأنود للكاثود</text>\n</svg>"
+  },
+  {
+   "title": "تحليل حمض الكبريتيك المخفف بأقطاب بلاتين",
+   "alt": "خلية تحليل كهربي فيها قطب بلاتين موجب وقطب بلاتين سالب في حمض كبريتيك مخفف: يتصاعد الأكسجين عند الأنود من تأكسد الماء، والهيدروجين عند الكاثود من اختزال أيونات الهيدروجين.",
+   "after": 10,
+   "svg": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <defs>\n    <marker id=\"a2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M0 0 L10 5 L0 10 Z\" fill=\"currentColor\" stroke=\"none\"/>\n    </marker>\n  </defs>\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تحليل حمض الكبريتيك المخفف بأقطاب بلاتين</text>\n  <rect x=\"230\" y=\"96\" width=\"260\" height=\"170\" rx=\"4\"/>\n  <rect x=\"232\" y=\"150\" width=\"256\" height=\"114\" fill=\"currentColor\" opacity=\"0.12\" stroke=\"none\"/>\n  <rect x=\"296\" y=\"112\" width=\"14\" height=\"140\" fill=\"currentColor\" opacity=\"0.45\"/>\n  <rect x=\"410\" y=\"112\" width=\"14\" height=\"140\" fill=\"currentColor\" opacity=\"0.45\"/>\n  <text x=\"303\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الأنود</text>\n  <text x=\"417\" y=\"46\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الكاثود</text>\n  <path d=\"M303 112V74h114v38\" stroke-width=\"1.6\"/>\n  <text x=\"360\" y=\"68\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">سلك خارجي ومصدر كهربي</text>\n  <path d=\"M232 180H170\" stroke-width=\"1.6\" marker-end=\"url(#a2)\"/>\n  <text x=\"120\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أكسجين O₂</text>\n  <text x=\"120\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">من تأكسد الماء</text>\n  <path d=\"M488 180h62\" stroke-width=\"1.6\" marker-end=\"url(#a2)\"/>\n  <text x=\"600\" y=\"172\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هيدروجين H₂</text>\n  <text x=\"600\" y=\"192\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">من اختزال H⁺</text>\n  <text x=\"360\" y=\"284\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">H2SO4 (مخفف)</text>\n  <text x=\"360\" y=\"314\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">القطبين خاملين، فالغازات هي اللي بتتصاعد ومعدن البلاتين ما بيتغيرش</text>\n</svg>"
+  },
+  {
+   "title": "تصنيع هيدروكسيد الصوديوم بغشاء تبادل كاتيوني",
+   "alt": "خلية تحليل بمصعد كربون ومهبط حديد يفصل بينهما غشاء تبادل كاتيوني: محلول كلوريد الصوديوم يدخل عند المصعد فيتصاعد الكلور، وأيونات الصوديوم تعبر الغشاء إلى غرفة الكاثود حيث يتصاعد الهيدروجين وتزداد أيونات الهيدروكسيد فيخرج محلول هيدروكسيد صوديوم.",
+   "after": 12,
+   "svg": "<svg viewBox=\"0 0 720 430\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <defs>\n    <marker id=\"a3\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M0 0 L10 5 L0 10 Z\" fill=\"currentColor\" stroke=\"none\"/>\n    </marker>\n  </defs>\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تصنيع هيدروكسيد الصوديوم بغشاء تبادل كاتيوني</text>\n  <rect x=\"150\" y=\"110\" width=\"420\" height=\"210\" rx=\"8\"/>\n  <rect x=\"352\" y=\"110\" width=\"16\" height=\"210\" fill=\"currentColor\" opacity=\"0.35\" stroke=\"none\"/>\n  <rect x=\"216\" y=\"130\" width=\"14\" height=\"170\" fill=\"currentColor\" opacity=\"0.45\"/>\n  <rect x=\"490\" y=\"130\" width=\"14\" height=\"170\" fill=\"currentColor\" opacity=\"0.45\"/>\n  <text x=\"223\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المهبط (حديد) (−)</text>\n  <text x=\"497\" y=\"124\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المصعد (كربون) (+)</text>\n  <path d=\"M223 130V76\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"223\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هيدروجين H₂</text>\n  <path d=\"M497 130V76\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"497\" y=\"66\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">كلور Cl₂</text>\n  <path d=\"M262 210h80\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"302\" y=\"200\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Na⁺</text>\n  <text x=\"302\" y=\"232\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أيون صوديوم</text>\n  <text x=\"460\" y=\"196\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أيونات كلوريد</text>\n  <text x=\"460\" y=\"218\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Cl⁻</text>\n  <text x=\"270\" y=\"262\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">OH⁻</text>\n  <text x=\"270\" y=\"282\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هيدروكسيد متزايد</text>\n  <text x=\"452\" y=\"340\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">غشاء تبادل كاتيوني</text>\n  <path d=\"M200 366v-30\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"200\" y=\"384\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ماء</text>\n  <path d=\"M520 366v-30\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"520\" y=\"384\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">محلول ملح NaCl</text>\n  <path d=\"M300 320v26\" stroke-width=\"1.6\" marker-end=\"url(#a3)\"/>\n  <text x=\"300\" y=\"366\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">محلول هيدروكسيد صوديوم من غرفة الكاثود</text>\n</svg>"
+  }
+ ]
+}
