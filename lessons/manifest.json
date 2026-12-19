@@ -902,7 +902,8 @@
      "heading": "الفصل الأول: حالات المادة"
     },
     {
-     "title": "تغيرات الحالة"
+     "title": "تغيرات الحالة",
+     "lesson": "ch1-01"
     },
     {
      "title": "اتزان السائل والبخار وضغط البخار"
@@ -3750,6 +3751,24 @@
    "audioBytes": 3287398,
    "jsonHash": "0cb6330a36",
    "audioHash": "cf71bd6cc6"
+  },
+  {
+   "id": "ch1-01",
+   "branch": "s2b-t1",
+   "order": 24,
+   "title": "تغيرات الحالة",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 34,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-01.json",
+   "audio": null,
+   "bytes": 25401,
+   "audioBytes": 0,
+   "jsonHash": "84dbf43856",
+   "audioHash": ""
   }
  ],
  "grades": [
