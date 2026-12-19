@@ -741,10 +741,12 @@
      "lesson": "is1-01"
     },
     {
-     "title": "الخواص الكيميائية للماء"
+     "title": "الخواص الكيميائية للماء",
+     "lesson": "is1-02"
     },
     {
-     "title": "الخواص الفيزيائية للماء"
+     "title": "الخواص الفيزيائية للماء",
+     "lesson": "is1-03"
     },
     {
      "title": "المحاليل المائية وخواصها"
@@ -2741,6 +2743,34 @@
    "pass": 7,
    "file": "lessons/is1-01.json",
    "audio": "audio/is1-01.mp3"
+  },
+  {
+   "id": "is1-02",
+   "branch": "s1-t1",
+   "order": 2,
+   "title": "الخواص الكيميائية للماء",
+   "subtitle": "ليه الماء بيذيب كل حاجة تقريبًا؟",
+   "level": "الأول الثانوي",
+   "minutes": 18,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/is1-02.json",
+   "audio": "audio/is1-02.mp3"
+  },
+  {
+   "id": "is1-03",
+   "branch": "s1-t1",
+   "order": 3,
+   "title": "الخواص الفيزيائية للماء",
+   "subtitle": "ليه الثلج بيطفو والمية بتتجمد من فوق؟",
+   "level": "الأول الثانوي",
+   "minutes": 18,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/is1-03.json",
+   "audio": "audio/is1-03.mp3"
   }
  ],
  "grades": [
