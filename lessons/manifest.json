@@ -3897,11 +3897,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-08.json",
-   "audio": null,
-   "bytes": 19139,
-   "audioBytes": 0,
-   "jsonHash": "a87774d8a4",
-   "audioHash": ""
+   "audio": "audio/ch1-08.mp3",
+   "bytes": 19197,
+   "audioBytes": 1514726,
+   "jsonHash": "78bae5f3a7",
+   "audioHash": "f748772647"
   }
  ],
  "grades": [
