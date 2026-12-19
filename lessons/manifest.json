@@ -1006,7 +1006,8 @@
      "lesson": "ch2-01"
     },
     {
-     "title": "الهالوجينات ومركباتها"
+     "title": "الهالوجينات ومركباتها",
+     "lesson": "ch2-02"
     },
     {
      "title": "الأكسجين والكبريت ومركباتهما"
@@ -4011,10 +4012,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-01.json",
+   "audio": "audio/ch2-01.mp3",
+   "bytes": 18741,
+   "audioBytes": 1394216,
+   "jsonHash": "3feaa626dd",
+   "audioHash": "ddbee763ee"
+  },
+  {
+   "id": "ch2-02",
+   "branch": "s2b-t1",
+   "order": 38,
+   "title": "قانون هس",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 38,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-02.json",
    "audio": null,
-   "bytes": 18683,
+   "bytes": 18576,
    "audioBytes": 0,
-   "jsonHash": "85dd5a7b38",
+   "jsonHash": "e1e33fd8cd",
    "audioHash": ""
   }
  ],
