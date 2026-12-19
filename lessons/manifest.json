@@ -820,7 +820,8 @@
      "lesson": "ph1-01"
     },
     {
-     "title": "حركة المقذوفات الأفقية"
+     "title": "حركة المقذوفات الأفقية",
+     "lesson": "ph1-02"
     },
     {
      "title": "حركة المقذوفات بزاوية"
@@ -2951,6 +2952,20 @@
    "pass": 7,
    "file": "lessons/ph1-01.json",
    "audio": "audio/ph1-01.mp3"
+  },
+  {
+   "id": "ph1-02",
+   "branch": "s2b-t1",
+   "order": 2,
+   "title": "حركة المقذوفات الأفقية",
+   "subtitle": "لو قذفت حاجة أفقي، هل توصل الأرض بعد الحاجة اللي وقعت؟",
+   "level": "الثانية بكالوريا",
+   "minutes": 18,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ph1-02.json",
+   "audio": "audio/ph1-02.mp3"
   }
  ],
  "grades": [
