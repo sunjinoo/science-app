@@ -1420,15 +1420,24 @@
     '</ol></div>';
   }
 
+  // اتجاه سطر التعبير: لو أول حرف قوي لاتيني يبقى ltr، ولو عربي يبقى rtl.
+  // من غير كده العزل (LRI/PDI) بيخلي أول حرف قوي عربي فيقلب ترتيب السطر كله.
+  function dirOf(t) {
+    var s = String(t || '').replace(/[\u2066-\u2069]/g, '');
+    var m = s.match(/[A-Za-z\u0370-\u03ff\u0600-\u06FF]/);
+    if (!m) return 'rtl';
+    return /[\u0600-\u06FF]/.test(m[0]) ? 'rtl' : 'ltr';
+  }
+
   function examplesBlock(lesson) {
     return lesson.examples.map(function (ex) {
       return '<div class="card example">' +
         '<div class="example-title">' + esc(ex.title) + '</div>' +
         '<div class="problem">' + esc(ex.problem) + '</div>' +
         ex.lines.map(function (ln) {
-          return '<div class="exline"><span class="lbl">' + fmt(ln.label) + '</span><span class="expr">' + esc(ln.expr) + '</span></div>';
+          return '<div class="exline"><span class="lbl">' + fmt(ln.label) + '</span><span class="expr" dir="' + dirOf(ln.expr) + '">' + esc(ln.expr) + '</span></div>';
         }).join('') +
-        (ex.check ? '<div class="checkline">' + fmt(ex.check) + '</div>' : '') +
+        (ex.check ? '<div class="checkline" dir="' + dirOf(ex.check) + '">' + fmt(ex.check) + '</div>' : '') +
       '</div>';
     }).join('');
   }
