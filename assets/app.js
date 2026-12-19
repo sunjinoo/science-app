@@ -616,7 +616,7 @@
     audio.addEventListener('loadedmetadata', function () { paint(); if (note) note.hidden = true; });
     function audioProblemNote() {
       if (navigator.onLine === false) {
-        return 'الصوت مش محمّل على الجهاز، فمش هيشتغل من غير نت. وصّل النت وشغّله مرة، أو اضغط «حمّل كل الدروس» في الإعدادات.';
+        return 'الصوت مش محمّل على الجهاز، فمش هيشتغل من غير نت. وصّل النت وشغّله مرة، أو حمّله من صفحة الصف زرار «حمّل الدرس».';
       }
       return 'الشرح الصوتي مش متاح دلوقتي. النص موجود تحت زي ما هو.';
     }

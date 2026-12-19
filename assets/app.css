@@ -1176,3 +1176,12 @@ html[data-theme="light"] { color-scheme: light; }
 .dl-row-act { padding-inline: 12px; display: grid; place-items: center; }
 
 .plan-row.is-coming { padding: 13px 16px; }
+
+/* شريط التحميل على الموبايل: السطر الأول للنص، والزرار تحته بعرض متساوي */
+.dl-bar-count { flex: 1 0 100%; }
+.dl-bar-row { row-gap: 8px; }
+.dl-bar-row .btn-sm { flex: 1; }
+@media (min-width: 620px) {
+  .dl-bar-count { flex: 1 1 auto; }
+  .dl-bar-row .btn-sm { flex: 0 0 auto; }
+}
