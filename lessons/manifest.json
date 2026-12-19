@@ -910,7 +910,8 @@
      "lesson": "ch1-02"
     },
     {
-     "title": "مخطط الطور"
+     "title": "مخطط الطور",
+     "lesson": "ch1-03"
     },
     {
      "title": "قوانين الغازات"
@@ -3787,6 +3788,24 @@
    "bytes": 24488,
    "audioBytes": 0,
    "jsonHash": "e133eab8e8",
+   "audioHash": ""
+  },
+  {
+   "id": "ch1-03",
+   "branch": "s2b-t1",
+   "order": 26,
+   "title": "مخطط الطور",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 32,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-03.json",
+   "audio": null,
+   "bytes": 23231,
+   "audioBytes": 0,
+   "jsonHash": "9510296bdc",
    "audioHash": ""
   }
  ],
