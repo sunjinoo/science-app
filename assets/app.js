@@ -532,10 +532,11 @@
       var st = yearStats(y);
       var pct = st.total ? Math.round((st.done / st.total) * 100) : 0;
       var multi = y.grades.length > 1;
-      var sub = multi
-        ? y.grades.map(trackShort).filter(Boolean).join('، ') + ' · ' + st.ready + ' درس جاهز'
-        : gradeLabel(y.grades[0].id) + ' · ' + st.ready + ' درس جاهز';
-      if (!multi && y.grades[0].note) sub = y.grades[0].note + ' · ' + st.ready + ' درس جاهز';
+      var lbl = multi
+        ? y.grades.map(trackShort).filter(Boolean).join('، ')
+        : gradeLabel(y.grades[0].id);
+      if (!multi && y.grades[0].note) lbl = y.grades[0].note;
+      var sub = (lbl ? lbl + ' · ' : '') + st.ready + ' درس جاهز';
       if (st.done) sub += ' · خلصت ' + st.done;
       var href = multi ? '#/year/' + y.key : '#/grade/' + y.grades[0].id;
       return '<a class="grade-row" href="' + href + '">' +
