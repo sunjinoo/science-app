@@ -993,7 +993,8 @@
      "lesson": "ch2-09"
     },
     {
-     "title": "مبدأ لوشاتيليه"
+     "title": "مبدأ لوشاتيليه",
+     "lesson": "ch2-10"
     },
     {
      "title": "الاتزان الأيوني"
@@ -4145,11 +4146,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-08.json",
-   "audio": null,
-   "bytes": 21683,
-   "audioBytes": 0,
-   "jsonHash": "4b4ea91be0",
-   "audioHash": ""
+   "audio": "audio/ch2-08.mp3",
+   "bytes": 21741,
+   "audioBytes": 1228973,
+   "jsonHash": "c935c28ba3",
+   "audioHash": "bdf1e0df7b"
   },
   {
    "id": "ch2-09",
@@ -4163,10 +4164,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-09.json",
+   "audio": "audio/ch2-09.mp3",
+   "bytes": 20076,
+   "audioBytes": 1163558,
+   "jsonHash": "3c5e608fb3",
+   "audioHash": "14d07bc2c3"
+  },
+  {
+   "id": "ch2-10",
+   "branch": "s2b-t1",
+   "order": 46,
+   "title": "مبدأ لو شاتيليه",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-10.json",
    "audio": null,
-   "bytes": 20018,
+   "bytes": 23524,
    "audioBytes": 0,
-   "jsonHash": "b203d7088e",
+   "jsonHash": "30e69c4bbb",
    "audioHash": ""
   }
  ],
