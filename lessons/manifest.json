@@ -4087,11 +4087,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-05.json",
-   "audio": null,
-   "bytes": 24537,
-   "audioBytes": 0,
-   "jsonHash": "90736b500a",
-   "audioHash": ""
+   "audio": "audio/ch2-05.mp3",
+   "bytes": 24595,
+   "audioBytes": 1087772,
+   "jsonHash": "3b69058bda",
+   "audioHash": "42f0f66f61"
   }
  ],
  "grades": [
