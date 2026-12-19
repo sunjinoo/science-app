@@ -981,7 +981,8 @@
      "lesson": "ch2-06"
     },
     {
-     "title": "سرعة التفاعل"
+     "title": "سرعة التفاعل",
+     "lesson": "ch2-07"
     },
     {
      "title": "العوامل المؤثرة في سرعة التفاعل"
@@ -4106,10 +4107,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-06.json",
+   "audio": "audio/ch2-06.mp3",
+   "bytes": 21961,
+   "audioBytes": 1109050,
+   "jsonHash": "5de0988ed5",
+   "audioHash": "96a3b1971c"
+  },
+  {
+   "id": "ch2-07",
+   "branch": "s2b-t1",
+   "order": 43,
+   "title": "سرعة التفاعل",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-07.json",
    "audio": null,
-   "bytes": 21903,
+   "bytes": 18632,
    "audioBytes": 0,
-   "jsonHash": "194cc24e18",
+   "jsonHash": "5b16264118",
    "audioHash": ""
   }
  ],
