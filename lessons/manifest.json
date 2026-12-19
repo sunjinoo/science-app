@@ -792,7 +792,8 @@
      "lesson": "is2-03"
     },
     {
-     "title": "الغلاف الجوي ودور العلم في استدامته"
+     "title": "الغلاف الجوي ودور العلم في استدامته",
+     "lesson": "is2-04"
     }
    ]
   },
@@ -2921,6 +2922,20 @@
    "pass": 7,
    "file": "lessons/is2-03.json",
    "audio": "audio/is2-03.mp3"
+  },
+  {
+   "id": "is2-04",
+   "branch": "s1-t1",
+   "order": 14,
+   "title": "الغلاف الجوي ودور العلم في استدامته",
+   "subtitle": "إيه اللي العلم بيعمله عشان يحمي الهوا؟",
+   "level": "الأول الثانوي",
+   "minutes": 19,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/is2-04.json",
+   "audio": "audio/is2-04.mp3"
   }
  ],
  "grades": [
