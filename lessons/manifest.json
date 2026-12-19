@@ -950,7 +950,8 @@
      "lesson": "ch1-12"
     },
     {
-     "title": "بنية البلورات الأيونية"
+     "title": "بنية البلورات الأيونية",
+     "lesson": "ch1-13"
     },
     {
      "heading": "الفصل الثاني: التغير والاتزان في المادة"
@@ -3978,6 +3979,24 @@
    "audioBytes": 1437767,
    "jsonHash": "e7058dd9d3",
    "audioHash": "17badf49f8"
+  },
+  {
+   "id": "ch1-13",
+   "branch": "s2b-t1",
+   "order": 36,
+   "title": "بنية البلورات الأيونية",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 36,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-13.json",
+   "audio": null,
+   "bytes": 20656,
+   "audioBytes": 0,
+   "jsonHash": "d267d903a9",
+   "audioHash": ""
   }
  ],
  "grades": [
