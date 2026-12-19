@@ -363,6 +363,23 @@
     return n;
   }
 
+  /* وصف الصف بما فيه فعلًا: مسارات، ولا ترمين، ولا حاجة واحدة. */
+  function gradeLabel(gid) {
+    var brs = branchesOfGrade(gid);
+    var tracks = 0;
+    brs.forEach(function (b) {
+      (b.curriculum || []).forEach(function (it) {
+        if (it.heading && /^\s*المسار/.test(it.heading)) tracks++;
+      });
+    });
+    if (tracks) return tracks + (tracks === 2 ? ' مسارين' : ' مسارات');
+    var terms = brs.filter(function (b) { return /الترم/.test(b.name) || brs.length === 1; }).length;
+    if (terms === 2) return 'الترمين';
+    if (terms === 1) return 'ترم واحد';
+    if (terms > 2) return terms + ' ترم';
+    return brs.length + ' أجزاء';
+  }
+
   function gradeStats(gid) {
     var brs = branchesOfGrade(gid);
     var ready = 0, total = 0, done = 0;
@@ -420,7 +437,7 @@
         '<span class="grade-num">' + (i + 1) + '</span>' +
         '<span class="grade-body">' +
           '<b>' + esc(g.name) + '</b>' +
-          '<small>' + st.tracks + ' مسارات · ' + st.ready + ' درس جاهز</small>' +
+          '<small>' + gradeLabel(g.id) + ' · ' + st.ready + ' درس جاهز</small>' +
           '<span class="grade-bar"><span style="width:' + pct + '%"></span></span>' +
         '</span>' +
         '<span class="grade-go">›</span>' +
@@ -519,7 +536,8 @@
       var multi = y.grades.length > 1;
       var sub = multi
         ? y.grades.map(trackShort).filter(Boolean).join('، ') + ' · ' + st.ready + ' درس جاهز'
-        : (st.tracks === 1 ? st.ready + ' درس جاهز' : st.tracks + ' مسارات · ' + st.ready + ' درس جاهز');
+        : gradeLabel(y.grades[0].id) + ' · ' + st.ready + ' درس جاهز';
+      if (!multi && y.grades[0].note) sub = y.grades[0].note + ' · ' + st.ready + ' درس جاهز';
       if (st.done) sub += ' · خلصت ' + st.done;
       var href = multi ? '#/year/' + y.key : '#/grade/' + y.grades[0].id;
       return '<a class="grade-row" href="' + href + '">' +
