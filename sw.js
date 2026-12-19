@@ -4,7 +4,7 @@ importScripts('./assets/version.js');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v73';
+const BUILD_STAMP = 'v74';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
@@ -95,6 +95,13 @@ self.addEventListener('fetch', (event) => {
   let url;
   try { url = new URL(req.url); } catch (e) { return; }
   if (url.origin !== self.location.origin) return;
+
+  /* طلبات فحص النسخة (__fresh) بتتخطى الكاش تمامًا: بنجيبها من الشبكة على طول،
+     عشان الصفحة تعرف إن في نسخة جديدة بدل ما تقرا version.js القديمة من الكاش. */
+  if (url.searchParams.has('__fresh')) {
+    event.respondWith(fetch(new Request(url.href, { cache: 'no-store' })));
+    return;
+  }
 
   if (req.mode === 'navigate') {
     event.respondWith(fetch(req).catch(() => caches.match('./index.html')));

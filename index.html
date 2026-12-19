@@ -20,6 +20,48 @@ var m=document.getElementById("themeColor");if(m)m.setAttribute("content",t==="l
     if(!had || done) return; done = true; location.reload();
   });
 }catch(e){}})();
+/* التحديث: بنسجّل الـsw بإنه يجيب الملف من الشبكة على طول (updateViaCache: none)،
+   لأن GitHub Pages بيخلي المتصفح يخزّن sw.js عشر دقايق، فالجهاز القديم كان يفضل
+   على النسخة القديمة. وكمان بنقارن رقم النسخة كل شوية ولو اتغير نمسح الكاش ونعمل reload. */
+(function(){try{
+  if(!('serviceWorker' in navigator)) return;
+  var reg = null;
+  navigator.serviceWorker.register('sw.js', {updateViaCache: 'none'}).then(function(r){
+    reg = r;
+    try { r.update(); } catch (e) {}
+  }).catch(function(){});
+  var reloaded = false;
+  function checkVersion(){
+    if(document.hidden || reloaded) return;
+    fetch('assets/version.js?__fresh=1&t=' + Date.now(), {cache: 'no-store'}).then(function(r){ return r.text(); }).then(function(txt){
+      var m = txt.match(/sci-app-v\d+/);
+      if(!m) return;
+      if(!self.SCI_CACHE_VERSION || m[0] === self.SCI_CACHE_VERSION){
+        if(reg){ try { reg.update(); } catch (e) {} }
+        return;
+      }
+      var last = Number(sessionStorage.getItem('sci.forcedReload') || 0);
+      if(Date.now() - last < 60000) return;
+      sessionStorage.setItem('sci.forcedReload', String(Date.now()));
+      reloaded = true;
+      var jobs = [];
+      if(self.caches && caches.keys){
+        jobs.push(caches.keys().then(function(keys){
+          return Promise.all(keys.filter(function(k){ return k.indexOf('sci-app-') === 0; }).map(function(k){ return caches.delete(k); }));
+        }));
+      }
+      if(navigator.serviceWorker.getRegistrations){
+        jobs.push(navigator.serviceWorker.getRegistrations().then(function(rs){
+          return Promise.all(rs.map(function(x){ return x.unregister(); }));
+        }));
+      }
+      Promise.all(jobs).catch(function(){}).then(function(){ location.reload(); });
+    }).catch(function(){});
+  }
+  setTimeout(checkVersion, 1500);
+  setInterval(checkVersion, 120000);
+  document.addEventListener('visibilitychange', checkVersion);
+}catch(e){}})();
 </script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="علوم">
