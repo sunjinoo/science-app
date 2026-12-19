@@ -780,7 +780,8 @@
      "heading": "الوحدة الثانية: الغلاف الجوي"
     },
     {
-     "title": "مكونات وطبقات الغلاف الجوي"
+     "title": "مكونات وطبقات الغلاف الجوي",
+     "lesson": "is2-01"
     },
     {
      "title": "التفاعلات الكيميائية في الغلاف الجوي"
@@ -2876,6 +2877,20 @@
    "pass": 7,
    "file": "lessons/is1-10.json",
    "audio": "audio/is1-10.mp3"
+  },
+  {
+   "id": "is2-01",
+   "branch": "s1-t1",
+   "order": 11,
+   "title": "مكونات وطبقات الغلاف الجوي",
+   "subtitle": "إيه اللي فوقنا بالظبط؟",
+   "level": "الأول الثانوي",
+   "minutes": 18,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/is2-01.json",
+   "audio": "audio/is2-01.mp3"
   }
  ],
  "grades": [
