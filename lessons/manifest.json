@@ -934,7 +934,8 @@
      "lesson": "ch1-08"
     },
     {
-     "title": "ارتفاع درجة الغليان وانخفاض درجة التجمد"
+     "title": "ارتفاع درجة الغليان وانخفاض درجة التجمد",
+     "lesson": "ch1-09"
     },
     {
      "title": "الضغط الأسموزي"
@@ -3902,6 +3903,24 @@
    "audioBytes": 1514726,
    "jsonHash": "78bae5f3a7",
    "audioHash": "f748772647"
+  },
+  {
+   "id": "ch1-09",
+   "branch": "s2b-t1",
+   "order": 32,
+   "title": "ارتفاع درجة الغليان وانخفاض درجة التجمد",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 36,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-09.json",
+   "audio": null,
+   "bytes": 19525,
+   "audioBytes": 0,
+   "jsonHash": "d2ea6647b6",
+   "audioHash": ""
   }
  ],
  "grades": [
