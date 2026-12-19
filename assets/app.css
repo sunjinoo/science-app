@@ -1055,3 +1055,13 @@ html[data-theme="light"] { color-scheme: light; }
   border-radius: 8px;
 }
 .plan-head:first-child { margin-top: 4px; }
+
+/* علامة ✓ للدروس اللي الطالب خلصها */
+.plan-check {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  margin-inline-end: 6px;
+}
+.plan-row.is-done .plan-num { color: var(--accent); }

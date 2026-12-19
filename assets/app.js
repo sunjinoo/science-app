@@ -349,12 +349,26 @@
   function rememberGrade(gid) {
     try { localStorage.setItem(LAST_GRADE_KEY, gid); } catch (e) {}
   }
+  /* الدرس خلص لو الطالب قفل الشرح (اتفتح له الامتحان) أو نجح في الامتحان. */
+  function lessonFinished(id) {
+    if (isUnlocked(id)) return true;
+    var r = getRec(id);
+    var m = metaById(id);
+    var pass = (m && m.pass) || PASS_DEFAULT;
+    return r.best !== null && r.best >= pass;
+  }
+  function finishedIn(list) {
+    var n = 0;
+    (list || []).forEach(function (l) { if (lessonFinished(l.id)) n++; });
+    return n;
+  }
+
   function gradeStats(gid) {
     var brs = branchesOfGrade(gid);
     var ready = 0, total = 0, done = 0;
     var progress = readProgress();
     brs.forEach(function (b) {
-      var isBook = /-t1$/.test(b.id);
+      var isBook = b.book === true || /-t1$/.test(b.id);
       b.curriculum.forEach(function (item) {
         if (item.heading || item.coming) return;
         if (isBook) total++;
@@ -382,7 +396,9 @@
         bestSize = l.questions || 10;
       }
     });
+    var fin = finishedIn(ls);
     var chips = '<span class="chip">' + ls.length + ' جاهز</span>' +
+      (fin ? '<span class="chip chip-ok">خلصت ' + fin + '</span>' : '') +
       '<span class="chip">' + (b.curriculum || []).filter(function (it) { return !it.heading && !it.coming; }).length + ' في الخطة</span>';
     if (best !== null) chips += '<span class="chip chip-ok">أعلى نتيجة ' + best + '/' + bestSize + '</span>';
 
@@ -415,7 +431,7 @@
   var STAGE_INFO = {
     g: { name: 'ابتدائي', grades: 'الأول إلى السادس', note: 'الكائنات الحية والنباتات والضوء والصوت والقوى' },
     m: { name: 'إعدادي', grades: 'الأول إلى الثالث', note: 'الأحياء والكيمياء والفيزياء وعلوم الأرض' },
-    s: { name: 'ثانوي', grades: 'أولى وبكالوريا', note: 'الأحياء والكيمياء والفيزياء بمناهج البكالوريا' }
+    s: { name: 'ثانوي', grades: 'أولى، تانية وتالتة', note: 'العلوم المتكاملة والفيزياء والكيمياء بمناهج البكالوريا' }
   };
 
   function stageTotals(stage) {
@@ -504,6 +520,7 @@
       var sub = multi
         ? y.grades.map(trackShort).filter(Boolean).join('، ') + ' · ' + st.ready + ' درس جاهز'
         : (st.tracks === 1 ? st.ready + ' درس جاهز' : st.tracks + ' مسارات · ' + st.ready + ' درس جاهز');
+      if (st.done) sub += ' · خلصت ' + st.done;
       var href = multi ? '#/year/' + y.key : '#/grade/' + y.grades[0].id;
       return '<a class="grade-row" href="' + href + '">' +
         '<span class="grade-num">' + (i + 1) + '</span>' +
@@ -572,14 +589,12 @@
     if (!g) return renderGradeList();
     if (remember !== false) rememberGrade(gid);
     var brs = branchesOfGrade(gid);
-    /* صف فيه مسار واحد بس ملهاش لازمة شاشة المسارات: يروح على المنهج على طول. */
-    if (brs.length === 1) { location.replace('#/branch/' + brs[0].id); return; }
     var st = gradeStats(gid);
 
     appEl.innerHTML =
       '<nav class="crumbs"><a href="#/stage/' + g.id.charAt(0) + '">' + esc((STAGE_INFO[g.id.charAt(0)] || {}).name || 'المرحلة') + '</a><span>/</span><span>' + esc(g.name) + '</span></nav>' +
       '<h1 class="page-title">' + esc(g.name) + '</h1>' +
-      '<p class="page-sub">' + st.ready + ' درس جاهز.</p>' +
+      '<p class="page-sub">' + st.ready + ' درس جاهز' + (st.done ? ' · خلصت ' + st.done : '') + '.</p>' +
       '<div class="grid grid-2">' + brs.map(trackCard).join('') + '</div>' +
       '<div style="margin-top:16px"><a class="btn btn-ghost btn-block" href="#/stage/' + g.id.charAt(0) + '">كل صفوف ' + esc((STAGE_INFO[g.id.charAt(0)] || {}).name || '') + '</a></div>';
   }
@@ -591,10 +606,12 @@
   /* ---------------- subjects (first-level headings) ---------------- */
 
   var HEAD_RANKS = [
+    { re: /^\s*المسار/, rank: 0 },
     { re: /^\s*المحور/, rank: 0 },
+    { re: /^\s*المادة/, rank: 1 },
     { re: /^\s*الوحدة/, rank: 1 },
-    { re: /^\s*الفصل/, rank: 1 },
-    { re: /^\s*المفهوم/, rank: 2 }
+    { re: /^\s*الفصل/, rank: 2 },
+    { re: /^\s*المفهوم/, rank: 3 }
   ];
 
   function headingRank(text) {
@@ -646,7 +663,8 @@
       var pass = meta.pass || PASS_DEFAULT;
       var size = meta.questions || 10;
       var badge = r && r.best !== null ? ('أعلى نتيجة ' + r.best + '/' + size) : 'افتح الدرس';
-      return '<a class="plan-row is-ready" href="#/lesson/' + meta.id + '">' + num +
+      var check = lessonFinished(meta.id) ? '<span class="plan-check" aria-label="خلصت الدرس" title="خلصت الدرس">✓</span>' : '';
+      return '<a class="plan-row is-ready' + (check ? ' is-done' : '') + '" href="#/lesson/' + meta.id + '">' + check + num +
         '<span class="plan-title">' + esc(meta.title) + '</span>' +
         '<span class="plan-badge' + (r && r.best !== null && r.best >= pass ? ' is-pass' : '') + '">' + badge + '</span>' +
       '</a>';
@@ -696,7 +714,7 @@
           '<span class="branch-icon">' + (ICONS[b.icon] || '') + '</span>' +
           '<span class="branch-body">' +
             '<h3>' + esc(s.name) + '</h3>' +
-            '<p>' + s.count + ' درس</p>' +
+            '<p>' + (s.count ? s.count + ' درس' : 'قيد النشر') + '</p>' +
           '</span>' +
         '</a>';
       }).join('');
@@ -704,7 +722,8 @@
       return;
     }
 
-    appEl.innerHTML = head + (realCount ? '<div class="plan">' + rows + '</div>' : '');
+    var emptyNote = '<div class="empty">الترم ده لسه ما نزلش عليه دروس. أول ما ينزل درس، هيظهر هنا على طول.</div>';
+    appEl.innerHTML = head + (realCount ? '<div class="plan">' + rows + '</div>' : emptyNote);
   }
 
   function renderSubject(bid, at) {
@@ -745,7 +764,7 @@
         '<span class="chip chip-ok">' + readyCount + ' جاهز دلوقتي</span>' +
         '<span class="chip">' + sec.count + ' في الخطة</span>' +
       '</div>' +
-      '<div class="plan">' + rows + '</div>';
+      (sec.count ? '<div class="plan">' + rows + '</div>' : '<div class="empty">القسم ده قيد النشر: كتبه لسه ما نزلتش، ومش هنكتب حاجة من عندنا.</div>');
   }
 
   function notFound() {
@@ -995,12 +1014,13 @@
       '</div>' +
       '<p class="audio-note" id="audioNote" hidden></p>' +
       figureBlock(lesson.figure) +
+      firstFigure(lesson) +
       brief +
       '<section class="block"><h2 class="block-title">مثال محلول</h2>' + examplesBlock({ examples: firstExamples }) + '</section>' +
       '<button class="btn btn-block" type="button" id="expandBtn">الشرح الكتابي كامل</button>' +
       '<div id="fullText" hidden>' +
         '<section class="block"><h2 class="block-title">الشرح</h2><div class="card script">' +
-          lesson.explain.map(function (p) { return '<p>' + fmt(p) + '</p>'; }).join('') +
+          explainWithFigures(lesson) +
         '</div></section>' +
         '<section class="block"><h2 class="block-title">الخطوات</h2>' + stepsBlock(lesson) + '</section>' +
         '<section class="block"><h2 class="block-title">كل الأمثلة</h2>' + examplesBlock(lesson) + '</section>' +
@@ -1542,6 +1562,45 @@
   }
 
   var FIGURES = { triangle: figTriangle, circle: figCircle, plane: figPlane, numberline: figNumberline, boxplot: figBoxplot, forces: figForces };
+
+  function figSvg(f) {
+    if (!f || !f.svg) return '';
+    return '<figure class="figure">' +
+      '<div class="fig-wrap" role="img" aria-label="' + esc(f.alt || f.title || '') + '">' + f.svg + '</div>' +
+      (f.title ? '<figcaption>' + esc(f.title) + '</figcaption>' : '') +
+    '</figure>';
+  }
+
+  function figuresOf(lesson) {
+    return (lesson && lesson.figures) ? lesson.figures : [];
+  }
+
+  function firstFigure(lesson) {
+    var fs = figuresOf(lesson);
+    return fs.length ? figSvg(fs[0]) : '';
+  }
+
+  function explainWithFigures(lesson) {
+    var fs = figuresOf(lesson);
+    var byAfter = {};
+    fs.forEach(function (f, i) {
+      var k = (typeof f.after === 'number') ? f.after : i;
+      if (!byAfter[k]) byAfter[k] = [];
+      byAfter[k].push(f);
+    });
+    var paras = lesson.explain || [];
+    var html = '';
+    paras.forEach(function (p, i) {
+      html += '<p>' + fmt(p) + '</p>';
+      (byAfter[i] || []).forEach(function (f) { html += figSvg(f); });
+    });
+    /* أي شكل ملوش مكان محدد يتحط في الآخر */
+    fs.forEach(function (f, i) {
+      var k = (typeof f.after === 'number') ? f.after : i;
+      if (k >= paras.length) html += figSvg(f);
+    });
+    return html;
+  }
 
   function figureBlock(fig) {
     if (!fig) return '';
