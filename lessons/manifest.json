@@ -3878,11 +3878,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-07.json",
-   "audio": null,
-   "bytes": 19212,
-   "audioBytes": 0,
-   "jsonHash": "a914cb1af2",
-   "audioHash": ""
+   "audio": "audio/ch1-07.mp3",
+   "bytes": 19270,
+   "audioBytes": 1488502,
+   "jsonHash": "1e1172f4eb",
+   "audioHash": "2d3326a8c8"
   }
  ],
  "grades": [

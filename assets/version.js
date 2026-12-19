@@ -1,4 +1,4 @@
 /* رقم نسخة الكاش: المصدر الوحيد.
    سكربت النشر هو اللي بيغيّر الرقم هنا، وممنوع يتكتب رقم في أي ملف تاني.
    sw.js بيقراه بـimportScripts، والصفحة بتحمّله قبل app.js. */
-self.SCI_CACHE_VERSION = 'sci-app-v114';
+self.SCI_CACHE_VERSION = 'sci-app-v115';
