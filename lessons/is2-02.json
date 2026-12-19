@@ -51,23 +51,23 @@
   },
   {
    "title": "امتصاص الفوتونات",
-   "detail": "N2 وO2 والأكسجين الذري تمتص أقل من 240 nm."
+   "detail": "⁦N2⁩ و⁦O2⁩ والأكسجين الذري تمتص أقل من ⁦240 nm.⁩"
   },
   {
    "title": "تكوين الأوزون",
-   "detail": "تفكك ضوئي لـ O2 ثم ارتباط O مع O2 لينتج O3."
+   "detail": "تفكك ضوئي لـ ⁦O2⁩ ثم ارتباط ⁦O⁩ مع ⁦O2⁩ لينتج ⁦O3.⁩"
   },
   {
    "title": "حماية الأوزون",
-   "detail": "يمتص الفوتونات بين 240 و310 nm."
+   "detail": "يمتص الفوتونات بين ⁦240⁩ و⁦310 nm.⁩"
   },
   {
    "title": "تآكل الأوزون",
-   "detail": "بسبب مركبات الكلور والبروم مثل CFCs."
+   "detail": "بسبب مركبات الكلور والبروم مثل ⁦CFCs.⁩"
   },
   {
    "title": "آثار صحية",
-   "detail": "تلف DNA وسرطان الجلد، وضعف المناعة، وإعتام العدسة."
+   "detail": "تلف ⁦DNA⁩ وسرطان الجلد، وضعف المناعة، وإعتام العدسة."
   },
   {
    "title": "بروتوكول مونتريال",
@@ -81,18 +81,18 @@
  "examples": [
   {
    "title": "طول موجي يكسر الرابطة",
-   "problem": "أي طول موجي يكسر رابطة O2؟",
+   "problem": "أي طول موجي يكسر رابطة ⁦O2⁩؟",
    "lines": [
     {
-     "label": "أقل من 240 nm",
+     "label": "أقل من ⁦240 nm⁩",
      "expr": "تفكك ضوئي"
     },
     {
-     "label": "بين 240 و310 nm",
+     "label": "بين ⁦240⁩ و⁦310 nm⁩",
      "expr": "يمتصه الأوزون"
     }
    ],
-   "check": "230 nm يكسر الرابطة ✓"
+   "check": "⁦230 nm⁩ يكسر الرابطة ✓"
   },
   {
    "title": "بروتوكول مونتريال",
@@ -111,7 +111,7 @@
   },
   {
    "title": "مكيف قديم",
-   "problem": "يستخدم CFCs",
+   "problem": "يستخدم ⁦CFCs⁩",
    "lines": [
     {
      "label": "الخطر",
@@ -123,7 +123,7 @@
     },
     {
      "label": "البديل",
-     "expr": "غاز 410A"
+     "expr": "غاز ⁦410A⁩"
     }
    ],
    "check": "البدائل الآمنة تحمي الأوزون ✓"
@@ -173,10 +173,10 @@
      "أكبر من 700 nm"
     ],
     "answer": 0,
-    "why": "أقل من 240 nm."
+    "why": "أقل من ⁦240 nm.⁩"
    },
    {
-    "q": "العملية التي تكسر رابطة O2 بفعل الضوء تسمى…",
+    "q": "العملية التي تكسر رابطة ⁦O2⁩ بفعل الضوء تسمى…",
     "options": [
      "تفككًا ضوئيًا",
      "تفككًا نوويًا",
@@ -228,7 +228,7 @@
      "تغير لون العين"
     ],
     "answer": 0,
-    "why": "تلف DNA والسرطان."
+    "why": "تلف ⁦DNA⁩ والسرطان."
    },
    {
     "q": "تأثير الأشعة فوق البنفسجية على المناعة يحدث عبر…",
@@ -250,7 +250,7 @@
      "التهاب الجلد"
     ],
     "answer": 0,
-    "why": "امتصاص UV."
+    "why": "امتصاص ⁦UV.⁩"
    },
    {
     "q": "بروتوكول مونتريال هدفه…",
@@ -279,7 +279,7 @@
  "figures": [
   {
    "title": "تكوين الأوزون: تفكك ضوئي لجزيء الأكسجين ثم ارتباط الذرة بجزيء آخر",
-   "alt": "مخطط: أشعة فوق البنفسجية أقل من ٢٤٠ نانومتر تكسر جزيء O₂ إلى ذرتي أكسجين، ثم ترتبط ذرة أكسجين بجزيء O₂ لتكوين O₃",
+   "alt": "مخطط: أشعة فوق البنفسجية أقل من ٢٤٠ نانومتر تكسر جزيء ⁦O₂⁩ إلى ذرتي أكسجين، ثم ترتبط ذرة أكسجين بجزيء ⁦O₂⁩ لتكوين ⁦O₃⁩",
    "after": 5,
    "svg": "<svg viewBox=\"0 0 640 320\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تكوين الأوزون في الستراتوسفير</text>\n  <circle cx=\"560\" cy=\"70\" r=\"26\"/>\n  <text x=\"560\" y=\"76\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الشمس</text>\n  <path d=\"M530 82l-90 34\" stroke-dasharray=\"6 5\" stroke-width=\"2\"/>\n  <text x=\"470\" y=\"106\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">⁦UV⁩ أقل من ⁦240⁩ ⁦nm⁩</text>\n  <rect x=\"230\" y=\"110\" width=\"120\" height=\"46\" rx=\"10\"/>\n  <text x=\"290\" y=\"139\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">O₂</text>\n  <path d=\"M290 156v40\" stroke-width=\"2\"/>\n  <path d=\"M290 196l-6-10M290 196l6-10\" stroke-width=\"2\"/>\n  <text x=\"360\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تفكك ضوئي</text>\n  <rect x=\"200\" y=\"200\" width=\"90\" height=\"46\" rx=\"10\"/>\n  <text x=\"245\" y=\"229\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">O</text>\n  <rect x=\"330\" y=\"200\" width=\"90\" height=\"46\" rx=\"10\"/>\n  <text x=\"375\" y=\"229\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">O</text>\n  <path d=\"M245 246v30M375 246v30\" stroke-width=\"2\"/>\n  <rect x=\"230\" y=\"276\" width=\"160\" height=\"34\" rx=\"8\"/>\n  <text x=\"310\" y=\"299\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">⁦O₃⁩ الأوزون</text>\n  <text x=\"470\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ذرة ⁦O⁩ + جزيء ⁦O₂⁩ ← ⁦O₃⁩</text>\n</svg>"
   },

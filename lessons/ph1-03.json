@@ -40,23 +40,23 @@
  "steps": [
   {
    "title": "زاوية الإطلاق",
-   "detail": "نحلل V0 إلى مركبة أفقية V0 cos θ ومركبة رأسية V0 sin θ."
+   "detail": "نحلل ⁦V0⁩ إلى مركبة أفقية ⁦V0 cos θ⁩ ومركبة رأسية ⁦V0 sin θ.⁩"
   },
   {
    "title": "الأفقي منتظم",
-   "detail": "x = V0 cos θ × t، والسرعة الأفقية لا تتغير."
+   "detail": "⁦x = V0 cos θ × t⁩، والسرعة الأفقية لا تتغير."
   },
   {
    "title": "الرأسي متغير",
-   "detail": "Vy = V0 sin θ − g t، و y = V0 sin θ × t − ½ g t²."
+   "detail": "⁦Vy = V0 sin θ − g t⁩، و ⁦y = V0 sin θ × t −⁩ ½ ⁦g t².⁩"
   },
   {
    "title": "عند القمة",
-   "detail": "Vy = 0 بينما Vx = V0 cos θ، فالكرة لا تسكن."
+   "detail": "⁦Vy = 0⁩ بينما ⁦Vx = V0 cos θ⁩، فالكرة لا تسكن."
   },
   {
    "title": "زمن الصعود",
-   "detail": "t_up = V0 sin θ ÷ g، والزمن الكلي = 2 × t_up."
+   "detail": "⁦t⁩_⁦up = V0 sin θ ÷ g⁩، والزمن الكلي ⁦= 2 × t⁩_⁦up.⁩"
   },
   {
    "title": "أقصى ارتفاع",
@@ -64,70 +64,70 @@
   },
   {
    "title": "المدى الأفقي",
-   "detail": "R = V0 cos θ × الزمن الكلي."
+   "detail": "⁦R = V0 cos θ ×⁩ الزمن الكلي."
   }
  ],
  "examples": [
   {
    "title": "مثال الكتاب",
-   "problem": "كرة بسرعة 19.6 م/ث وزاوية ⁦30°⁩ و g = 9.8 م/ث²",
+   "problem": "كرة بسرعة ⁦19.6⁩ م/ث وزاوية ⁦30°⁩ و ⁦g = 9.8⁩ م/ث⁦²⁩",
    "lines": [
     {
      "label": "Vy0",
-     "expr": "19.6 × sin ⁦30°⁩ = 9.8 م/ث"
+     "expr": "⁦19.6 × sin⁩ ⁦30°⁩ ⁦= 9.8⁩ م/ث"
     },
     {
      "label": "t_up",
-     "expr": "9.8 ÷ 9.8 = 1.0 ث"
+     "expr": "⁦9.8 ÷ 9.8 = 1.0⁩ ث"
     },
     {
      "label": "الزمن الكلي",
-     "expr": "2 × 1.0 = 2.0 ث"
+     "expr": "⁦2 × 1.0 = 2.0⁩ ث"
     },
     {
      "label": "R",
-     "expr": "19.6 × cos ⁦30°⁩ × 2.0 ≈ 34 م"
+     "expr": "⁦19.6 × cos⁩ ⁦30°⁩ ⁦× 2.0 ≈ 34⁩ م"
     }
    ],
-   "check": "الزمن الكلي 2.0 ث والمدى ≈ 34 م ✓"
+   "check": "الزمن الكلي ⁦2.0⁩ ث والمدى ⁦≈ 34⁩ م ✓"
   },
   {
    "title": "حاول بنفسك",
-   "problem": "نفس السرعة 19.6 م/ث بزاوية ⁦60°⁩ مع الأفقي (√3 ≈ 1.73)",
+   "problem": "نفس السرعة ⁦19.6⁩ م/ث بزاوية ⁦60°⁩ مع الأفقي ⁦(√3 ≈ 1.73)⁩",
    "lines": [
     {
      "label": "Vx",
-     "expr": "19.6 × cos ⁦60°⁩ = 9.8 م/ث"
+     "expr": "⁦19.6 × cos⁩ ⁦60°⁩ ⁦= 9.8⁩ م/ث"
     },
     {
      "label": "t_up",
-     "expr": "19.6 × sin ⁦60°⁩ ÷ 9.8 ≈ 1.73 ث"
+     "expr": "⁦19.6 × sin⁩ ⁦60°⁩ ⁦÷ 9.8 ≈ 1.73⁩ ث"
     },
     {
      "label": "h",
-     "expr": "(16.97)² ÷ 19.6 ≈ 14.7 م"
+     "expr": "⁦(16.97)² ÷ 19.6 ≈ 14.7⁩ م"
     },
     {
      "label": "R",
-     "expr": "9.8 × 3.46 ≈ 34 م"
+     "expr": "⁦9.8 × 3.46 ≈ 34⁩ م"
     }
    ],
-   "check": "t_up ≈ 1.73 ث و h ≈ 14.7 م و R ≈ 34 م ✓"
+   "check": "⁦t⁩_⁦up ≈ 1.73⁩ ث و ⁦h ≈ 14.7⁩ م و ⁦R ≈ 34⁩ م ✓"
   },
   {
    "title": "تطبيق سريع",
-   "problem": "كرة تُزلق بسرعة 14 م/ث بزاوية ⁦30°⁩، أوجد مركبتي سرعتها الابتدائية",
+   "problem": "كرة تُزلق بسرعة ⁦14⁩ م/ث بزاوية ⁦30°⁩، أوجد مركبتي سرعتها الابتدائية",
    "lines": [
     {
      "label": "Vx",
-     "expr": "14 × cos ⁦30°⁩ ≈ 12.1 م/ث"
+     "expr": "⁦14 × cos⁩ ⁦30°⁩ ⁦≈ 12.1⁩ م/ث"
     },
     {
      "label": "Vy",
-     "expr": "14 × sin ⁦30°⁩ = 7.0 م/ث"
+     "expr": "⁦14 × sin⁩ ⁦30°⁩ ⁦= 7.0⁩ م/ث"
     }
    ],
-   "check": "Vx ≈ 12.1 و Vy = 7.0 م/ث ✓"
+   "check": "⁦Vx ≈ 12.1⁩ و ⁦Vy = 7.0⁩ م/ث ✓"
   }
  ],
  "warn": {
@@ -166,7 +166,7 @@
     "why": "Vx = V0 cos θ."
    },
    {
-    "q": "كرة تُقذف بسرعة 19.6 م/ث بزاوية ⁦30°⁩ و g = 9.8 م/ث². زمن الصعود يساوي…",
+    "q": "كرة تُقذف بسرعة ⁦19.6⁩ م/ث بزاوية ⁦30°⁩ و ⁦g = 9.8⁩ م/ث⁦².⁩ زمن الصعود يساوي…",
     "options": [
      "2.0 ث",
      "1.0 ث",
@@ -174,7 +174,7 @@
      "9.8 ث"
     ],
     "answer": 1,
-    "why": "Vy0 = 9.8، والزمن 9.8 ÷ 9.8 = 1.0 ث."
+    "why": "⁦Vy0 = 9.8⁩، والزمن ⁦9.8 ÷ 9.8 = 1.0⁩ ث."
    },
    {
     "q": "في الحالة السابقة، الزمن الكلي للطيران يساوي…",
@@ -196,10 +196,10 @@
      "34 م"
     ],
     "answer": 3,
-    "why": "19.6 × cos ⁦30°⁩ × 2.0 ≈ 34 م."
+    "why": "⁦19.6 × cos⁩ ⁦30°⁩ ⁦× 2.0 ≈ 34⁩ م."
    },
    {
-    "q": "كرة تُزلق بسرعة 14 م/ث بزاوية ⁦30°⁩ مع الأفقي، مركبتها الرأسية تساوي…",
+    "q": "كرة تُزلق بسرعة ⁦14⁩ م/ث بزاوية ⁦30°⁩ مع الأفقي، مركبتها الرأسية تساوي…",
     "options": [
      "12.1 م/ث",
      "14 م/ث",
@@ -207,7 +207,7 @@
      "28 م/ث"
     ],
     "answer": 2,
-    "why": "14 × sin ⁦30°⁩ = 7.0 م/ث."
+    "why": "⁦14 × sin⁩ ⁦30°⁩ ⁦= 7.0⁩ م/ث."
    },
    {
     "q": "في نشاط التصوير بالفيديو، الإزاحة الأفقية للكرة بين إطارين متتاليين تكون…",
@@ -251,7 +251,7 @@
      "يزداد"
     ],
     "answer": 3,
-    "why": "t = 2 V0 sin θ ÷ g تزيد مع الزاوية."
+    "why": "⁦t = 2 V0 sin θ ÷ g⁩ تزيد مع الزاوية."
    },
    {
     "q": "شظايا قذيفة تنفجرت في الهواء: أي العبارات صحيح؟",
@@ -280,13 +280,13 @@
  "figures": [
   {
    "title": "تحليل سرعة المقذوف بزاوية عند الإطلاق وعند القمة وعند الهبوط",
-   "alt": "مسار مكافئ لكرة مقذوفة بزاوية: سهم السرعة الابتدائية V0 عند الإطلاق مع الزاوية θ، وعند القمة سهم أفقي Vx يساوي V0 cos θ مع Vy صفر، وعلى فرع الهبوط سهم أفقي Vx وسهم رأسي Vy لأسفل",
+   "alt": "مسار مكافئ لكرة مقذوفة بزاوية: سهم السرعة الابتدائية ⁦V0⁩ عند الإطلاق مع الزاوية ⁦θ⁩، وعند القمة سهم أفقي ⁦Vx⁩ يساوي ⁦V0 cos θ⁩ مع ⁦Vy⁩ صفر، وعلى فرع الهبوط سهم أفقي ⁦Vx⁩ وسهم رأسي ⁦Vy⁩ لأسفل",
    "after": 2,
    "svg": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <path d=\"M50 300h580\" stroke-width=\"2\"/>\n  <path d=\"M50 300C120 120 250 120 320 300\" stroke-dasharray=\"8 6\" stroke-width=\"2.5\"/>\n  <path d=\"M50 300l78-52\" stroke-width=\"3\"/>\n  <path d=\"M128 248l-17 2M128 248l-3 17\" stroke-width=\"3\"/>\n  <text x=\"146\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">V0</text>\n  <text x=\"96\" y=\"286\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">θ</text>\n  <circle cx=\"185\" cy=\"165\" r=\"7\" fill=\"currentColor\"/>\n  <path d=\"M185 165h80\" stroke-width=\"3\"/>\n  <path d=\"M265 165l-14-7M265 165l-14 7\" stroke-width=\"3\"/>\n  <text x=\"222\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vx = V0 cos θ</text>\n  <text x=\"176\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vy = 0</text>\n  <circle cx=\"272\" cy=\"224\" r=\"7\" fill=\"currentColor\"/>\n  <path d=\"M272 224h80\" stroke-width=\"3\"/>\n  <path d=\"M352 224l-14-7M352 224l-14 7\" stroke-width=\"3\"/>\n  <text x=\"312\" y=\"208\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vx</text>\n  <path d=\"M272 224v64\" stroke-width=\"3\"/>\n  <path d=\"M272 288l-7-14M272 288l7-14\" stroke-width=\"3\"/>\n  <text x=\"252\" y=\"262\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vy</text>\n</svg>"
   },
   {
-   "title": "زمن الصعود يساوي زمن الهبوط والمدى الأفقي R",
-   "alt": "مسار مكافئ من الإطلاق إلى الهبوط، خط رأسي متقطع عند القمة يمثل أقصى ارتفاع h، وخط أفقي أسفل المسار يمثل المدى R، ومكتوب أعلى الرسم أن زمن الصعود يساوي زمن الهبوط وأن الزمن الكلي ضعف زمن الصعود",
+   "title": "زمن الصعود يساوي زمن الهبوط والمدى الأفقي ⁦R⁩",
+   "alt": "مسار مكافئ من الإطلاق إلى الهبوط، خط رأسي متقطع عند القمة يمثل أقصى ارتفاع ⁦h⁩، وخط أفقي أسفل المسار يمثل المدى ⁦R⁩، ومكتوب أعلى الرسم أن زمن الصعود يساوي زمن الهبوط وأن الزمن الكلي ضعف زمن الصعود",
    "after": 4,
    "svg": "<svg viewBox=\"0 0 680 360\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">زمن الصعود يساوي زمن الهبوط</text>\n  <text x=\"340\" y=\"80\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الزمن الكلي للطيران ضعف زمن الصعود</text>\n  <path d=\"M70 280h540\" stroke-width=\"2\"/>\n  <path d=\"M110 280C150 120 340 120 380 280\" stroke-dasharray=\"8 6\" stroke-width=\"2.5\"/>\n  <circle cx=\"110\" cy=\"280\" r=\"7\" fill=\"currentColor\"/>\n  <circle cx=\"245\" cy=\"160\" r=\"7\" fill=\"currentColor\"/>\n  <circle cx=\"380\" cy=\"280\" r=\"7\" fill=\"currentColor\"/>\n  <path d=\"M245 160v120\" stroke-dasharray=\"5 5\" stroke-width=\"2\"/>\n  <text x=\"245\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أقصى ارتفاع h</text>\n  <path d=\"M110 314h270\" stroke-width=\"2.5\"/>\n  <path d=\"M110 314l12-6M110 314l12 6\" stroke-width=\"2.5\"/>\n  <path d=\"M380 314l-12-6M380 314l-12 6\" stroke-width=\"2.5\"/>\n  <text x=\"245\" y=\"344\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المدى الأفقي يساوي المركبة الأفقية للسرعة في الزمن الكلي</text>\n</svg>"
   }

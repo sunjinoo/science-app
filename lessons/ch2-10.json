@@ -54,22 +54,22 @@
  "examples": [
   {
    "title": "المثال المحلول: إزاحة الاتزان بالتركيز",
-   "problem": "في أي اتجاه يزح الاتزان في الأنظمة دي: (i) 2O₃ ⇌ 3O₂ مع إضافة أكسجين، (ii) 2SO₂ + O₂ ⇌ 2SO₃ مع إضافة عامل حفاز، (iii) NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ مع إضافة كلوريد الأمونيوم.",
+   "problem": "في أي اتجاه يزح الاتزان في الأنظمة دي: ⁦(i) 2O₃ ⇌ 3O₂⁩ مع إضافة أكسجين، ⁦(ii) 2SO₂ + O₂ ⇌ 2SO₃⁩ مع إضافة عامل حفاز، ⁦(iii) NH₃ + H₂O ⇌ NH₄⁺ + OH⁻⁩ مع إضافة كلوريد الأمونيوم.",
    "lines": [
     {
-     "label": "(i) إضافة أكسجين",
+     "label": "⁦(i)⁩ إضافة أكسجين",
      "expr": "الاتزان يزح في الاتجاه الذي يقلل تركيز الأكسجين، يعني ناحية اليسار"
     },
     {
-     "label": "(ii) إضافة عامل حفاز",
+     "label": "⁦(ii)⁩ إضافة عامل حفاز",
      "expr": "لا يتأثر الاتزان، الحفاز بيسرّع الوصول بس"
     },
     {
-     "label": "(iii) إضافة كلوريد الأمونيوم",
+     "label": "⁦(iii)⁩ إضافة كلوريد الأمونيوم",
      "expr": "بيدوب ويطلّع أيونات أمونيوم، فتركيزها يزيد، والاتزان يزح ناحية اليسار"
     }
    ],
-   "check": "في (iii) الملح بيزوّد أيونات الأمونيوم في المحلول، والنظام بيستهلكها بالرجوع للمتفاعلات."
+   "check": "في ⁦(iii)⁩ الملح بيزوّد أيونات الأمونيوم في المحلول، والنظام بيستهلكها بالرجوع للمتفاعلات."
   },
   {
    "title": "المثال المحلول: الحرارة والسرعة في تصنيع الأمونيا",
@@ -92,7 +92,7 @@
   },
   {
    "title": "المثال المحلول: الغاز الخامل",
-   "problem": "نظام N₂O₄ ⇌ 2NO₂ في حالة اتزان. أضفنا أرجون مرة عند ثبات الحجم ومرة عند ثبات الضغط الكلي. إيه اللي يحصل في الحالتين؟",
+   "problem": "نظام ⁦N₂O₄ ⇌ 2NO₂⁩ في حالة اتزان. أضفنا أرجون مرة عند ثبات الحجم ومرة عند ثبات الضغط الكلي. إيه اللي يحصل في الحالتين؟",
    "lines": [
     {
      "label": "عند ثبات الحجم",
@@ -100,7 +100,7 @@
     },
     {
      "label": "عند ثبات الضغط الكلي",
-     "expr": "الحجم يزيد بمقدار الأرجون المضاف، فالضغوط الجزئية تقل، والاتزان يزح ناحية العدد الأكبر من الجزيئات، يعني ناحية NO₂ (يمينًا)"
+     "expr": "الحجم يزيد بمقدار الأرجون المضاف، فالضغوط الجزئية تقل، والاتزان يزح ناحية العدد الأكبر من الجزيئات، يعني ناحية ⁦NO₂ (⁩يمينًا)"
     }
    ],
    "check": "الفرق كله في إن الحجم ثابت ولا الضغط ثابت، وده اللي بيحدد إذا كان للغاز الخامل تأثير ولا لأ."
@@ -153,7 +153,7 @@
     "why": "الضغط العالي بيفضل الحجم الأقل، يعني الجزيئات الأقل."
    },
    {
-    "q": "للتفاعل H₂(g) + I₂(g) ⇌ 2HI(g)، تأثير زيادة الضغط على الاتزان:",
+    "q": "للتفاعل ⁦H₂(g) + I₂(g) ⇌ 2HI(g)⁩، تأثير زيادة الضغط على الاتزان:",
     "options": [
      "لا يتأثر لأن عدد الجزيئات متساوٍ",
      "يزح ناحية اليمين",
@@ -197,7 +197,7 @@
     "why": "التراكيز والضغوط الجزئية ما بتتغيرش."
    },
    {
-    "q": "إضافة غاز خامل عند ثبات الضغط الكلي لنظام N₂O₄ ⇌ 2NO₂ تزح الاتزان:",
+    "q": "إضافة غاز خامل عند ثبات الضغط الكلي لنظام ⁦N₂O₄ ⇌ 2NO₂⁩ تزح الاتزان:",
     "options": [
      "ناحية NO₂",
      "ناحية N₂O₄",
@@ -208,7 +208,7 @@
     "why": "الحجم يزيد والضغوط الجزئية تقل، فيتزح ناحية العدد الأكبر من الجزيئات."
    },
    {
-    "q": "في تصنيع الأمونيا N₂ + 3H₂ ⇌ 2NH₃ (ΔH = ⁦−92⁩ kJ)، الظروف اللي تزوّد الناتج هي:",
+    "q": "في تصنيع الأمونيا ⁦N₂ + 3H₂ ⇌ 2NH₃ (ΔH =⁩ ⁦−92⁩ ⁦kJ)⁩، الظروف اللي تزوّد الناتج هي:",
     "options": [
      "ضغط عالي وحرارة منخفضة",
      "ضغط منخفض وحرارة عالية",
@@ -230,7 +230,7 @@
     "why": "الحرارة المنخفضة جدًا بتخلي السرعة صغيرة جدًا."
    },
    {
-    "q": "للتفاعل 2O₃ ⇌ 3O₂، إضافة أكسجين تزح الاتزان:",
+    "q": "للتفاعل ⁦2O₃ ⇌ 3O₂⁩، إضافة أكسجين تزح الاتزان:",
     "options": [
      "يسارًا",
      "يمينًا",
@@ -241,7 +241,7 @@
     "why": "النظام بيستهلك الأكسجين المضاف بالرجوع لليسار."
    },
    {
-    "q": "زيادة تركيز NH₄⁺ في التفاعل NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ تزح الاتزان:",
+    "q": "زيادة تركيز ⁦NH₄⁺⁩ في التفاعل ⁦NH₃ + H₂O ⇌ NH₄⁺ + OH⁻⁩ تزح الاتزان:",
     "options": [
      "يسارًا",
      "يمينًا",
@@ -262,13 +262,13 @@
   },
   {
    "title": "تأثير الضغط على اتزان الغازات",
-   "alt": "مقارنة بين وعاء قبل زيادة الضغط ووعاء بعده في تفاعل N₂O₄ ⇌ 2NO₂، والضغط العالي بيزح الاتزان ناحية العدد الأقل من الجزيئات.",
+   "alt": "مقارنة بين وعاء قبل زيادة الضغط ووعاء بعده في تفاعل ⁦N₂O₄ ⇌ 2NO₂⁩، والضغط العالي بيزح الاتزان ناحية العدد الأقل من الجزيئات.",
    "after": 8,
    "svg": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تأثير الضغط على اتزان الغازات</text>\n  <rect x=\"420\" y=\"90\" width=\"240\" height=\"150\" rx=\"8\"/>\n  <rect x=\"60\" y=\"90\" width=\"240\" height=\"150\" rx=\"8\"/>\n  <path d=\"M420 90h240\" stroke-width=\"3\"/>\n  <path d=\"M60 90h240\" stroke-width=\"3\"/>\n  <text x=\"540\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قبل زيادة الضغط</text>\n  <text x=\"180\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">بعد زيادة الضغط</text>\n  <circle cx=\"460\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/><circle cx=\"510\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/>\n  <circle cx=\"560\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/><circle cx=\"610\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/>\n  <circle cx=\"460\" cy=\"185\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"500\" cy=\"185\" r=\"5\" stroke-width=\"1.4\"/>\n  <circle cx=\"540\" cy=\"185\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"580\" cy=\"185\" r=\"5\" stroke-width=\"1.4\"/>\n  <circle cx=\"620\" cy=\"185\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"480\" cy=\"215\" r=\"5\" stroke-width=\"1.4\"/>\n  <circle cx=\"560\" cy=\"215\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"610\" cy=\"215\" r=\"5\" stroke-width=\"1.4\"/>\n  <circle cx=\"105\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/><circle cx=\"155\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/>\n  <circle cx=\"205\" cy=\"130\" r=\"10\" stroke-width=\"1.4\"/>\n  <circle cx=\"110\" cy=\"190\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"150\" cy=\"190\" r=\"5\" stroke-width=\"1.4\"/>\n  <circle cx=\"190\" cy=\"190\" r=\"5\" stroke-width=\"1.4\"/><circle cx=\"230\" cy=\"190\" r=\"5\" stroke-width=\"1.4\"/>\n  <path d=\"M400 165h-24\" stroke-width=\"1.6\"/><path d=\"M382 159l-12 6 12 6z\" fill=\"currentColor\" stroke=\"none\"/>\n  <text x=\"540\" y=\"268\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">حجم أكبر وعدد جزيئات أكبر</text>\n  <text x=\"180\" y=\"268\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">حجم أقل وعدد جزيئات أقل</text>\n  <text x=\"360\" y=\"296\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">N₂O₄ ⇌ 2NO₂</text>\n  <text x=\"360\" y=\"322\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الضغط العالي بيزح الاتزان ناحية العدد الأقل من الجزيئات، يعني ناحية N₂O₄</text>\n</svg>"
   },
   {
    "title": "نسبة الأمونيا عند الاتزان",
-   "alt": "رسمان صغيران: نسبة الأمونيا بتزيد مع زيادة الضغط، وبتقل مع زيادة درجة الحرارة، في تفاعل N₂ + 3H₂ ⇌ 2NH₃ الطارد للحرارة.",
+   "alt": "رسمان صغيران: نسبة الأمونيا بتزيد مع زيادة الضغط، وبتقل مع زيادة درجة الحرارة، في تفاعل ⁦N₂ + 3H₂ ⇌ 2NH₃⁩ الطارد للحرارة.",
    "after": 12,
    "svg": "<svg viewBox=\"0 0 720 360\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">نسبة الأمونيا عند الاتزان</text>\n  <text x=\"545\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مع زيادة الضغط</text>\n  <text x=\"180\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مع زيادة الحرارة</text>\n  <path d=\"M400 285V70\" stroke-width=\"1.5\"/>\n  <path d=\"M400 285h270\" stroke-width=\"1.5\"/>\n  <path d=\"M40 285V70\" stroke-width=\"1.5\"/>\n  <path d=\"M40 285h270\" stroke-width=\"1.5\"/>\n  <path d=\"M410 272C480 250 540 160 660 82\" stroke-width=\"2.4\"/>\n  <path d=\"M50 92C120 118 200 245 300 276\" stroke-width=\"2.4\"/>\n  <text x=\"535\" y=\"308\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الضغط</text>\n  <text x=\"175\" y=\"308\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">درجة الحرارة</text>\n  <text x=\"470\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الناتج يزيد</text>\n  <text x=\"112\" y=\"252\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الناتج يقل</text>\n  <text x=\"360\" y=\"336\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">N₂ + 3H₂ ⇌ 2NH₃   ΔH = −92 kJ</text>\n</svg>"
   }

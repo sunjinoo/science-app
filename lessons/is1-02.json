@@ -43,7 +43,7 @@
   },
   {
    "title": "نسب الكتلة",
-   "detail": "88.89% أكسجين و11.11% هيدروجين."
+   "detail": "⁦88.89%⁩ أكسجين و⁦11.11%⁩ هيدروجين."
   },
   {
    "title": "القطبية",
@@ -67,7 +67,7 @@
   },
   {
    "title": "اتزان الماء",
-   "detail": "H+ وOH− بتركيزات متساوية، والماء النقي متعادل."
+   "detail": "⁦H+⁩ و⁦OH−⁩ بتركيزات متساوية، والماء النقي متعادل."
   },
   {
    "title": "التحلل المائي",
@@ -75,7 +75,7 @@
   },
   {
    "title": "pH",
-   "detail": "من 0 إلى 14؛ 7 متعادل، أقل حمضي، أكبر قاعدي."
+   "detail": "من ⁦0⁩ إلى ⁦14⁩؛ ⁦7⁩ متعادل، أقل حمضي، أكبر قاعدي."
   }
  ],
  "examples": [
@@ -100,19 +100,19 @@
   },
   {
    "title": "تصنيف المحلول",
-   "problem": "كلوريد الأمونيوم NH4Cl في الماء",
+   "problem": "كلوريد الأمونيوم ⁦NH4Cl⁩ في الماء",
    "lines": [
     {
-     "label": "تركيز H+",
+     "label": "تركيز ⁦H+⁩",
      "expr": "يزيد"
     },
     {
-     "label": "تركيز OH−",
+     "label": "تركيز ⁦OH−⁩",
      "expr": "يقل"
     },
     {
      "label": "pH",
-     "expr": "أقل من 7"
+     "expr": "أقل من ⁦7⁩"
     }
    ],
    "check": "ملح حمضي ← محلول حمضي ✓"
@@ -123,7 +123,7 @@
    "lines": [
     {
      "label": "الكتلة الجزيئية",
-     "expr": "H2S أكبر"
+     "expr": "⁦H2S⁩ أكبر"
     },
     {
      "label": "الروابط الهيدروجينية",
@@ -131,7 +131,7 @@
     },
     {
      "label": "درجة الغليان",
-     "expr": "الماء ⁦100°C⁩ وH2S ⁦-61°C⁩"
+     "expr": "الماء ⁦100°C⁩ و⁦H2S⁩ ⁦-61°C⁩"
     }
    ],
    "check": "الروابط الهيدروجينية بترفع الغليان ✓"
@@ -170,7 +170,7 @@
      "66.67%"
     ],
     "answer": 0,
-    "why": "88.89% أكسجين."
+    "why": "⁦88.89%⁩ أكسجين."
    },
    {
     "q": "الزاوية بين رابطتي الهيدروجين في جزيء الماء تساوي نحو…",
@@ -181,7 +181,7 @@
      "⁦120°⁩"
     ],
     "answer": 0,
-    "why": "104.5 درجة."
+    "why": "⁦104.5⁩ درجة."
    },
    {
     "q": "ترجع قطبية جزيء الماء إلى أن…",
@@ -261,7 +261,7 @@
     "why": "تساوي التركيزين."
    },
    {
-    "q": "محلول قيمة pH له 3 يكون…",
+    "q": "محلول قيمة ⁦pH⁩ له ⁦3⁩ يكون…",
     "options": [
      "حمضيًا",
      "قاعديًا",
@@ -269,7 +269,7 @@
      "لا يمكن الحكم"
     ],
     "answer": 0,
-    "why": "أقل من 7 حمضي."
+    "why": "أقل من ⁦7⁩ حمضي."
    },
    {
     "q": "عند إضافة ملح بيكربونات الصوديوم للماء يصبح المحلول قاعديًا، وهذا يعني أن…",
@@ -286,7 +286,7 @@
  },
  "figures": [
   {
-   "title": "قطبية جزيء الماء: الأكسجين سالب جزئيًا والهيدروجين موجب جزئيًا، والزاوية ١٠٤٫٥°",
+   "title": "قطبية جزيء الماء: الأكسجين سالب جزئيًا والهيدروجين موجب جزئيًا، والزاوية ١٠٤٫٥⁦°⁩",
    "alt": "رسم جزيء ماء: ذرة أكسجين في المنتصف عليها شحنة سالبة جزئية، وذرتا هيدروجين أعلى اليمين وأعلى اليسار عليهما شحنة موجبة جزئية، والزاوية بين الرابطتين ١٠٤٫٥ درجة",
    "after": 3,
    "svg": "<svg viewBox=\"0 0 640 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"30\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قطبية جزيء الماء</text>\n  <circle cx=\"320\" cy=\"170\" r=\"36\"/>\n  <text x=\"320\" y=\"166\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أكسجين</text>\n  <text x=\"320\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">δ−</text>\n  <circle cx=\"238\" cy=\"96\" r=\"26\"/>\n  <text x=\"238\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هيدروجين</text>\n  <text x=\"238\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">δ+</text>\n  <circle cx=\"402\" cy=\"96\" r=\"26\"/>\n  <text x=\"402\" y=\"94\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هيدروجين</text>\n  <text x=\"402\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">δ+</text>\n  <path d=\"M258 118l36 34M382 118l-36 34\"/>\n  <text x=\"320\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الزاوية بين الرابطتين ١٠٤٫٥°</text>\n  <text x=\"470\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الأكسجين أعلى سالبية كهربية</text>\n</svg>"

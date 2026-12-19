@@ -45,11 +45,11 @@
   },
   {
    "title": "في مسائل البارومتر",
-   "detail": "اربط دائمًا 1.013×10⁵ Pa بـ 760 mm، واكتب التناسب: الضغط الأول ÷ الضغط التاني = الارتفاع الأول ÷ الارتفاع التاني."
+   "detail": "اربط دائمًا ⁦1.013×10⁵ Pa⁩ بـ ⁦760 mm⁩، واكتب التناسب: الضغط الأول ÷ الضغط التاني = الارتفاع الأول ÷ الارتفاع التاني."
   },
   {
    "title": "لو دخل غاز في الأنبوب",
-   "detail": "اطرح ضغط الغاز من 760 mm مباشرة لو الغاز بالمليمتر زئبق: ⁦h = 760 − P(غاز)⁩."
+   "detail": "اطرح ضغط الغاز من ⁦760 mm⁩ مباشرة لو الغاز بالمليمتر زئبق: ⁦h = 760 − P(غاز)⁩."
   },
   {
    "title": "في أسئلة المقارنة بين المواد",
@@ -82,7 +82,7 @@
   },
   {
    "title": "المثال المحلول: ارتفاع الزئبق عند ضغط أقل",
-   "problem": "في بارومتر زئبقي، ارتفاع الزئبق 760 mm عند ضغط جوي 1.013×10⁵ Pa. احسب الارتفاع h عند ضغط جوي 3.039×10⁴ Pa.",
+   "problem": "في بارومتر زئبقي، ارتفاع الزئبق ⁦760 mm⁩ عند ضغط جوي ⁦1.013×10⁵ Pa.⁩ احسب الارتفاع ⁦h⁩ عند ضغط جوي ⁦3.039×10⁴ Pa.⁩",
    "lines": [
     {
      "label": "التناسب",
@@ -97,11 +97,11 @@
      "expr": "h = 228 mm"
     }
    ],
-   "check": "228 mm، والعلاقة طردية فانخفاض الضغط بينزّل عمود الزئبق."
+   "check": "⁦228 mm⁩، والعلاقة طردية فانخفاض الضغط بينزّل عمود الزئبق."
   },
   {
    "title": "المثال المحلول: إدخال إيثر في الأنبوب",
-   "problem": "أنبوب بارومتر طوله 1 m مقلوب في حوض زئبق، والضغط الجوي 1.013×10⁵ Pa. أُدخل إيثر في الفراغ العلوي فضغط بخاره المشبع 65 mmHg عند ⁦25 °C⁩. احسب قيمة h.",
+   "problem": "أنبوب بارومتر طوله ⁦1 m⁩ مقلوب في حوض زئبق، والضغط الجوي ⁦1.013×10⁵ Pa.⁩ أُدخل إيثر في الفراغ العلوي فضغط بخاره المشبع ⁦65 mmHg⁩ عند ⁦25 °C⁩. احسب قيمة ⁦h.⁩",
    "lines": [
     {
      "label": "قبل الإدخال",
@@ -109,7 +109,7 @@
     },
     {
      "label": "ضغط بخار الإيثر",
-     "expr": "65 mmHg، وبيضغط على سطح الزئبق فينزّله"
+     "expr": "⁦65 mmHg⁩، وبيضغط على سطح الزئبق فينزّله"
     },
     {
      "label": "بعد الإدخال",
@@ -120,7 +120,7 @@
      "expr": "h = 695 mm"
     }
    ],
-   "check": "695 mm. لاحظ إن ضغط بخار الإيثر ثابت عند ⁦25 °C⁩، واللي اتغيّر هو الارتفاع."
+   "check": "⁦695 mm.⁩ لاحظ إن ضغط بخار الإيثر ثابت عند ⁦25 °C⁩، واللي اتغيّر هو الارتفاع."
   }
  ],
  "warn": {
@@ -157,7 +157,7 @@
      "1013 Pa"
     ],
     "answer": 0,
-    "why": "الضغط الجوي 1 atm = 1.013×10⁵ Pa = 1013 hPa."
+    "why": "الضغط الجوي ⁦1 atm = 1.013×10⁵ Pa = 1013 hPa.⁩"
    },
    {
     "q": "ضغط البخار المشبع هو:",
@@ -223,7 +223,7 @@
      "1.013×10³ Pa"
     ],
     "answer": 0,
-    "why": "عند 1 atm يتساوى ضغط بخار الماء مع الضغط الخارجي عند ⁦100 °C⁩."
+    "why": "عند ⁦1 atm⁩ يتساوى ضغط بخار الماء مع الضغط الخارجي عند ⁦100 °C⁩."
    },
    {
     "q": "على قمة جبل عالي، درجة غليان الماء:",
@@ -248,7 +248,7 @@
     "why": "ده التعريف الدقيق للغليان، وعلشان كده درجة الغليان بتتغير بتغير الضغط."
    },
    {
-    "q": "في بارومتر زئبقي، إذا كان الضغط الجوي 3.039×10⁴ Pa والضغط المعتاد 1.013×10⁵ Pa يقابل 760 mm، فإن ارتفاع الزئبق:",
+    "q": "في بارومتر زئبقي، إذا كان الضغط الجوي ⁦3.039×10⁴ Pa⁩ والضغط المعتاد ⁦1.013×10⁵ Pa⁩ يقابل ⁦760 mm⁩، فإن ارتفاع الزئبق:",
     "options": [
      "228 mm",
      "304 mm",
@@ -259,7 +259,7 @@
     "why": "h = (3.039×10⁴ × 760) ÷ 1.013×10⁵ = 228 mm."
    },
    {
-    "q": "أنبوب بارومتر مقلوب، أُدخل فيه إيثر ضغط بخاره المشبع 65 mmHg عند ⁦25 °C⁩، والضغط الجوي 1.013×10⁵ Pa. ارتفاع الزئبق يصبح:",
+    "q": "أنبوب بارومتر مقلوب، أُدخل فيه إيثر ضغط بخاره المشبع ⁦65 mmHg⁩ عند ⁦25 °C⁩، والضغط الجوي ⁦1.013×10⁵ Pa.⁩ ارتفاع الزئبق يصبح:",
     "options": [
      "695 mm",
      "825 mm",
@@ -267,7 +267,7 @@
      "65 mm"
     ],
     "answer": 0,
-    "why": "h = 760 − 65 = 695 mm، لأن بخار الإيثر بيضغط على سطح الزئبق."
+    "why": "⁦h = 760 − 65 = 695 mm⁩، لأن بخار الإيثر بيضغط على سطح الزئبق."
    }
   ]
  },
@@ -280,13 +280,13 @@
   },
   {
    "title": "ضغط البخار المشبع مقابل درجة الحرارة لثلاث مواد",
-   "alt": "منحنيات ضغط البخار لثلاث مواد مع ارتفاع درجة الحرارة، أعلاها إيثر ثنائي الإيثيل ثم الإيثانول ثم الماء، وخط أفقي عند الضغط الجوي 1013 هكتوباسكال.",
+   "alt": "منحنيات ضغط البخار لثلاث مواد مع ارتفاع درجة الحرارة، أعلاها إيثر ثنائي الإيثيل ثم الإيثانول ثم الماء، وخط أفقي عند الضغط الجوي ⁦1013⁩ هكتوباسكال.",
    "after": 9,
    "svg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ضغط البخار المشبع ودرجة الحرارة لثلاث مواد</text>\n  <path d=\"M110 310V60M110 310h530\" stroke-width=\"1.6\"/>\n  <text x=\"100\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ضغط البخار hPa</text>\n  <text x=\"640\" y=\"332\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">درجة الحرارة °C</text>\n  <path d=\"M110 96h520\" stroke-width=\"1\" stroke-dasharray=\"5 4\" opacity=\"0.55\"/>\n  <text x=\"104\" y=\"100\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">1013</text>\n  <text x=\"104\" y=\"152\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">800</text>\n  <text x=\"104\" y=\"208\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">600</text>\n  <text x=\"104\" y=\"262\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">400</text>\n  <text x=\"104\" y=\"316\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">0</text>\n  <text x=\"110\" y=\"330\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">0</text>\n  <text x=\"240\" y=\"330\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">20</text>\n  <text x=\"370\" y=\"330\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">40</text>\n  <text x=\"500\" y=\"330\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">60</text>\n  <text x=\"630\" y=\"330\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">80</text>\n  <path d=\"M140 306C300 300 420 220 480 96\" stroke-width=\"2.6\"/>\n  <text x=\"490\" y=\"88\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">إيثر ثنائي الإيثيل</text>\n  <path d=\"M140 306C360 296 520 240 600 96\" stroke-width=\"2.6\" stroke-dasharray=\"7 5\"/>\n  <text x=\"606\" y=\"120\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">إيثانول</text>\n  <path d=\"M140 306C420 302 580 260 645 96\" stroke-width=\"2.6\" stroke-dasharray=\"2 5\"/>\n  <text x=\"640\" y=\"150\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ماء</text>\n  <text x=\"340\" y=\"358\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">عند نفس درجة الحرارة: قوى التجاذب الأضعف ← ضغط بخار أعلى</text>\n</svg>"
   },
   {
    "title": "البارومتر الزئبقي",
-   "alt": "أنبوب زجاجي مقلوب في حوض زئبق، فراغ في أعلاه، وارتفاع عمود الزئبق h الذي يقيس الضغط الجوي.",
+   "alt": "أنبوب زجاجي مقلوب في حوض زئبق، فراغ في أعلاه، وارتفاع عمود الزئبق ⁦h⁩ الذي يقيس الضغط الجوي.",
    "after": 13,
    "svg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">البارومتر الزئبقي</text>\n  <path d=\"M300 70h70v230h-70z\" stroke-width=\"2.4\"/>\n  <path d=\"M300 70h70\" stroke-width=\"2.4\"/>\n  <text x=\"335\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">فراغ</text>\n  <rect x=\"300\" y=\"160\" width=\"70\" height=\"140\" fill=\"currentColor\" opacity=\"0.35\" stroke=\"none\"/>\n  <path d=\"M370 160h110v150H370\" stroke-width=\"2.4\"/>\n  <rect x=\"370\" y=\"200\" width=\"110\" height=\"110\" fill=\"currentColor\" opacity=\"0.35\" stroke=\"none\"/>\n  <rect x=\"240\" y=\"300\" width=\"240\" height=\"40\" fill=\"currentColor\" opacity=\"0.2\" stroke=\"none\"/>\n  <path d=\"M240 300h240\" stroke-width=\"2\"/>\n  <text x=\"470\" y=\"290\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">زئبق</text>\n  <path d=\"M290 160v140\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <path d=\"M276 160h28M276 300h28\" stroke-width=\"1.4\"/>\n  <text x=\"268\" y=\"236\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">h</text>\n  <text x=\"230\" y=\"200\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">ضغط</text>\n  <text x=\"230\" y=\"218\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">الجوي</text>\n  <path d=\"M180 236h50\" stroke-width=\"2\"/>\n  <path d=\"M222 229l10 7-10 7\" stroke-width=\"2\"/>\n  <text x=\"340\" y=\"364\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">1 atm = 760 mmHg = 1.013×10⁵ Pa</text>\n</svg>"
   }

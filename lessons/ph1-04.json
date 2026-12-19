@@ -41,15 +41,15 @@
  "steps": [
   {
    "title": "تعريف العزم",
-   "detail": "M = F × d، والمسافة عمودية من نقطة الدوران إلى خط عمل القوة."
+   "detail": "⁦M = F × d⁩، والمسافة عمودية من نقطة الدوران إلى خط عمل القوة."
   },
   {
    "title": "الوحدة",
-   "detail": "نيوتن·متر (N·m)."
+   "detail": "نيوتن·متر ⁦(N·m).⁩"
   },
   {
    "title": "القوة المائلة",
-   "detail": "d = L sin θ، ومنها M = F L sin θ."
+   "detail": "⁦d = L sin θ⁩، ومنها ⁦M = F L sin θ.⁩"
   },
   {
    "title": "الإشارة",
@@ -57,7 +57,7 @@
   },
   {
    "title": "عزم صفري",
-   "detail": "إذا مر خط عمل القوة بنقطة الدوران فإن d = 0."
+   "detail": "إذا مر خط عمل القوة بنقطة الدوران فإن ⁦d = 0.⁩"
   },
   {
    "title": "الذراع",
@@ -65,58 +65,58 @@
   },
   {
    "title": "الاتزان",
-   "detail": "F1 d1 = F2 d2 حول نقطة الارتكاز."
+   "detail": "⁦F1 d1 = F2 d2⁩ حول نقطة الارتكاز."
   }
  ],
  "examples": [
   {
    "title": "مثال الكتاب",
-   "problem": "قوة 4.0 نيوتن بزاوية ⁦60°⁩، والمسافة إلى A تساوي 4.0 م وإلى B تساوي 3.0 م",
+   "problem": "قوة ⁦4.0⁩ نيوتن بزاوية ⁦60°⁩، والمسافة إلى ⁦A⁩ تساوي ⁦4.0⁩ م وإلى ⁦B⁩ تساوي ⁦3.0⁩ م",
    "lines": [
     {
-     "label": "العزم حول A",
-     "expr": "M = 4.0 × 4.0 × sin ⁦60°⁩ ≈ 14 نيوتن·متر"
+     "label": "العزم حول ⁦A⁩",
+     "expr": "⁦M = 4.0 × 4.0 × sin⁩ ⁦60°⁩ ⁦≈ 14⁩ نيوتن·متر"
     },
     {
      "label": "الإشارة",
      "expr": "عكس عقارب الساعة ← ⁦+14⁩"
     },
     {
-     "label": "العزم حول B",
-     "expr": "M = ⁦−4.0⁩ × 3.0 × sin ⁦60°⁩ ≈ ⁦−10⁩ نيوتن·متر"
+     "label": "العزم حول ⁦B⁩",
+     "expr": "⁦M =⁩ ⁦−4.0⁩ ⁦× 3.0 × sin⁩ ⁦60°⁩ ≈ ⁦−10⁩ نيوتن·متر"
     }
    ],
    "check": "نفس القوة، عزمين مختلفين لأن البعد العمودي مختلف ✓"
   },
   {
    "title": "تطبيق سريع",
-   "problem": "قوة 5.0 نيوتن عمودية عند طرف قضيب طوله 0.40 م",
+   "problem": "قوة ⁦5.0⁩ نيوتن عمودية عند طرف قضيب طوله ⁦0.40⁩ م",
    "lines": [
     {
      "label": "d",
-     "expr": "0.40 م لأن القوة عمودية"
+     "expr": "⁦0.40⁩ م لأن القوة عمودية"
     },
     {
      "label": "M",
-     "expr": "5.0 × 0.40 = 2.0 نيوتن·متر"
+     "expr": "⁦5.0 × 0.40 = 2.0⁩ نيوتن·متر"
     }
    ],
-   "check": "M = 2.0 نيوتن·متر ✓"
+   "check": "⁦M = 2.0⁩ نيوتن·متر ✓"
   },
   {
    "title": "جرّب بنفسك",
-   "problem": "قوة 4.0 نيوتن بزاوية ⁦60°⁩ تؤثر على بعد 2.0 م من النقطة C",
+   "problem": "قوة ⁦4.0⁩ نيوتن بزاوية ⁦60°⁩ تؤثر على بعد ⁦2.0⁩ م من النقطة ⁦C⁩",
    "lines": [
     {
      "label": "d",
-     "expr": "L sin θ = 2.0 × sin ⁦60°⁩ ≈ 1.73 م"
+     "expr": "⁦L sin θ = 2.0 × sin⁩ ⁦60°⁩ ⁦≈ 1.73⁩ م"
     },
     {
      "label": "M",
-     "expr": "4.0 × 2.0 × sin ⁦60°⁩ ≈ 6.9 نيوتن·متر"
+     "expr": "⁦4.0 × 2.0 × sin⁩ ⁦60°⁩ ⁦≈ 6.9⁩ نيوتن·متر"
     }
    ],
-   "check": "M ≈ 6.9 نيوتن·متر ✓"
+   "check": "⁦M ≈ 6.9⁩ نيوتن·متر ✓"
   }
  ],
  "warn": {
@@ -141,7 +141,7 @@
      "القوة × الزمن"
     ],
     "answer": 2,
-    "why": "M = F d، والمسافة عمودية."
+    "why": "⁦M = F d⁩، والمسافة عمودية."
    },
    {
     "q": "وحدة قياس عزم القوة هي…",
@@ -188,7 +188,7 @@
     "why": "عكس عقارب الساعة موجب."
    },
    {
-    "q": "قوة 5.0 نيوتن تؤثر عموديًا عند طرف قضيب طوله 0.40 متر، العزم حول الطرف الآخر…",
+    "q": "قوة ⁦5.0⁩ نيوتن تؤثر عموديًا عند طرف قضيب طوله ⁦0.40⁩ متر، العزم حول الطرف الآخر…",
     "options": [
      "0.08 نيوتن·متر",
      "5.4 نيوتن·متر",
@@ -199,7 +199,7 @@
     "why": "5.0 × 0.40 = 2.0."
    },
    {
-    "q": "في العلاقة M = F L sin θ، الزاوية θ هي…",
+    "q": "في العلاقة ⁦M = F L sin θ⁩، الزاوية ⁦θ⁩ هي…",
     "options": [
      "الزاوية بين القوة والخط الواصل من نقطة التأثير إلى نقطة الدوران",
      "زاوية القوة مع الرأسي فقط",
@@ -207,7 +207,7 @@
      "أي زاوية عشوائية"
     ],
     "answer": 0,
-    "why": "θ بين القوة والخط الواصل."
+    "why": "⁦θ⁩ بين القوة والخط الواصل."
    },
    {
     "q": "دفع الباب بالقرب من المفصلة أصعب من دفعه عند المقبض لأن…",
@@ -221,7 +221,7 @@
     "why": "البعد العمودي أقل."
    },
    {
-    "q": "قوة 4.0 نيوتن بزاوية ⁦60°⁩ على بعد 4.0 متر من نقطة الدوران، العزم يساوي…",
+    "q": "قوة ⁦4.0⁩ نيوتن بزاوية ⁦60°⁩ على بعد ⁦4.0⁩ متر من نقطة الدوران، العزم يساوي…",
     "options": [
      "16 نيوتن·متر",
      "14 نيوتن·متر تقريبًا",
@@ -251,10 +251,10 @@
      "يصبح سالبًا"
     ],
     "answer": 0,
-    "why": "العزم يتناسب طرديًا مع d."
+    "why": "العزم يتناسب طرديًا مع ⁦d.⁩"
    },
    {
-    "q": "في مثال الدرس، كان العزم حول B أصغر من العزم حول A لأن…",
+    "q": "في مثال الدرس، كان العزم حول ⁦B⁩ أصغر من العزم حول ⁦A⁩ لأن…",
     "options": [
      "القوة تغيرت",
      "الزاوية تغيرت",
@@ -262,20 +262,20 @@
      "الجسم أثقل عند B"
     ],
     "answer": 2,
-    "why": "3.0 م أقل من 4.0 م."
+    "why": "⁦3.0⁩ م أقل من ⁦4.0⁩ م."
    }
   ]
  },
  "figures": [
   {
    "title": "نفس القوة عند طرف الباب وعند مفصله: أثر ذراع العزم",
-   "alt": "منظر علوي لباب: سهم قوة F عند الطرف البعيد وذراع طويل، وسهم آخر بالقرب من المفصلة وذراع قصير، مع بيان أن الذراع الأطول يعطي عزمًا أكبر",
+   "alt": "منظر علوي لباب: سهم قوة ⁦F⁩ عند الطرف البعيد وذراع طويل، وسهم آخر بالقرب من المفصلة وذراع قصير، مع بيان أن الذراع الأطول يعطي عزمًا أكبر",
    "after": 3,
    "svg": "<svg viewBox=\"0 0 680 330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"34\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">نفس القوة في مكانين: الباب من فوق</text>\n  <rect x=\"120\" y=\"110\" width=\"400\" height=\"34\" rx=\"6\" stroke-width=\"2.5\"/>\n  <circle cx=\"120\" cy=\"127\" r=\"9\" fill=\"currentColor\"/>\n  <text x=\"120\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المفصلة</text>\n  <path d=\"M470 108V56\" stroke-width=\"3\"/>\n  <path d=\"M470 56l-8 15M470 56l8 15\" stroke-width=\"3\"/>\n  <text x=\"492\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">F</text>\n  <path d=\"M210 108V56\" stroke-width=\"3\"/>\n  <path d=\"M210 56l-8 15M210 56l8 15\" stroke-width=\"3\"/>\n  <text x=\"232\" y=\"74\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">F</text>\n  <path d=\"M120 172h350\" stroke-width=\"2\"/>\n  <path d=\"M120 172l13-6M120 172l13 6\" stroke-width=\"2\"/>\n  <path d=\"M470 172l-13-6M470 172l-13 6\" stroke-width=\"2\"/>\n  <text x=\"295\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ذراع طويل: عزم أكبر</text>\n  <path d=\"M120 232h90\" stroke-width=\"2\"/>\n  <path d=\"M120 232l13-6M120 232l13 6\" stroke-width=\"2\"/>\n  <path d=\"M210 232l-13-6M210 232l-13 6\" stroke-width=\"2\"/>\n  <text x=\"165\" y=\"256\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ذراع قصير: عزم أصغر</text>\n  <text x=\"340\" y=\"304\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">العزم يساوي القوة في المسافة العمودية من المفصلة</text>\n</svg>"
   },
   {
-   "title": "قوة مائلة وذراع العزم العمودي d = L sin θ",
-   "alt": "نقطة دوران O وخط طوله L إلى نقطة تأثير A، وقوة F مائلة بزاوية θ عند A، والمسافة العمودية d من O إلى خط عمل القوة",
+   "title": "قوة مائلة وذراع العزم العمودي ⁦d = L sin θ⁩",
+   "alt": "نقطة دوران ⁦O⁩ وخط طوله ⁦L⁩ إلى نقطة تأثير ⁦A⁩، وقوة ⁦F⁩ مائلة بزاوية ⁦θ⁩ عند ⁦A⁩، والمسافة العمودية ⁦d⁩ من ⁦O⁩ إلى خط عمل القوة",
    "after": 7,
    "svg": "<svg viewBox=\"0 0 680 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"34\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قوة مائلة: ذراع العزم هو البعد العمودي</text>\n  <path d=\"M110 270h520\" stroke-width=\"2\"/>\n  <path d=\"M110 270h220\" stroke-width=\"3\"/>\n  <circle cx=\"110\" cy=\"270\" r=\"8\" fill=\"currentColor\"/>\n  <circle cx=\"330\" cy=\"270\" r=\"8\" fill=\"currentColor\"/>\n  <text x=\"96\" y=\"302\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">O</text>\n  <text x=\"210\" y=\"300\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">L</text>\n  <path d=\"M330 270L259 186\" stroke-width=\"3\"/>\n  <path d=\"M259 186l6.2 16.9M259 186l15.6 9\" stroke-width=\"3\"/>\n  <text x=\"283\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">F</text>\n  <path d=\"M290 270Q296 248 304 239\" stroke-width=\"2\"/>\n  <text x=\"294\" y=\"260\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">θ</text>\n  <path d=\"M259 186L214 133\" stroke-dasharray=\"5 5\" stroke-width=\"1.8\"/>\n  <path d=\"M110 270l129-108\" stroke-dasharray=\"6 5\" stroke-width=\"2\"/>\n  <path d=\"M239 162l-6 14M239 162l14 4\" stroke-width=\"2\"/>\n  <text x=\"152\" y=\"212\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">d</text>\n  <text x=\"470\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">M = F L sin θ</text>\n  <text x=\"340\" y=\"326\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المسافة العمودية من O إلى خط عمل القوة هي ذراع العزم</text>\n</svg>"
   }

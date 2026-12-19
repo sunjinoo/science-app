@@ -43,15 +43,15 @@
   },
   {
    "title": "تجميع السرعتين",
-   "detail": "v⃗R = v⃗1 + v⃗2 جمعًا هندسيًا."
+   "detail": "⁦v⁩⃗⁦R = v⁩⃗⁦1 + v⁩⃗⁦2⁩ جمعًا هندسيًا."
   },
   {
    "title": "التحليل",
-   "detail": "Vx = V cos θ و Vy = V sin θ."
+   "detail": "⁦Vx = V cos θ⁩ و ⁦Vy = V sin θ.⁩"
   },
   {
    "title": "المحصلة",
-   "detail": "V = √(Vx² + Vy²) للمركبتين المتعامدتين."
+   "detail": "⁦V = √(Vx² + Vy²)⁩ للمركبتين المتعامدتين."
   },
   {
    "title": "الجمع الجبري",
@@ -59,59 +59,59 @@
   },
   {
    "title": "السرعة النسبية",
-   "detail": "v⃗AB = v⃗B − v⃗A، سرعة الجسم مطروحًا منها سرعة المراقب."
+   "detail": "⁦v⁩⃗⁦AB = v⁩⃗⁦B − v⁩⃗⁦A⁩، سرعة الجسم مطروحًا منها سرعة المراقب."
   },
   {
    "title": "مثال القارب",
-   "detail": "4.0 و3.0 متعامدتان ← المحصلة 5.0 م/ث."
+   "detail": "⁦4.0⁩ و⁦3.0⁩ متعامدتان ← المحصلة ⁦5.0⁩ م/ث."
   }
  ],
  "examples": [
   {
    "title": "قارب في نهر",
-   "problem": "قارب 4.0 م/ث وتيار 3.0 م/ث متعامدان",
+   "problem": "قارب ⁦4.0⁩ م/ث وتيار ⁦3.0⁩ م/ث متعامدان",
    "lines": [
     {
      "label": "Vx",
-     "expr": "3.0 م/ث"
+     "expr": "⁦3.0⁩ م/ث"
     },
     {
      "label": "Vy",
-     "expr": "4.0 م/ث"
+     "expr": "⁦4.0⁩ م/ث"
     },
     {
      "label": "V",
-     "expr": "√(9 + 16) = 5.0 م/ث"
+     "expr": "⁦√(9 + 16) = 5.0⁩ م/ث"
     }
    ],
-   "check": "المحصلة 5.0 م/ث وليست 7.0 ✓"
+   "check": "المحصلة ⁦5.0⁩ م/ث وليست ⁦7.0⁩ ✓"
   },
   {
    "title": "مركبتا سرعة",
-   "problem": "سرعة 10 م/ث بزاوية ⁦30°⁩ مع الأفقي",
+   "problem": "سرعة ⁦10⁩ م/ث بزاوية ⁦30°⁩ مع الأفقي",
    "lines": [
     {
      "label": "Vx",
-     "expr": "10 × cos ⁦30°⁩ ≈ 8.7 م/ث"
+     "expr": "⁦10 × cos⁩ ⁦30°⁩ ⁦≈ 8.7⁩ م/ث"
     },
     {
      "label": "Vy",
-     "expr": "10 × sin ⁦30°⁩ = 5.0 م/ث"
+     "expr": "⁦10 × sin⁩ ⁦30°⁩ ⁦= 5.0⁩ م/ث"
     }
    ],
-   "check": "Vx ≈ 8.7 وVy = 5.0 ✓"
+   "check": "⁦Vx ≈ 8.7⁩ و⁦Vy = 5.0⁩ ✓"
   },
   {
    "title": "سرعة نسبية",
-   "problem": "سيارة A بسرعة 20 م/ث وB بسرعة 15 م/ث في نفس الاتجاه",
+   "problem": "سيارة ⁦A⁩ بسرعة ⁦20⁩ م/ث و⁦B⁩ بسرعة ⁦15⁩ م/ث في نفس الاتجاه",
    "lines": [
     {
      "label": "vAB",
-     "expr": "vB − vA = 15 − 20 = ⁦−5⁩ م/ث"
+     "expr": "⁦vB − vA = 15 − 20 =⁩ ⁦−5⁩ م/ث"
     },
     {
      "label": "المعنى",
-     "expr": "A أسرع من B بـ5 م/ث"
+     "expr": "⁦A⁩ أسرع من ⁦B⁩ بـ⁦5⁩ م/ث"
     }
    ],
    "check": "الإشارة السالبة تعني الاتجاه ✓"
@@ -153,7 +153,7 @@
     "why": "جمع هندسي."
    },
    {
-    "q": "قارب سرعته 4.0 م/ث وتيار 3.0 م/ث متعامدان، المحصلة…",
+    "q": "قارب سرعته ⁦4.0⁩ م/ث وتيار ⁦3.0⁩ م/ث متعامدان، المحصلة…",
     "options": [
      "5.0 م/ث",
      "7.0 م/ث",
@@ -161,7 +161,7 @@
      "12.0 م/ث"
     ],
     "answer": 0,
-    "why": "مثلث 3-4-5."
+    "why": "مثلث ⁦3-4-5.⁩"
    },
    {
     "q": "مركبة السرعة الأفقية تُحسب من…",
@@ -197,7 +197,7 @@
     "why": "على استقامة واحدة."
    },
    {
-    "q": "السرعة النسبية لـ A بالنسبة إلى B تساوي…",
+    "q": "السرعة النسبية لـ ⁦A⁩ بالنسبة إلى ⁦B⁩ تساوي…",
     "options": [
      "vB − vA",
      "vA + vB",
@@ -230,7 +230,7 @@
     "why": "التيار يزيد الانحراف."
    },
    {
-    "q": "سرعة 10 م/ث بزاوية ⁦30°⁩ مع الأفقي، مركبتها الرأسية…",
+    "q": "سرعة ⁦10⁩ م/ث بزاوية ⁦30°⁩ مع الأفقي، مركبتها الرأسية…",
     "options": [
      "5.0 م/ث",
      "8.7 م/ث",
@@ -266,14 +266,14 @@
  },
  "figures": [
   {
-   "title": "تجميع سرعة القارب وسرعة التيار: مثلث 3-4-5 والمحصلة 5.0 م/ث",
+   "title": "تجميع سرعة القارب وسرعة التيار: مثلث ⁦3-4-5⁩ والمحصلة ⁦5.0⁩ م/ث",
    "alt": "رسم نهر: سهم رأسي لسرعة القارب ٤٫٠ م/ث، وسهم أفقي لسرعة التيار ٣٫٠ م/ث، والوتر المائل يمثل السرعة المحصلة ٥٫٠ م/ث",
    "after": 4,
    "svg": "<svg viewBox=\"0 0 640 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تجميع سرعة القارب وسرعة التيار</text>\n  <path d=\"M80 70v220M560 70v220\" stroke-width=\"2\" stroke-dasharray=\"6 6\"/>\n  <text x=\"320\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الضفة المقابلة</text>\n  <path d=\"M120 250h160\" stroke-width=\"3\"/>\n  <path d=\"M280 250l-14-7M280 250l-14 7\" stroke-width=\"3\"/>\n  <text x=\"200\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">عرض النهر 4.0 م/ث</text>\n  <path d=\"M120 250v-150\" stroke-width=\"3\"/>\n  <path d=\"M120 100l-7 14M120 100l7 14\" stroke-width=\"3\"/>\n  <text x=\"72\" y=\"180\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">التيار 3.0 م/ث</text>\n  <path d=\"M120 250l160-150\" stroke-width=\"3\" stroke-dasharray=\"8 6\"/>\n  <path d=\"M280 100l-14 4M280 100l-6 13\" stroke-width=\"3\"/>\n  <text x=\"250\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">السرعة المحصلة 5.0 م/ث</text>\n  <text x=\"320\" y=\"316\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مثلث قائم: 3 و4 و5، والمحصلة لا تُجمع جبرًا</text>\n</svg>"
   },
   {
    "title": "تحليل السرعة إلى مركبتين متعامدتين",
-   "alt": "محوران متعامدان وسهم سرعة مائل بزاوية، مع المركبة الأفقية V cos θ والرأسية V sin θ",
+   "alt": "محوران متعامدان وسهم سرعة مائل بزاوية، مع المركبة الأفقية ⁦V cos θ⁩ والرأسية ⁦V sin θ⁩",
    "after": 5,
    "svg": "<svg viewBox=\"0 0 640 320\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تحليل السرعة إلى مركبتين متعامدتين</text>\n  <path d=\"M120 260h420M120 260V70\" stroke-width=\"2\"/>\n  <path d=\"M120 260l280-140\" stroke-width=\"3\"/>\n  <path d=\"M400 120l-16 2M400 120l-2 16\" stroke-width=\"3\"/>\n  <path d=\"M120 260h280M400 260v-140\" stroke-dasharray=\"6 5\" stroke-width=\"2\"/>\n  <path d=\"M170 260a50 50 0 0 0 8-25\" stroke-width=\"2\"/>\n  <text x=\"205\" y=\"243\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">θ</text>\n  <text x=\"265\" y=\"290\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vx = V cos θ</text>\n  <text x=\"450\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">Vy = V sin θ</text>\n  <text x=\"330\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">V</text>\n  <text x=\"320\" y=\"312\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">V = √(Vx² + Vy²)</text>\n</svg>"
   }

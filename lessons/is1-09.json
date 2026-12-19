@@ -50,7 +50,7 @@
   },
   {
    "title": "القوة الضاغطة",
-   "detail": "F = P × A، ووحدتها النيوتن."
+   "detail": "⁦F = P × A⁩، ووحدتها النيوتن."
   },
   {
    "title": "العوامل",
@@ -58,15 +58,15 @@
   },
   {
    "title": "الضغط الجوي",
-   "detail": "1 atm = 1.013 × 10⁵ N/m² عند سطح البحر."
+   "detail": "⁦1 atm = 1.013 × 10⁵ N/m²⁩ عند سطح البحر."
   },
   {
    "title": "المعدل",
-   "detail": "نحو 1 ضغط جوي إضافي كل 10 أمتار."
+   "detail": "نحو ⁦1⁩ ضغط جوي إضافي كل ⁦10⁩ أمتار."
   },
   {
    "title": "الضغط الكلي",
-   "detail": "P = الضغط الجوي + ضغط الماء."
+   "detail": "⁦P =⁩ الضغط الجوي + ضغط الماء."
   },
   {
    "title": "المثانة الهوائية",
@@ -83,27 +83,27 @@
  ],
  "examples": [
   {
-   "title": "الضغط على 100 متر",
-   "problem": "عمق 100 متر تحت السطح",
+   "title": "الضغط على ⁦100⁩ متر",
+   "problem": "عمق ⁦100⁩ متر تحت السطح",
    "lines": [
     {
      "label": "ضغط الماء",
-     "expr": "نحو 10 ضغط جوي"
+     "expr": "نحو ⁦10⁩ ضغط جوي"
     },
     {
      "label": "الضغط الجوي",
-     "expr": "1 ضغط جوي"
+     "expr": "⁦1⁩ ضغط جوي"
     },
     {
      "label": "الكلي",
-     "expr": "نحو 11 ضغط جوي"
+     "expr": "نحو ⁦11⁩ ضغط جوي"
     }
    ],
-   "check": "P = Pa + P الماء ✓"
+   "check": "⁦P = Pa + P⁩ الماء ✓"
   },
   {
    "title": "القوة على نافذة",
-   "problem": "ضغط 200000 N/m² على مساحة 0.5 m²",
+   "problem": "ضغط ⁦200000 N/m²⁩ على مساحة ⁦0.5 m²⁩",
    "lines": [
     {
      "label": "القانون",
@@ -115,7 +115,7 @@
     },
     {
      "label": "الناتج",
-     "expr": "100000 نيوتن"
+     "expr": "⁦100000⁩ نيوتن"
     }
    ],
    "check": "F = 100000 N ✓"
@@ -235,7 +235,7 @@
      "1.013 × 10² N/m²"
     ],
     "answer": 0,
-    "why": "1 ضغط جوي."
+    "why": "⁦1⁩ ضغط جوي."
    },
    {
     "q": "يزداد ضغط الماء تقريبًا بمقدار ضغط جوي واحد كل…",
@@ -246,10 +246,10 @@
      "1000 متر"
     ],
     "answer": 0,
-    "why": "10 أمتار."
+    "why": "⁦10⁩ أمتار."
    },
    {
-    "q": "الضغط الكلي عند عمق 100 متر يساوي نحو…",
+    "q": "الضغط الكلي عند عمق ⁦100⁩ متر يساوي نحو…",
     "options": [
      "11 ضغط جوي",
      "10 ضغط جوي",
@@ -285,8 +285,8 @@
  },
  "figures": [
   {
-   "title": "الضغط المائي مع العمق: 1 ضغط جوي إضافي كل 10 أمتار",
-   "alt": "رسم يوضح زيادة الضغط مع العمق: عند السطح 1 ضغط جوي، وعند 10 أمتار يزيد ضغط جوي، وعند 100 متر يكون ضغط الماء 10 والكلي 11",
+   "title": "الضغط المائي مع العمق: ⁦1⁩ ضغط جوي إضافي كل ⁦10⁩ أمتار",
+   "alt": "رسم يوضح زيادة الضغط مع العمق: عند السطح ⁦1⁩ ضغط جوي، وعند ⁦10⁩ أمتار يزيد ضغط جوي، وعند ⁦100⁩ متر يكون ضغط الماء ⁦10⁩ والكلي ⁦11⁩",
    "after": 7,
    "svg": "<svg viewBox=\"0 0 640 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الضغط المائي يزيد مع العمق</text>\n  <path d=\"M110 40h420\" stroke-width=\"3\"/>\n  <path d=\"M110 40v270M530 40v270\" stroke-dasharray=\"5 5\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">السطح: ضغط جوي 1 atm</text>\n  <path d=\"M110 130h420\" stroke-dasharray=\"4 5\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10 متر: +1 atm</text>\n  <path d=\"M110 210h420\" stroke-dasharray=\"4 5\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"202\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">100 متر: ضغط الماء 10 atm والكلي 11 atm</text>\n  <path d=\"M110 290h420\" stroke-dasharray=\"4 5\" stroke-width=\"2\"/>\n  <text x=\"320\" y=\"282\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الضغط الكلي يساوي الضغط الجوي زائد ضغط الماء</text>\n  <text x=\"320\" y=\"322\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">القوة المؤثرة على الجسم تساوي الضغط في المساحة</text>\n</svg>"
   },

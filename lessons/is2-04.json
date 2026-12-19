@@ -56,7 +56,7 @@
   },
   {
    "title": "الغازات الدفيئة",
-   "detail": "CO2 وCH4 وN2O وCFC وبخار الماء."
+   "detail": "⁦CO2⁩ و⁦CH4⁩ و⁦N2O⁩ و⁦CFC⁩ وبخار الماء."
   },
   {
    "title": "المبدأ",
@@ -72,15 +72,15 @@
   },
   {
    "title": "ملوثات",
-   "detail": "CO، SOx، NOx."
+   "detail": "⁦CO⁩، ⁦SOx⁩، ⁦NOx.⁩"
   },
   {
    "title": "CO",
-   "detail": "يرتبط بالهيموجلوبين 200-250 مرة أقوى من الأكسجين ويكوّن HbCO."
+   "detail": "يرتبط بالهيموجلوبين ⁦200-250⁩ مرة أقوى من الأكسجين ويكوّن ⁦HbCO.⁩"
   },
   {
    "title": "المطر الحمضي",
-   "detail": "SO2 ← SO3 ← H2SO4، وNOx ← HNO3."
+   "detail": "⁦SO2 ← SO3 ← H2SO4⁩، و⁦NOx ← HNO3.⁩"
   },
   {
    "title": "أضرار",
@@ -94,26 +94,26 @@
  "examples": [
   {
    "title": "ارتباط أول أكسيد الكربون",
-   "problem": "CO مع الهيموجلوبين",
+   "problem": "⁦CO⁩ مع الهيموجلوبين",
    "lines": [
     {
      "label": "قوة الارتباط",
-     "expr": "200-250 مرة أقوى من O2"
+     "expr": "⁦200-250⁩ مرة أقوى من ⁦O2⁩"
     },
     {
      "label": "المركب",
-     "expr": "كربوكسي هيموجلوبين HbCO"
+     "expr": "كربوكسي هيموجلوبين ⁦HbCO⁩"
     },
     {
      "label": "النتيجة",
      "expr": "نقص إمداد الأنسجة بالأكسجين"
     }
    ],
-   "check": "CO يمنع حمل الأكسجين ✓"
+   "check": "⁦CO⁩ يمنع حمل الأكسجين ✓"
   },
   {
    "title": "مطر حمضي على مبنى أثري",
-   "problem": "H2SO4 مع الحجر الجيري",
+   "problem": "⁦H2SO4⁩ مع الحجر الجيري",
    "lines": [
     {
      "label": "التفاعل",
@@ -238,10 +238,10 @@
      "1000 مرة"
     ],
     "answer": 0,
-    "why": "200-250 مرة."
+    "why": "⁦200-250⁩ مرة."
    },
    {
-    "q": "المركب الناتج من ارتباط CO بالهيموجلوبين هو…",
+    "q": "المركب الناتج من ارتباط ⁦CO⁩ بالهيموجلوبين هو…",
     "options": [
      "كربوكسي هيموجلوبين",
      "أوكسي هيموجلوبين",
@@ -274,7 +274,7 @@
     "why": "حرق الوقود."
    },
    {
-    "q": "التفاعل SO3 + H2O ينتج…",
+    "q": "التفاعل ⁦SO3 + H2O⁩ ينتج…",
     "options": [
      "حمض الكبريتيك H2SO4",
      "حمض النيتريك HNO3",
@@ -285,7 +285,7 @@
     "why": "H2SO4."
    },
    {
-    "q": "أجهزة تنقية الغازات (scrubbers) تُركب في مداخن المصانع من أجل…",
+    "q": "أجهزة تنقية الغازات ⁦(scrubbers)⁩ تُركب في مداخن المصانع من أجل…",
     "options": [
      "إزالة أكاسيد الكبريت والنيتروجين قبل الانبعاث",
      "زيادة الانبعاثات",
@@ -306,7 +306,7 @@
   },
   {
    "title": "تكوّن المطر الحمضي من ثاني أكسيد الكبريت",
-   "alt": "مخطط: SO₂ يتأكسد إلى SO₃ بوجود الأكسجين وضوء الشمس، ثم يتحد مع الماء ليكوّن حمض الكبريتيك، مع ملاحظة أن أكاسيد النيتروجين تكوّن حمض النيتريك",
+   "alt": "مخطط: ⁦SO₂⁩ يتأكسد إلى ⁦SO₃⁩ بوجود الأكسجين وضوء الشمس، ثم يتحد مع الماء ليكوّن حمض الكبريتيك، مع ملاحظة أن أكاسيد النيتروجين تكوّن حمض النيتريك",
    "after": 12,
    "svg": "<svg viewBox=\"0 0 640 320\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"320\" y=\"24\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تكوّن المطر الحمضي</text>\n  <rect x=\"230\" y=\"46\" width=\"180\" height=\"46\" rx=\"10\"/>\n  <text x=\"320\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SO₂ من حرق الوقود</text>\n  <path d=\"M320 92v34\" stroke-width=\"2\"/>\n  <path d=\"M320 126l-6-10M320 126l6-10\" stroke-width=\"2\"/>\n  <rect x=\"230\" y=\"130\" width=\"180\" height=\"46\" rx=\"10\"/>\n  <text x=\"320\" y=\"159\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SO₃ بوجود O₂ وضوء الشمس</text>\n  <path d=\"M320 176v34\" stroke-width=\"2\"/>\n  <path d=\"M320 210l-6-10M320 210l6-10\" stroke-width=\"2\"/>\n  <rect x=\"220\" y=\"214\" width=\"200\" height=\"46\" rx=\"10\"/>\n  <text x=\"320\" y=\"243\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">H₂SO₄ مع قطرات الماء</text>\n  <text x=\"320\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">وكذلك NOx مع الماء يكوّن حمض النيتريك HNO₃</text>\n</svg>"
   }

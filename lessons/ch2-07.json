@@ -41,40 +41,40 @@
   },
   {
    "title": "احسب الرتبة",
-   "detail": "لو تضاعف التركيز وتضاعفت السرعة مضاعفين فالرتبة 2، ولو تضاعفت السرعة 4 مرات والتركيز اتضاعف مرتين فالرتبة 2 برضه."
+   "detail": "لو تضاعف التركيز وتضاعفت السرعة مضاعفين فالرتبة ⁦2⁩، ولو تضاعفت السرعة ⁦4⁩ مرات والتركيز اتضاعف مرتين فالرتبة ⁦2⁩ برضه."
   },
   {
    "title": "احسب ثابت السرعة",
    "detail": "عوّض في معادلة السرعة من تجربة واحدة معروفة التركيز والسرعة."
   },
   {
-   "title": "وحدات k",
-   "detail": "وحدات k بتتحدد من الرتبة الكلية: mol/(L·s) ناقص الرتبة الكلية في التركيز."
+   "title": "وحدات ⁦k⁩",
+   "detail": "وحدات ⁦k⁩ بتتحدد من الرتبة الكلية: ⁦mol/(L·s)⁩ ناقص الرتبة الكلية في التركيز."
   }
  ],
  "examples": [
   {
    "title": "المثال المحلول: استنتاج الرتب من جدول تجارب",
-   "problem": "تفاعل A + B → C، والنتائج: تجربة 1 فيها [A] = 0.30 و[B] = 1.20 والسرعة 3.6 × 10⁻²، وتجربة 2 فيها [A] = 0.30 و[B] = 0.60 والسرعة 9.0 × 10⁻³، وتجربة 3 فيها [A] = 0.60 و[B] = 0.60 والسرعة 1.8 × 10⁻².",
+   "problem": "تفاعل ⁦A + B → C⁩، والنتائج: تجربة ⁦1⁩ فيها ⁦[A] = 0.30⁩ و⁦[B] = 1.20⁩ والسرعة ⁦3.6 × 10⁻²⁩، وتجربة ⁦2⁩ فيها ⁦[A] = 0.30⁩ و⁦[B] = 0.60⁩ والسرعة ⁦9.0 × 10⁻³⁩، وتجربة ⁦3⁩ فيها ⁦[A] = 0.60⁩ و⁦[B] = 0.60⁩ والسرعة ⁦1.8 × 10⁻².⁩",
    "lines": [
     {
-     "label": "رتبة B",
-     "expr": "خفض [B] للنصف قلل السرعة للربع ⇒ الرتبة 2"
+     "label": "رتبة ⁦B⁩",
+     "expr": "خفض ⁦[B]⁩ للنصف قلل السرعة للربع ⇒ الرتبة ⁦2⁩"
     },
     {
-     "label": "رتبة A",
-     "expr": "مضاعفة [A] ضاعفت السرعة ⇒ الرتبة 1"
+     "label": "رتبة ⁦A⁩",
+     "expr": "مضاعفة ⁦[A]⁩ ضاعفت السرعة ⇒ الرتبة ⁦1⁩"
     },
     {
      "label": "معادلة السرعة",
      "expr": "v = k[A][B]²"
     },
     {
-     "label": "حساب k",
+     "label": "حساب ⁦k⁩",
      "expr": "k = 1.8 × 10⁻² ÷ (0.60 × 0.60²) ≈ 8.3 × 10⁻² L²/(mol²·s)"
     }
    ],
-   "check": "الرتبة الكلية 3، وعشان كده وحدة k فيها تركيز أس سالب 2."
+   "check": "الرتبة الكلية ⁦3⁩، وعشان كده وحدة ⁦k⁩ فيها تركيز أس سالب ⁦2.⁩"
   },
   {
    "title": "المثال المحلول: تأثير الحرارة",
@@ -86,18 +86,18 @@
     },
     {
      "label": "معامل كل خطوة",
-     "expr": "السرعة بتتضاعف كل 10 كلفن"
+     "expr": "السرعة بتتضاعف كل ⁦10⁩ كلفن"
     },
     {
      "label": "النتيجة",
-     "expr": "2³ = 8 مرات"
+     "expr": "⁦2³ = 8⁩ مرات"
     }
    ],
-   "check": "كل 10 كلفن بتضاعف السرعة، فتلات خطوات معناها 8 أضعاف."
+   "check": "كل ⁦10⁩ كلفن بتضاعف السرعة، فتلات خطوات معناها ⁦8⁩ أضعاف."
   },
   {
    "title": "المثال المحلول: حساب السرعة من تغير التركيز",
-   "problem": "تركيز فوق أكسيد الهيدروجين نزل من 1.00 لـ 0.64 mol/L خلال دقيقتين. احسب سرعة التفاعل.",
+   "problem": "تركيز فوق أكسيد الهيدروجين نزل من ⁦1.00⁩ لـ ⁦0.64 mol/L⁩ خلال دقيقتين. احسب سرعة التفاعل.",
    "lines": [
     {
      "label": "التغير في التركيز",
@@ -151,7 +151,7 @@
     "why": "تركيز على زمن."
    },
    {
-    "q": "في التفاعل H₂ + I₂ → 2HI، نسبة سرعة اختفاء H₂ إلى سرعة تكوّن HI هي:",
+    "q": "في التفاعل ⁦H₂ + I₂ → 2HI⁩، نسبة سرعة اختفاء ⁦H₂⁩ إلى سرعة تكوّن ⁦HI⁩ هي:",
     "options": [
      "1 : 2",
      "2 : 1",
@@ -162,7 +162,7 @@
     "why": "نسبة المعاملات المتكافئة."
    },
    {
-    "q": "ثابت السرعة k يعتمد على:",
+    "q": "ثابت السرعة ⁦k⁩ يعتمد على:",
     "options": [
      "درجة الحرارة",
      "الضغط فقط",
@@ -170,10 +170,10 @@
      "لون المحلول"
     ],
     "answer": 0,
-    "why": "k بيتغير بتغير الحرارة."
+    "why": "⁦k⁩ بيتغير بتغير الحرارة."
    },
    {
-    "q": "رتب التفاعل a و b تُحدد:",
+    "q": "رتب التفاعل ⁦a⁩ و ⁦b⁩ تُحدد:",
     "options": [
      "تجريبيًا",
      "من المعاملات المتكافئة دائمًا",
@@ -184,7 +184,7 @@
     "why": "الرتب تجريبية ولا تتطابق بالضرورة مع المعاملات."
    },
    {
-    "q": "إذا تضاعف تركيز A أربع مرات وتضاعفت السرعة 16 مرة، فرتبة التفاعل بالنسبة لـ A:",
+    "q": "إذا تضاعف تركيز ⁦A⁩ أربع مرات وتضاعفت السرعة ⁦16⁩ مرة، فرتبة التفاعل بالنسبة لـ ⁦A⁩:",
     "options": [
      "2",
      "1",
@@ -192,10 +192,10 @@
      "4"
     ],
     "answer": 0,
-    "why": "16 = 4² فالرتبة 2."
+    "why": "⁦16 = 4²⁩ فالرتبة ⁦2.⁩"
    },
    {
-    "q": "إذا انخفض تركيز B إلى النصف فانخفضت السرعة إلى الربع، فرتبة B:",
+    "q": "إذا انخفض تركيز ⁦B⁩ إلى النصف فانخفضت السرعة إلى الربع، فرتبة ⁦B⁩:",
     "options": [
      "2",
      "1",
@@ -203,10 +203,10 @@
      "نصف"
     ],
     "answer": 0,
-    "why": "الربع = (النصف)² فالرتبة 2."
+    "why": "الربع = (النصف⁦)²⁩ فالرتبة ⁦2.⁩"
    },
    {
-    "q": "رفع درجة الحرارة 10 كلفن في العادة يؤدي إلى:",
+    "q": "رفع درجة الحرارة ⁦10⁩ كلفن في العادة يؤدي إلى:",
     "options": [
      "مضاعفة سرعة التفاعل",
      "خفض السرعة للنصف",
@@ -217,7 +217,7 @@
     "why": "قاعدة تقريبية معروفة."
    },
    {
-    "q": "عند رفع الحرارة من 25 إلى ⁦55 °C⁩، تتضاعف السرعة:",
+    "q": "عند رفع الحرارة من ⁦25⁩ إلى ⁦55 °C⁩، تتضاعف السرعة:",
     "options": [
      "8 مرات",
      "مرتين",
@@ -225,7 +225,7 @@
      "16 مرة"
     ],
     "answer": 0,
-    "why": "ثلاث خطوات كل واحدة ×2."
+    "why": "ثلاث خطوات كل واحدة ⁦×2.⁩"
    },
    {
     "q": "أي التفاعلات التالية أسرع؟",
@@ -239,7 +239,7 @@
     "why": "الترسيب بيحصل في أجزاء من الثانية."
    },
    {
-    "q": "المعادلة v = k[A]^a[B]^b تسمى:",
+    "q": "المعادلة ⁦v = k[A]⁩^⁦a[B]⁩^⁦b⁩ تسمى:",
     "options": [
      "قانون السرعة",
      "المعادلة الموزونة",
@@ -250,7 +250,7 @@
     "why": "دي معادلة سرعة التفاعل."
    },
    {
-    "q": "في مثال التفاعل اللي رتبته الكلية 3، وحدة ثابت السرعة k تكون:",
+    "q": "في مثال التفاعل اللي رتبته الكلية ⁦3⁩، وحدة ثابت السرعة ⁦k⁩ تكون:",
     "options": [
      "L²/(mol²·s)",
      "mol/(L·s)",
@@ -267,7 +267,7 @@
    "title": "التركيز مع الزمن: متفاعل وناتج",
    "alt": "منحنى بيوضح إن تركيز المتفاعلات بيقل مع الزمن وتركيز النواتج بيزيد، وميل المنحنى عند أي لحظة بيدي السرعة اللحظية للتفاعل.",
    "after": 5,
-   "svg": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">التركيز مع الزمن: متفاعل وناتج</text>\n  <path d=\"M110 60v220h500\" stroke-width=\"1.6\"/>\n  <text x=\"130\" y=\"52\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">التركيز</text>\n  <text x=\"140\" y=\"72\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">[mol/L]</text>\n  <text x=\"600\" y=\"306\" font-size=\"11\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">زمن التفاعل (s)</text>\n  <path d=\"M110 280C220 170 330 120 600 96\" stroke-width=\"2.2\"/>\n  <path d=\"M110 96C300 110 430 200 600 280\" stroke-width=\"2.2\"/>\n  <text x=\"560\" y=\"304\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المتفاعلات</text>\n  <text x=\"560\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">النواتج</text>\n  <path d=\"M330 158l90 46\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n  <text x=\"300\" y=\"52\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ميل المنحنى عند أي لحظة = السرعة اللحظية</text>\n  <text x=\"360\" y=\"330\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تركيز المتفاعلات بيقل مع الوقت وتركيز النواتج بيزيد</text>\n</svg>"
+   "svg": "<svg viewBox=\"0 0 720 340\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">التركيز مع الزمن: متفاعل وناتج</text>\n  <path d=\"M110 60v220h500\" stroke-width=\"1.6\"/>\n  <text x=\"150\" y=\"48\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">التركيز</text>\n  <text x=\"150\" y=\"66\" font-size=\"10\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">[mol/L]</text>\n  <text x=\"130\" y=\"302\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">زمن التفاعل ⁦(s)⁩</text>\n  <path d=\"M110 280C220 170 330 120 600 96\" stroke-width=\"2.2\"/>\n  <path d=\"M110 96C300 110 430 200 600 280\" stroke-width=\"2.2\"/>\n  <text x=\"560\" y=\"304\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المتفاعلات</text>\n  <text x=\"560\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">النواتج</text>\n  <path d=\"M330 158l90 46\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n  <text x=\"300\" y=\"52\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ميل المنحنى عند أي لحظة = السرعة اللحظية</text>\n  <text x=\"360\" y=\"330\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تركيز المتفاعلات بيقل مع الوقت وتركيز النواتج بيزيد</text>\n</svg>"
   },
   {
    "title": "تفاعل سريع وتفاعل بطيء",
@@ -276,8 +276,8 @@
    "svg": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">تفاعل سريع وتفاعل بطيء</text>\n  <rect x=\"380\" y=\"50\" width=\"300\" height=\"180\" rx=\"10\"/>\n  <rect x=\"40\" y=\"50\" width=\"300\" height=\"180\" rx=\"10\"/>\n  <text x=\"530\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">سريع: في أجزاء من الثانية</text>\n  <text x=\"190\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">بطيء: شهور أو سنين</text>\n  <circle cx=\"470\" cy=\"130\" r=\"5\" fill=\"currentColor\"/>\n  <circle cx=\"510\" cy=\"146\" r=\"5\" fill=\"currentColor\"/>\n  <circle cx=\"556\" cy=\"126\" r=\"5\" fill=\"currentColor\"/>\n  <circle cx=\"596\" cy=\"150\" r=\"5\" fill=\"currentColor\"/>\n  <circle cx=\"640\" cy=\"132\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"530\" y=\"200\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">راسب أبيض من كلوريد الفضة</text>\n  <rect x=\"150\" y=\"118\" width=\"80\" height=\"70\" fill=\"currentColor\" opacity=\"0.18\" stroke=\"none\"/>\n  <rect x=\"146\" y=\"112\" width=\"88\" height=\"10\" fill=\"currentColor\" opacity=\"0.5\" stroke=\"none\"/>\n  <circle cx=\"168\" cy=\"140\" r=\"7\" fill=\"currentColor\" opacity=\"0.55\" stroke=\"none\"/>\n  <circle cx=\"196\" cy=\"158\" r=\"5\" fill=\"currentColor\" opacity=\"0.45\" stroke=\"none\"/>\n  <circle cx=\"210\" cy=\"130\" r=\"4\" fill=\"currentColor\" opacity=\"0.5\" stroke=\"none\"/>\n  <circle cx=\"180\" cy=\"170\" r=\"6\" fill=\"currentColor\" opacity=\"0.4\" stroke=\"none\"/>\n  <text x=\"190\" y=\"212\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">صدأ الحديد في الهواء الرطب</text>\n  <text x=\"360\" y=\"264\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">نفس التفاعل بيتأثر بالظروف: الحرارة والضغط والتركيز</text>\n  <text x=\"360\" y=\"288\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">وعشان كده بنقيس السرعة بوحدة التركيز على الزمن</text>\n</svg>"
   },
   {
-   "title": "كل ارتفاع 10 كلفن بيضاعف سرعة التفاعل",
-   "alt": "أعمدة بتوضح تضاعف سرعة التفاعل مع كل ارتفاع 10 كلفن من 25 إلى 55 درجة مئوية، فالسرعة بتتضاعف ثماني مرات في ثلاث خطوات.",
+   "title": "كل ارتفاع ⁦10⁩ كلفن بيضاعف سرعة التفاعل",
+   "alt": "أعمدة بتوضح تضاعف سرعة التفاعل مع كل ارتفاع ⁦10⁩ كلفن من ⁦25⁩ إلى ⁦55⁩ درجة مئوية، فالسرعة بتتضاعف ثماني مرات في ثلاث خطوات.",
    "after": 9,
    "svg": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"360\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">كل ارتفاع 10 كلفن بيضاعف سرعة التفاعل</text>\n  <path d=\"M110 250h520\" stroke-width=\"1.6\"/>\n  <text x=\"620\" y=\"272\" font-size=\"10\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">درجة الحرارة</text>\n  <rect x=\"140\" y=\"230\" width=\"70\" height=\"20\" fill=\"currentColor\" opacity=\"0.35\" stroke=\"none\"/>\n  <rect x=\"250\" y=\"210\" width=\"70\" height=\"40\" fill=\"currentColor\" opacity=\"0.45\" stroke=\"none\"/>\n  <rect x=\"360\" y=\"170\" width=\"70\" height=\"80\" fill=\"currentColor\" opacity=\"0.55\" stroke=\"none\"/>\n  <rect x=\"470\" y=\"90\" width=\"70\" height=\"160\" fill=\"currentColor\" opacity=\"0.65\" stroke=\"none\"/>\n  <text x=\"175\" y=\"272\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">25 °C</text>\n  <text x=\"285\" y=\"272\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">35 °C</text>\n  <text x=\"395\" y=\"272\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">45 °C</text>\n  <text x=\"505\" y=\"272\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">55 °C</text>\n  <text x=\"175\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">v</text>\n  <text x=\"285\" y=\"200\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">2v</text>\n  <text x=\"395\" y=\"160\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">4v</text>\n  <text x=\"505\" y=\"80\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">8v</text>\n  <text x=\"360\" y=\"304\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">من 25 لـ 55 كلفن تلات خطوات، يعني السرعة بتتضاعف 8 مرات</text>\n</svg>"
   }

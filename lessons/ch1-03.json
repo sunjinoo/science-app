@@ -56,22 +56,22 @@
  "examples": [
   {
    "title": "المثال المحلول: قراءة مناطق مخطط ثاني أكسيد الكربون",
-   "problem": "في مخطط طور CO₂: المنطقة I عند ضغوط منخفضة وحرارة منخفضة، والمنطقة II في الوسط، والمنطقة III تحت خط منحنى التسامي. ما حالة المادة في المناطق الثلاث؟ وما اسم الانتقال من I إلى II؟",
+   "problem": "في مخطط طور ⁦CO₂⁩: المنطقة ⁦I⁩ عند ضغوط منخفضة وحرارة منخفضة، والمنطقة ⁦II⁩ في الوسط، والمنطقة ⁦III⁩ تحت خط منحنى التسامي. ما حالة المادة في المناطق الثلاث؟ وما اسم الانتقال من ⁦I⁩ إلى ⁦II⁩؟",
    "lines": [
     {
-     "label": "المنطقة I",
+     "label": "المنطقة ⁦I⁩",
      "expr": "صلب، لأنها أعلى منحنى التسامي وأسفل منحنى الانصهار"
     },
     {
-     "label": "المنطقة II",
+     "label": "المنطقة ⁦II⁩",
      "expr": "سائل، بين منحنى الانصهار ومنحنى ضغط البخار"
     },
     {
-     "label": "المنطقة III",
+     "label": "المنطقة ⁦III⁩",
      "expr": "غاز، أسفل المنحنى"
     },
     {
-     "label": "الانتقال من I إلى II",
+     "label": "الانتقال من ⁦I⁩ إلى ⁦II⁩",
      "expr": "الانصهار، لأن الصلب بيتحول لسائل"
     },
     {
@@ -83,7 +83,7 @@
   },
   {
    "title": "المثال المحلول: مسار تسخين على ضغط ثابت",
-   "problem": "عند ضغط 1.013×10⁵ Pa بدأنا بتسخين الماء من حالة صلبة عند درجة أقل من الصفر حتى تحول لبخار. صف المسار وسمِّ كل مرحلة.",
+   "problem": "عند ضغط ⁦1.013×10⁵ Pa⁩ بدأنا بتسخين الماء من حالة صلبة عند درجة أقل من الصفر حتى تحول لبخار. صف المسار وسمِّ كل مرحلة.",
    "lines": [
     {
      "label": "البداية",
@@ -110,7 +110,7 @@
   },
   {
    "title": "المثال المحلول: النقطة الحرجة",
-   "problem": "لماذا لا يمكن تمييز السائل من الغاز فوق درجة الحرارة الحرجة، وما الذي يحدث للماء فوق ⁦374 °C⁩ وضغط أعلى من 2.208×10⁷ Pa؟",
+   "problem": "لماذا لا يمكن تمييز السائل من الغاز فوق درجة الحرارة الحرجة، وما الذي يحدث للماء فوق ⁦374 °C⁩ وضغط أعلى من ⁦2.208×10⁷ Pa⁩؟",
    "lines": [
     {
      "label": "تعريف النقطة الحرجة",
@@ -221,7 +221,7 @@
      "⁦31 °C⁩"
     ],
     "answer": 0,
-    "why": "درجة الحرارة الحرجة للماء ⁦374 °C⁩ عند ضغط 2.208×10⁷ Pa."
+    "why": "درجة الحرارة الحرجة للماء ⁦374 °C⁩ عند ضغط ⁦2.208×10⁷ Pa.⁩"
    },
    {
     "q": "النقطة الثلاثية لثاني أكسيد الكربون تقع عند:",
@@ -232,7 +232,7 @@
      "⁦−78.5 °C⁩ و 1.013×10⁵ Pa"
     ],
     "answer": 0,
-    "why": "دي القيم اللي على مخطط CO₂، وعندها الصلب والسائل والغاز في اتزان."
+    "why": "دي القيم اللي على مخطط ⁦CO₂⁩، وعندها الصلب والسائل والغاز في اتزان."
    },
    {
     "q": "عند الضغط الجوي العادي، ثاني أكسيد الكربون الصلب عند ⁦−90 °C⁩:",
@@ -243,7 +243,7 @@
      "يتحول لمائع فوق حرج"
     ],
     "answer": 0,
-    "why": "عند 1 atm خط الضغط يمر تحت النقطة الثلاثية، فالمادة بتسامي من غير مرحلة سائلة."
+    "why": "عند ⁦1 atm⁩ خط الضغط يمر تحت النقطة الثلاثية، فالمادة بتسامي من غير مرحلة سائلة."
    },
    {
     "q": "في مخطط طور الماء، عند زيادة الضغط على الجليد فإن درجة الانصهار:",
@@ -289,7 +289,7 @@
   },
   {
    "title": "مخطط طور ثاني أكسيد الكربون بالأرقام",
-   "alt": "مخطط طور ثاني أكسيد الكربون يوضح النقطة الثلاثية عند سالب 56.6 درجة وضغط 5.268 في عشرة أس خمسة باسكال، والنقطة الحرجة عند 31 درجة، ومنطقة المائع فوق الحرج.",
+   "alt": "مخطط طور ثاني أكسيد الكربون يوضح النقطة الثلاثية عند سالب ⁦56.6⁩ درجة وضغط ⁦5.268⁩ في عشرة أس خمسة باسكال، والنقطة الحرجة عند ⁦31⁩ درجة، ومنطقة المائع فوق الحرج.",
    "after": 12,
    "svg": "<svg viewBox=\"0 0 680 400\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"24\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مخطط طور ثاني أكسيد الكربون</text>\n  <path d=\"M110 330V50M110 330h520\" stroke-width=\"1.6\"/>\n  <text x=\"100\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">الضغط Pa</text>\n  <text x=\"620\" y=\"352\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">درجة الحرارة °C</text>\n  <path d=\"M140 322C230 210 300 150 360 110\" stroke-width=\"2.6\"/>\n  <path d=\"M360 110C440 92 520 78 600 62\" stroke-width=\"2.6\"/>\n  <path d=\"M140 322L360 110\" stroke-width=\"2.6\" stroke-dasharray=\"8 5\"/>\n  <circle cx=\"360\" cy=\"110\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"374\" y=\"104\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">T</text>\n  <circle cx=\"600\" cy=\"62\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"596\" y=\"52\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">B</text>\n  <text x=\"250\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">صلب</text>\n  <text x=\"420\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">سائل</text>\n  <text x=\"220\" y=\"278\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">غاز</text>\n  <text x=\"120\" y=\"330\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">1.013×10⁵</text>\n  <path d=\"M110 122h520\" stroke-width=\"1\" stroke-dasharray=\"5 4\" opacity=\"0.45\"/>\n  <text x=\"104\" y=\"126\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">7.395×10⁶</text>\n  <path d=\"M110 196h520\" stroke-width=\"1\" stroke-dasharray=\"5 4\" opacity=\"0.45\"/>\n  <text x=\"104\" y=\"200\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">5.268×10⁵</text>\n  <text x=\"360\" y=\"352\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">−56.6</text>\n  <text x=\"600\" y=\"352\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">31</text>\n  <text x=\"200\" y=\"60\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">فوق النقطة الحرجة: مائع فوق حرج</text>\n</svg>"
   }

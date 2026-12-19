@@ -13,7 +13,7 @@
    "قوة الاستعادة: ⁦F = −m g sin θ⁩",
    "للزوايا الصغيرة: ⁦sin θ ≈ θ⁩ فيكون ⁦T⁩ مستقلاً عن الكتلة والسعة"
   ],
-  "note": "القانون صالح للاهتزازات الصغيرة (أقل من ١٠ درجات تقريبًا)، وطول البندول L بيتقاس من نقطة التعليق لمركز ثقل الكرة."
+  "note": "القانون صالح للاهتزازات الصغيرة (أقل من ١٠ درجات تقريبًا)، وطول البندول ⁦L⁩ بيتقاس من نقطة التعليق لمركز ثقل الكرة."
  },
  "audio": {
   "src": "audio/ph1-15.mp3",
@@ -40,7 +40,7 @@
    "detail": "الزاوية أقل من ١٠ درجات تقريبًا، عشان تقريب جايب الزاوية يساوي الزاوية يبقى صالح."
   },
   {
-   "title": "٢) خد L صح",
+   "title": "٢) خد ⁦L⁩ صح",
    "detail": "طول البندول من نقطة التعليق لمركز ثقل الكرة، بالمتر، و ⁦g = 9.8 m s⁻²⁩"
   },
   {
@@ -49,7 +49,7 @@
   },
   {
    "title": "٤) لو عايز تغيّر الزمن",
-   "detail": "⁦T ∝ √L⁩: ربع الطول بيقلل الزمن للنص، وأربع أمثال الطول بتضاعف الزمن."
+   "detail": "⁦T ∝ ⁦√L⁩⁩: ربع الطول بيقلل الزمن للنص، وأربع أمثال الطول بتضاعف الزمن."
   },
   {
    "title": "٥) الكتلة والسعة",
@@ -59,7 +59,7 @@
  "examples": [
   {
    "title": "بندول في الحديقة",
-   "problem": "بندول بسيط طول خيطه 1.8 m. أوجد الزمن الدوري له بالثانية (g = 9.8 m s⁻²، π = 3.14).",
+   "problem": "بندول بسيط طول خيطه ⁦1.8 m.⁩ أوجد الزمن الدوري له بالثانية ⁦(g = 9.8 m s⁻²⁩، ⁦π = 3.14).⁩",
    "lines": [
     {
      "label": "المعطيات",
@@ -86,7 +86,7 @@
   },
   {
    "title": "بندول قصير",
-   "problem": "بندول بسيط طول خيطه 36 cm. أوجد زمنه الدوري (g = 9.8، π = 3.14).",
+   "problem": "بندول بسيط طول خيطه ⁦36 cm.⁩ أوجد زمنه الدوري ⁦(g = 9.8⁩، ⁦π = 3.14).⁩",
    "lines": [
     {
      "label": "بالمتر",
@@ -109,7 +109,7 @@
   },
   {
    "title": "بندول فوكو في الإسكندرية",
-   "problem": "بندول طوله 15 m. أوجد زمنه الدوري وقارنه ببندول طوله 1.8 m زمنه 2.7 s.",
+   "problem": "بندول طوله ⁦15 m.⁩ أوجد زمنه الدوري وقارنه ببندول طوله ⁦1.8 m⁩ زمنه ⁦2.7 s.⁩",
    "lines": [
     {
      "label": "النسبة",
@@ -128,7 +128,7 @@
      "expr": "T ≈ 7.8 s"
     }
    ],
-   "check": "أطول بحوالي 8 أمثال في الطول و2.9 مثل في الزمن ✓"
+   "check": "أطول بحوالي ⁦8⁩ أمثال في الطول و⁦2.9⁩ مثل في الزمن ✓"
   }
  ],
  "warn": {
@@ -187,7 +187,7 @@
      "يقل بمقدار النص"
     ],
     "answer": 1,
-    "why": "T ∝ √L فالنص في الزمن يعني الربع في الطول."
+    "why": "⁦T⁩ ∝ ⁦√L⁩ فالنص في الزمن يعني الربع في الطول."
    },
    {
     "q": "قانون ⁦T = 2π √(L/g)⁩ صالح بشرط…",
@@ -198,10 +198,10 @@
      "خيط طويل جدًا فقط"
     ],
     "answer": 1,
-    "why": "التقريب sin θ ≈ θ للزوايا الصغيرة."
+    "why": "التقريب ⁦sin θ ≈ θ⁩ للزوايا الصغيرة."
    },
    {
-    "q": "بندول طوله 36 cm، زمنه الدوري تقريبًا…",
+    "q": "بندول طوله ⁦36 cm⁩، زمنه الدوري تقريبًا…",
     "options": [
      "1.2 s",
      "0.6 s",
@@ -212,7 +212,7 @@
     "why": "T = 2π√(0.36 ÷ 9.8)."
    },
    {
-    "q": "بندول طوله 5.0 m، زمنه الدوري تقريبًا…",
+    "q": "بندول طوله ⁦5.0 m⁩، زمنه الدوري تقريبًا…",
     "options": [
      "4.5 s",
      "2.2 s",
@@ -220,10 +220,10 @@
      "1.4 s"
     ],
     "answer": 0,
-    "why": "√(5 ÷ 9.8) ≈ 0.71 ثم × 6.28."
+    "why": "⁦√(5 ÷ 9.8) ≈ 0.71⁩ ثم ⁦× 6.28.⁩"
    },
    {
-    "q": "بندول طوله 7.2 m، زمنه الدوري تقريبًا…",
+    "q": "بندول طوله ⁦7.2 m⁩، زمنه الدوري تقريبًا…",
     "options": [
      "5.4 s",
      "2.7 s",
@@ -231,10 +231,10 @@
      "3.8 s"
     ],
     "answer": 0,
-    "why": "√(7.2 ÷ 9.8) ≈ 0.86 ثم × 6.28."
+    "why": "⁦√(7.2 ÷ 9.8) ≈ 0.86⁩ ثم ⁦× 6.28.⁩"
    },
    {
-    "q": "بندول فوكو في مكتبة الإسكندرية طوله 15 m، زمنه الدوري تقريبًا…",
+    "q": "بندول فوكو في مكتبة الإسكندرية طوله ⁦15 m⁩، زمنه الدوري تقريبًا…",
     "options": [
      "7.8 s",
      "3.9 s",
@@ -275,20 +275,20 @@
      "تقف"
     ],
     "answer": 0,
-    "why": "g أقل تعني T أكبر فيتأخر الزمن."
+    "why": "⁦g⁩ أقل تعني ⁦T⁩ أكبر فيتأخر الزمن."
    }
   ]
  },
  "figures": [
   {
    "title": "قوى البندول البسيط والمركبة المماسية",
-   "alt": "بندول بسيط مزيح بزاوية θ، مع الوزن لأسفل ومركبتيه على امتداد الخيط والمماسية نحو موضع الاتزان، وقوس الإزاحة x وطول الخيط L",
+   "alt": "بندول بسيط مزيح بزاوية ⁦θ⁩، مع الوزن لأسفل ومركبتيه على امتداد الخيط والمماسية نحو موضع الاتزان، وقوس الإزاحة ⁦x⁩ وطول الخيط ⁦L⁩",
    "after": 4,
    "svg": "<svg viewBox=\"0 0 680 350\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قوى البندول البسيط عند إزاحته بزاوية θ</text>\n  <path d=\"M230 50h220\" stroke-width=\"3\"/>\n  <path d=\"M240 50l-14 -12M280 50l-14 -12M320 50l-14 -12M360 50l-14 -12M400 50l-14 -12M440 50l-14 -12\" stroke-width=\"1.5\"/>\n  <circle cx=\"340\" cy=\"50\" r=\"5\" fill=\"currentColor\"/>\n  <path d=\"M340 50L200 250\" stroke-width=\"2\"/>\n  <path d=\"M340 50v210\" stroke-dasharray=\"6 5\" stroke-width=\"1.5\"/>\n  <path d=\"M340 262a140 140 0 0 0 -140 -2\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/>\n  <circle cx=\"200\" cy=\"250\" r=\"16\" fill=\"currentColor\"/>\n  <text x=\"286\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">L</text>\n  <text x=\"316\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">θ</text>\n  <text x=\"262\" y=\"278\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">x</text>\n  <path d=\"M200 266v54\" stroke-width=\"2.5\"/>\n  <path d=\"M200 320l-7 -12M200 320l7 -12\" stroke-width=\"2.5\"/>\n  <text x=\"200\" y=\"340\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">m g</text>\n  <path d=\"M208 258l64 -46\" stroke-width=\"2\"/>\n  <path d=\"M272 212l-14 3M272 212l-3 14\" stroke-width=\"2\"/>\n  <text x=\"404\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">m g sin θ</text>\n  <text x=\"404\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مماسية نحو الاتزان</text>\n  <path d=\"M192 242l-56 30\" stroke-width=\"2\"/>\n  <text x=\"120\" y=\"300\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">m g cos θ</text>\n  <text x=\"120\" y=\"322\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">على امتداد الخيط</text>\n  <text x=\"520\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الشغل كله من</text>\n  <text x=\"520\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">المركبة المماسية</text>\n</svg>"
   },
   {
    "title": "ربع الطول يقلل الزمن الدوري للنصف",
-   "alt": "بندولان جنبًا إلى جنب، الأول طوله L وزمنه الدوري T والثاني طوله ربع L وزمنه الدوري نصف T",
+   "alt": "بندولان جنبًا إلى جنب، الأول طوله ⁦L⁩ وزمنه الدوري ⁦T⁩ والثاني طوله ربع ⁦L⁩ وزمنه الدوري نصف ⁦T⁩",
    "after": 8,
    "svg": "<svg viewBox=\"0 0 680 330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ربع الطول يقلل الزمن الدوري للنصف</text>\n  <path d=\"M60 50h560\" stroke-width=\"3\"/>\n  <path d=\"M70 50l-14 -12M120 50l-14 -12M170 50l-14 -12M220 50l-14 -12M270 50l-14 -12M320 50l-14 -12M370 50l-14 -12M420 50l-14 -12M470 50l-14 -12M520 50l-14 -12M570 50l-14 -12M610 50l-14 -12\" stroke-width=\"1.5\"/>\n\n  <path d=\"M200 50v200\" stroke-width=\"2\"/>\n  <circle cx=\"200\" cy=\"250\" r=\"16\" fill=\"currentColor\"/>\n  <path d=\"M200 272a160 90 0 0 1 120 0\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/>\n  <text x=\"176\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">L</text>\n  <text x=\"200\" y=\"306\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الزمن الدوري T</text>\n\n  <path d=\"M500 50v50\" stroke-width=\"2\"/>\n  <circle cx=\"500\" cy=\"100\" r=\"14\" fill=\"currentColor\"/>\n  <path d=\"M500 120a44 26 0 0 1 96 0\" stroke-dasharray=\"5 4\" stroke-width=\"1.5\"/>\n  <text x=\"470\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">L/4</text>\n  <text x=\"500\" y=\"306\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الزمن الدوري T/2</text>\n\n  <path d=\"M330 250h60\" stroke-width=\"2.5\"/>\n  <path d=\"M330 250l12 -7M330 250l12 7\" stroke-width=\"2.5\"/>\n  <text x=\"360\" y=\"238\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الطول يقل للربع</text>\n</svg>"
   }
