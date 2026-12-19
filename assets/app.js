@@ -363,8 +363,9 @@
     return n;
   }
 
-  /* وصف الصف بما فيه فعلًا: مسارات، ولا ترمين، ولا حاجة واحدة. */
+  /* وصف الصف بما فيه فعلًا: مسارات، أو قيد النشر، أو ولا حاجة. */
   function gradeLabel(gid) {
+    var g = gradeById(gid) || {};
     var brs = branchesOfGrade(gid);
     var tracks = 0;
     brs.forEach(function (b) {
@@ -373,11 +374,8 @@
       });
     });
     if (tracks) return tracks + (tracks === 2 ? ' مسارين' : ' مسارات');
-    var terms = brs.filter(function (b) { return /الترم/.test(b.name) || brs.length === 1; }).length;
-    if (terms === 2) return 'الترمين';
-    if (terms === 1) return 'ترم واحد';
-    if (terms > 2) return terms + ' ترم';
-    return brs.length + ' أجزاء';
+    if (g.note) return g.note;
+    return '';
   }
 
   function gradeStats(gid) {
@@ -437,7 +435,7 @@
         '<span class="grade-num">' + (i + 1) + '</span>' +
         '<span class="grade-body">' +
           '<b>' + esc(g.name) + '</b>' +
-          '<small>' + gradeLabel(g.id) + ' · ' + st.ready + ' درس جاهز</small>' +
+          '<small>' + (gradeLabel(g.id) ? gradeLabel(g.id) + ' · ' : '') + st.ready + ' درس جاهز</small>' +
           '<span class="grade-bar"><span style="width:' + pct + '%"></span></span>' +
         '</span>' +
         '<span class="grade-go">›</span>' +
@@ -608,6 +606,8 @@
     if (remember !== false) rememberGrade(gid);
     var brs = branchesOfGrade(gid);
     var st = gradeStats(gid);
+    /* صف مالوش غير فرع واحد: مفيش شاشة ترم في النص، بنعرض محتواه على طول. */
+    if (brs.length === 1) return renderBranchContent(brs[0], g);
 
     appEl.innerHTML =
       '<nav class="crumbs"><a href="#/stage/' + g.id.charAt(0) + '">' + esc((STAGE_INFO[g.id.charAt(0)] || {}).name || 'المرحلة') + '</a><span>/</span><span>' + esc(g.name) + '</span></nav>' +
@@ -696,6 +696,14 @@
   function renderBranch(bid) {
     var b = branchById(bid);
     if (!b) return notFound();
+    var g = gradeById(b.grade);
+    if (g && branchesOfGrade(b.grade).length === 1) return renderBranchContent(b, g);
+    return renderBranchContent(b, null);
+  }
+
+  /* محتوى الفرع نفسه. لو الصف مالوش غير فرع واحد، بيتعرض على طول من غير شاشة ترم. */
+  function renderBranchContent(b, g) {
+    var bid = b.id;
     var progress = readProgress();
     var ready = {};
     lessonsOfBranch(bid).forEach(function (l) { ready[l.id] = l; });
@@ -715,9 +723,13 @@
     var realCount = cur.filter(function (it) { return !it.heading && !it.coming; }).length;
     if (!realCount) rows = '';
 
+    var stageName = (STAGE_INFO[(g ? g.id : b.grade).charAt(0)] || {}).name || 'المرحلة';
+    var crumbs = g
+      ? '<a href="#/stage/' + g.id.charAt(0) + '">' + esc(stageName) + '</a><span>/</span><span>' + esc(g.name) + '</span>'
+      : '<a href="#/grade/' + b.grade + '">' + esc((gradeById(b.grade) || {}).name || 'الصف') + '</a><span>/</span><span>' + esc(b.name) + '</span>';
     var head =
-      '<nav class="crumbs"><a href="#/grade/' + b.grade + '">' + esc((gradeById(b.grade) || {}).name || 'الصف') + '</a><span>/</span><span>' + esc(b.name) + '</span></nav>' +
-      '<h1 class="page-title">' + esc(b.name) + '</h1>' +
+      '<nav class="crumbs">' + crumbs + '</nav>' +
+      '<h1 class="page-title">' + esc(g ? g.name : b.name) + '</h1>' +
       '<p class="page-sub">' + esc(b.blurb) + '</p>' +
       (realCount ? '<div class="chip-row" style="margin-bottom:16px">' +
         '<span class="chip chip-ok">' + readyCount + ' جاهز دلوقتي</span>' +
@@ -740,7 +752,9 @@
       return;
     }
 
-    var emptyNote = '<div class="empty">الترم ده لسه ما نزلش عليه دروس. أول ما ينزل درس، هيظهر هنا على طول.</div>';
+    var comingTitle = '';
+    cur.forEach(function (it) { if (it.coming && it.title && !comingTitle) comingTitle = it.title; });
+    var emptyNote = '<div class="empty">' + esc(comingTitle || 'المنهج ده لسه ما نزلش عليه دروس. أول ما ينزل درس، هيظهر هنا على طول.') + '</div>';
     appEl.innerHTML = head + (realCount ? '<div class="plan">' + rows + '</div>' : emptyNote);
   }
 
@@ -773,11 +787,13 @@
       return planRowHtml(r.item, numbers[r.at], ready, progress);
     }).join('');
 
+    var oneBranch = branchesOfGrade(b.grade).length === 1;
     appEl.innerHTML =
       '<nav class="crumbs"><a href="#/grade/' + b.grade + '">' + esc((gradeById(b.grade) || {}).name || 'الصف') + '</a><span>/</span>' +
-        '<a href="#/branch/' + b.id + '">' + esc(b.name) + '</a><span>/</span><span>' + esc(sec.name) + '</span></nav>' +
+        (oneBranch ? '' : '<a href="#/branch/' + b.id + '">' + esc(b.name) + '</a><span>/</span>') +
+        '<span>' + esc(sec.name) + '</span></nav>' +
       '<h1 class="page-title">' + esc(sec.name) + '</h1>' +
-      '<p class="page-sub">' + esc(b.name) + ' · ' + sec.count + ' درس</p>' +
+      '<p class="page-sub">' + (oneBranch ? '' : esc(b.name) + ' · ') + sec.count + ' درس</p>' +
       '<div class="chip-row" style="margin-bottom:16px">' +
         '<span class="chip chip-ok">' + readyCount + ' جاهز دلوقتي</span>' +
         '<span class="chip">' + sec.count + ' في الخطة</span>' +
