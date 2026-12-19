@@ -836,7 +836,8 @@
      "lesson": "ph1-05"
     },
     {
-     "title": "القدرة والكفاءة"
+     "title": "القدرة والكفاءة",
+     "lesson": "ph1-06"
     },
     {
      "title": "كمية التحرك والدفع"
@@ -3011,6 +3012,20 @@
    "pass": 7,
    "file": "lessons/ph1-05.json",
    "audio": "audio/ph1-05.mp3"
+  },
+  {
+   "id": "ph1-06",
+   "branch": "s2b-t1",
+   "order": 6,
+   "title": "القدرة والكفاءة",
+   "subtitle": "مصعدان بيرفعوا نفس الحمل، واحد في نص الزمن: مين بذل شغل أكبر؟ ومين قدرته أكبر؟",
+   "level": "الثانية بكالوريا",
+   "minutes": 20,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ph1-06.json",
+   "audio": "audio/ph1-06.mp3"
   }
  ],
  "grades": [
