@@ -2065,7 +2065,7 @@
         '<span class="fig-wrap" role="img" aria-label="' + esc(f.alt || f.title || '') + '">' + f.svg + '</span>' +
         '<span class="fig-zoom-icon" aria-hidden="true">+</span>' +
       '</button>' +
-      (f.title ? '<figcaption>' + esc(f.title) + '</figcaption>' : '') +
+      (f.title && f.svg.indexOf('>' + f.title + '<') < 0 ? '<figcaption>' + esc(f.title) + '</figcaption>' : '') +
     '</figure>';
   }
 
