@@ -1,0 +1,275 @@
+{
+ "id": "ch2-11",
+ "branch": "s2b-t1",
+ "order": 11,
+ "title": "الاتزان الأيوني",
+ "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+ "level": "الثانية بكالوريا",
+ "minutes": 45,
+ "rule": {
+  "label": "القاعدة",
+  "lines": [
+   "الإلكتروليت القوي بتتفكك كل جزيئاته (α ≈ 1)، والضعيف بتتفكك نسبة صغيرة منه (α أقل من 1).",
+   "الإلكتروليت الضعيف بيفضل في حالة اتزان أيوني بين التأين والاتحاد: ⁦CH₃COOH ⇌ CH₃COO⁻ + H⁺⁩",
+   "ثابت التفكك ⁦K_a = [CH₃COO⁻][H⁺] / [CH₃COOH]⁩ بيعتمد على درجة الحرارة بس.",
+   "درجة التفكك ⁦α = √(K_a / c)⁩، يعني التخفيف بيزوّد α.",
+   "حاصل تأين الماء ⁦K_w = [H⁺][OH⁻] = 1.0×10⁻¹⁴⁩ عند ⁦25 °C⁩، و ⁦pH + pOH = 14⁩ عند نفس الحرارة."
+  ],
+  "note": "الأس الهيدروجيني مقياس لوغاريتمي، فكل وحدة في ⁦pH⁩ معناها فرق عشرة أضعاف في تركيز أيون الهيدروجين."
+ },
+ "audio": {
+  "src": "audio/ch2-11.mp3",
+  "label": "شرح صوتي"
+ },
+ "explain": [
+  "حط كأسين فيهم ماء نقي، ووصل كل واحد بأقطاب مقياس التوصيل الكهربي. الشكل واحد، والاتنين شفافين، بس واحد فيهم المصباح بينوّر والتاني لأ. الفرق مش في الشكل، الفرق في أيونات ذائبة في الماء بتخلي المحلول يوصّل التيار.",
+  "السؤال اللي بيقود الدرس: إزاي العلماء يفسّروا ويتوقعوا السلوك الكهربي للمحاليل بناءً على مدى تكوّن الأيونات في الماء؟",
+  "جرّب تحلّل ثلاث مواد في الماء من غير ما تدرس الدرس: حمض الهيدروكلوريك ⁦HCl⁩، وحمض الأسيتيك ⁦CH₃COOH⁩، والجلوكوز ⁦C₆H₁₂O₆⁩. أي مادة بتنتج أكبر عدد من الأيونات؟ وأي مادة مش بتنتج أيونات خالص؟ وأي مادة بتوصّل تيار كهربي ضعيف؟",
+  "لما مادة تذوب في الماء وتتحوّل جزيئاتها إلى أيونات، العملية دي اسمها التأين أو التفكك الأيوني. وبناءً على مدى التفكك بنقسّم المواد إلى قسمين: إلكتروليتات قوية وإلكتروليتات ضعيفة.",
+  "الإلكتروليتات القوية هي الأحماض والقواعد القوية، وكل جزيئاتها بتتفكك إلى أيونات تفككًا تامًا، فدرجة التفكك ⁦α ≈ 1⁩. زي حمض الهيدروكلوريك ⁦HCl⁩ وهيدروكسيد الصوديوم ⁦NaOH⁩ في الماء.",
+  "أما الإلكتروليتات الضعيفة فهي الأحماض والقواعد الضعيفة، وبيفكك جزء صغير جدًا من جزيئاتها، فدرجة التفكك ⁦α⁩ صغيرة جدًا، والنسبة الكبرى بتفضل على شكل جزيئات. زي حمض الأسيتيك ⁦CH₃COOH⁩ والأمونيا ⁦NH₃⁩.",
+  "في محلول الإلكتروليت الضعيف بيحصل تفاعلان في نفس الوقت: تفاعل طردي بيتأين فيه الجزيء إلى أيونات، وتفاعل عكسي بتتحد فيه الأيونات لتكوين الجزيء تاني. وبمرور الوقت تتساوى سرعة التفاعلين، ويثبت التركيز، والحالة دي اسمها الاتزان الأيوني.",
+  "مثال الأسيتيك: ⁦CH₃COOH ⇌ CH₃COO⁻ + H⁺⁩. وفي حالة الاتزان، وبافتراض ثبات درجة الحرارة، بنكتب ثابت التفكك ⁦K_a = [CH₃COO⁻][H⁺] / [CH₃COOH]⁩. الثابت بيعتمد على درجة الحرارة بس، ومش بيتغير بتغير التركيز.",
+  "لو بدأنا بتركيز ⁦c⁩ من الحمض ودرجة تفكك ⁦α⁩، فتركيز الحمض عند الاتزان ⁦c(1 − α)⁩، وتركيز كل أيون ⁦cα⁩. بالتعويض في ⁦K_a⁩ بيطلع ⁦K_a = cα² / (1 − α)⁩. وبما إن ⁦α⁩ صغيرة جدًا مقارنة بالواحد، بنقرّب ⁦1 − α ≈ 1⁩، فيبقى ⁦K_a ≈ cα²⁩ ومنها ⁦α = √(K_a / c)⁩.",
+  "المعادلة الأخيرة بتقول حاجة مهمة: كل ما نقلل التركيز (يعني نخفف المحلول) كل ما درجة التفكك ⁦α⁩ تزيد. الرسمة اللي جاية بتوضّح العلاقة دي على شكل قطع زائد.",
+  "الماء النقي نفسه بيتأين بدرجة صغيرة جدًا: ⁦H₂O ⇌ H⁺ + OH⁻⁩. ومن الاتزان ده بنستنتج حاصل تأين الماء ⁦K_w = [H⁺][OH⁻] = 1.0×10⁻¹⁴ (mol/L)²⁩ عند ⁦25 °C⁩. تأين الماء تفاعل ماص للحرارة، فرفع درجة الحرارة بيزح الاتزان ناحية اليمين، و⁦K_w⁩ بتزيد، والمحلول المتعادل بيبقى فيه ⁦[H⁺]⁩ أكبر من ⁦10⁻⁷⁩، يعني ⁦pH⁩ أقل من ٧ مع إنه لسه متعادل.",
+  "الأس الهيدروجيني ⁦pH = −log₁₀[H⁺]⁩ طريقة مختصرة للتعبير عن قوة الحمضية أو القاعدية. وللمحلول القاعدي بنجيب ⁦[OH⁻]⁩ الأول، ونجيب ⁦[H⁺]⁩ من ⁦K_w = [H⁺][OH⁻]⁩، أو نحسب ⁦pOH = −log₁₀[OH⁻]⁩ ونستخدم ⁦pH + pOH = 14⁩ عند ⁦25 °C⁩.",
+  "فهم الاتزان الأيوني مش نظري بس: انتقال الإشارات العصبية في الخلايا بيعتمد على حركة الأيونات، والمحاليل الملحية الطبية مضبوطة التركيز الأيوني، والبطاريات والخلايا الكهروكيميائية وعمليات التحليل الكهربي الصناعي كلها مبنية على الإلكتروليتات القوية والضعيفة وقدرتها على نقل الشحنة."
+ ],
+ "steps": [
+  {
+   "title": "حدد نوع الإلكتروليت",
+   "detail": "قوي ولا ضعيف؟ القوي بيتفكك تامًا، والضعيف بيفضل في اتزان مع جزيئاته."
+  },
+  {
+   "title": "اكتب تعبير الثابت",
+   "detail": "⁦K_⁦a⁩⁩ للحمض الضعيف، و⁦K_⁦w⁩⁩ للماء، واكتب تراكيز الاتزان بدلالة ⁦c⁩ و ⁦α⁩."
+  },
+  {
+   "title": "قرّب واحسب ⁦α⁩",
+   "detail": "لما ⁦α⁩ صغيرة استخدم ⁦K_⁦a ≈ cα²⁩⁩ ومنها ⁦α = √(K_⁦a / c)⁩⁩."
+  },
+  {
+   "title": "حوّل لـ ⁦pH⁩",
+   "detail": "⁦pH = −log[H⁺]⁩، وللقواعد ⁦pOH = −log[OH⁻]⁩ ثم ⁦pH = 14 − pOH⁩ عند ⁦25 °C⁩."
+  }
+ ],
+ "examples": [
+  {
+   "title": "المثال المحلول: ⁦pH⁩ لمحلول حمض الأسيتيك",
+   "problem": "احسب ⁦pH⁩ لمحلول حمض الأسيتيك المائي تركيزه ⁦0.10 mol/L⁩ ودرجة التفكك ⁦0.016⁩، لأقرب رقم عشري. (⁦log₁₀ 1.6 ≈ 0.2⁩)",
+   "lines": [
+    {
+     "label": "تركيز أيون الهيدروجين",
+     "expr": "[H⁺] = cα = 0.10 × 0.016 = 1.6×10⁻³ mol/L"
+    },
+    {
+     "label": "الأس الهيدروجيني",
+     "expr": "pH = −log(1.6×10⁻³) = 3 − 0.2 = 2.8"
+    }
+   ],
+   "check": "المحلول حمضي فعلًا لأن ⁦pH⁩ أقل من ٧، ومع إن الحمض ضعيف إلا إنه لسه بيدي أيونات هيدروجين كافية."
+  },
+  {
+   "title": "المثال المحلول: محلول أمونيا",
+   "problem": "محلول أمونيا تركيزه ⁦0.020 M⁩ عند ⁦25 °C⁩، وثابت تفكك الأمونيا ⁦K = 1.8×10⁻⁵ mol/L⁩، و⁦K_⁦w = 1.0×10⁻¹⁴⁩⁩. احسب درجة التفكك وتركيز أيون الهيدروكسيد و⁦pH⁩. (⁦log 6 ≈ 0.78⁩)",
+   "lines": [
+    {
+     "label": "درجة التفكك",
+     "expr": "α = √(K/c) = √(1.8×10⁻⁵ ÷ 0.020) = √(9×10⁻⁴) = 0.03"
+    },
+    {
+     "label": "تركيز الهيدروكسيد",
+     "expr": "[OH⁻] = cα = 0.020 × 0.03 = 6×10⁻⁴ mol/L"
+    },
+    {
+     "label": "الأس الهيدروجيني",
+     "expr": "⁦pOH = −log(6×10⁻⁴) = 4 − 0.78 = 3.22⁩، و ⁦pH = 14 − 3.22 = 10.78⁩"
+    }
+   ],
+   "check": "النتيجة قاعدية لأن ⁦pH⁩ أكبر من ٧، والأمونيا قاعدة ضعيفة فبتدي أيونات هيدروكسيد قليلة."
+  },
+  {
+   "title": "المثال المحلول: أثر التخفيف",
+   "problem": "محلول حمض ضعيف خففناه بالماء عشر مرات، يعني التركيز بقى عُشر قيمته. إيه اللي يحصل لدرجة التفكك وتركيز أيون الهيدروجين؟",
+   "lines": [
+    {
+     "label": "درجة التفكك",
+     "expr": "⁦α = √(K⁩_⁦a/c)⁩ فلو ⁦c⁩ بقت ⁦c/10⁩ يبقى ⁦α⁩ بتزيد بـ ⁦√10 ≈ 3.16⁩ مرة"
+    },
+    {
+     "label": "تركيز أيون الهيدروجين",
+     "expr": "⁦[H⁺] = cα = √(K⁩_⁦a·c)⁩ فلو ⁦c⁩ بقت ⁦c/10⁩ يبقى ⁦[H⁺]⁩ بتقل بـ ⁦√10 ≈ 3.16⁩ مرة"
+    }
+   ],
+   "check": "التخفيف بيزوّد نسبة الجزيئات المتفككة، لكن عدد الأيونات في اللتر بيقل، فالـ ⁦pH⁩ بيرتفع شوية ناحية التعادل."
+  }
+ ],
+ "warn": {
+  "title": "خد بالك",
+  "items": [
+   "⁦K_a⁩ ثابت ما دامت درجة الحرارة ثابتة، ومش بيتأثر بتغير التركيز ولا بإضافة ماء.",
+   "⁦α⁩ مش ثابت، بتقل كل ما التركيز يزيد، وبتزيد كل ما المحلول يتخفف.",
+   "الماء النقي متعادل دايمًا، لكن ⁦pH⁩ بتاعه يساوي ٧ عند ⁦25 °C⁩ بس. عند حرارة أعلى بيبقى أقل من ٧ وهو لسه متعادل.",
+   "الإلكتروليت الضعيف مش معناه قليل الذوبان: حمض الأسيتيك بيذوب في الماء بلا حد، ومع كده بيفضل ضعيف لأن نسبة صغيرة بس بتتفكك."
+  ]
+ },
+ "quiz": {
+  "size": 10,
+  "pass": 7,
+  "questions": [
+   {
+    "q": "الإلكتروليت القوي هو المادة التي:",
+    "options": [
+     "تتفكك جميع جزيئاتها إلى أيونات في الماء",
+     "تتفكك نسبة صغيرة من جزيئاتها",
+     "لا تتفكك إلى أيونات إطلاقًا",
+     "تذوب في الماء دون تكوّن أيونات"
+    ],
+    "answer": 0,
+    "why": "القوي تفككه تام، ودرجة التفكك بتقرب من الواحد."
+   },
+   {
+    "q": "أي المواد التالية إلكتروليت ضعيف؟",
+    "options": [
+     "⁦CH₃COOH⁩",
+     "⁦HCl⁩",
+     "⁦NaOH⁩",
+     "⁦C₆H₁₂O₆⁩"
+    ],
+    "answer": 0,
+    "why": "حمض الأسيتيك حمض ضعيف، بيفكك جزء صغير من جزيئاته."
+   },
+   {
+    "q": "درجة التفكك ⁦α⁩ لمحلول ⁦HCl⁩ في الماء تساوي تقريبًا:",
+    "options": [
+     "1",
+     "0.1",
+     "0.01",
+     "0"
+    ],
+    "answer": 0,
+    "why": "⁦HCl⁩ إلكتروليت قوي فكل جزيئاته بتتفكك."
+   },
+   {
+    "q": "في محلول إلكتروليت ضعيف، وصف حالة الاتزان الأيوني الصحيح:",
+    "options": [
+     "سرعة التأين تساوي سرعة الاتحاد",
+     "سرعة التأين أكبر من سرعة الاتحاد دايمًا",
+     "التأين بيقف تمامًا بعد فترة",
+     "تركيز الأيونات بيفضل يزيد بلا توقف"
+    ],
+    "answer": 0,
+    "why": "تساوي السرعتين هو تعريف الاتزان."
+   },
+   {
+    "q": "ثابت التفكك ⁦K_⁦a⁩⁩ لمحلول حمض ضعيف يعتمد على:",
+    "options": [
+     "درجة الحرارة فقط",
+     "التركيز الابتدائي للحمض",
+     "حجم المحلول",
+     "الضغط الجوي"
+    ],
+    "answer": 0,
+    "why": "الثابت دالة لدرجة الحرارة، ومش بيتغير بتغير التركيز."
+   },
+   {
+    "q": "تخفيف محلول حمض ضعيف بالماء يؤدي إلى:",
+    "options": [
+     "زيادة درجة التفكك ⁦α⁩",
+     "نقصان درجة التفكك ⁦α⁩",
+     "ثبات درجة التفكك",
+     "توقف التأين نهائيًا"
+    ],
+    "answer": 0,
+    "why": "من ⁦α = √(K_⁦a/c)⁩⁩ كل ما التركيز يقل تزيد ⁦α⁩."
+   },
+   {
+    "q": "حاصل تأين الماء ⁦K_⁦w⁩⁩ عند ⁦25 °C⁩ يساوي:",
+    "options": [
+     "1.0×10⁻¹⁴ (mol/L)²",
+     "1.0×10⁻⁷ (mol/L)²",
+     "1.0×10⁻¹⁰ (mol/L)²",
+     "14 (mol/L)²"
+    ],
+    "answer": 0,
+    "why": "⁦K_⁦w = [H⁺][OH⁻] = 1.0×10⁻¹⁴⁩⁩ عند ⁦25 °C⁩."
+   },
+   {
+    "q": "رفع درجة حرارة الماء النقي يؤدي إلى:",
+    "options": [
+     "زيادة ⁦K_w⁩ ونقصان ⁦pH⁩ مع بقاء التعادل",
+     "نقصان ⁦K_w⁩ وزيادة ⁦pH⁩",
+     "ثبات ⁦K_w⁩ وثبات ⁦pH⁩",
+     "تحوّل الماء إلى حمض قوي"
+    ],
+    "answer": 0,
+    "why": "تأين الماء ماص للحرارة، فالحرارة بتزح الاتزان ناحية الأيونات."
+   },
+   {
+    "q": "محلول فيه ⁦[H⁺] = 1×10⁻³ mol/L⁩، الأس الهيدروجيني له:",
+    "options": [
+     "3",
+     "11",
+     "−3",
+     "0.001"
+    ],
+    "answer": 0,
+    "why": "⁦pH = −log(1×10⁻³) = 3⁩."
+   },
+   {
+    "q": "محلول فيه ⁦[OH⁻] = 1×10⁻⁴ mol/L⁩ عند ⁦25 °C⁩، الأس الهيدروجيني له:",
+    "options": [
+     "10",
+     "4",
+     "14",
+     "7"
+    ],
+    "answer": 0,
+    "why": "⁦pOH = 4⁩، و⁦pH = 14 − 4 = 10⁩."
+   },
+   {
+    "q": "حمض أسيتيك تركيزه ⁦0.10 mol/L⁩ ودرجة تفككه ⁦0.016⁩، تركيز أيون الهيدروجين فيه:",
+    "options": [
+     "1.6×10⁻³ mol/L",
+     "0.10 mol/L",
+     "1.6×10⁻⁵ mol/L",
+     "6.25×10⁻² mol/L"
+    ],
+    "answer": 0,
+    "why": "⁦[H⁺] = cα = 0.10 × 0.016⁩."
+   },
+   {
+    "q": "أي مما يلي يعد تطبيقًا على مفهوم الاتزان الأيوني؟",
+    "options": [
+     "انتقال الإشارات العصبية في الخلايا",
+     "احتراق الوقود في المحرك",
+     "انصهار الجليد عند صفر درجة",
+     "تبخر الماء من سطح البحر"
+    ],
+    "answer": 0,
+    "why": "الإشارات العصبية بتعتمد على حركة الأيونات عبر أغشية الخلايا."
+   }
+  ]
+ },
+ "figures": [
+  {
+   "title": "توصيل المحاليل الثلاثة",
+   "alt": "ثلاثة أواني فيها أقطاب ومصابيح: ⁦HCl⁩ بمصباح منوّر وأيونات كثيرة، وحمض الأسيتيك بمصباح خافت وأيونات قليلة، والجلوكوز بمصباح مطفي ولا أيونات.",
+   "after": 3,
+   "svg": "<svg viewBox=\"0 0 720 330\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<text x=\"360\" y=\"24\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">توصيل المحاليل وعدد الأيونات المتكوّنة</text>\n<g>\n<circle cx=\"150\" cy=\"66\" r=\"17\"/>\n<path d=\"M150 40v-9M150 101v9M124 66h-9M176 66h9M132 48l-7-7M168 84l7 7M168 48l7-7M132 84l-7 7\"/>\n<path d=\"M150 83v34M126 117h48v126h-48z\" stroke-width=\"1.6\"/>\n<path d=\"M150 117v126M126 172h48\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/>\n<text x=\"150\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">HCl</text>\n<text x=\"150\" y=\"284\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">إلكتروليت قوي</text>\n<text x=\"150\" y=\"303\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أيونات كثيرة</text>\n</g>\n<g>\n<circle cx=\"360\" cy=\"66\" r=\"17\"/>\n<path d=\"M360 83v34M336 117h48v126h-48z\" stroke-width=\"1.6\"/>\n<path d=\"M360 117v126M336 172h48\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/>\n<path d=\"M343 49a17 17 0 0 1 0 34\" stroke-width=\"1.4\"/>\n<text x=\"360\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">CH₃COOH</text>\n<text x=\"360\" y=\"284\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">إلكتروليت ضعيف</text>\n<text x=\"360\" y=\"303\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">أيونات قليلة</text>\n</g>\n<g>\n<circle cx=\"570\" cy=\"66\" r=\"17\"/>\n<path d=\"M570 83v34M546 117h48v126h-48z\" stroke-width=\"1.6\"/>\n<path d=\"M570 117v126M546 172h48\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/>\n<text x=\"570\" y=\"264\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">C₆H₁₂O₆</text>\n<text x=\"570\" y=\"284\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">غير إلكتروليت</text>\n<text x=\"570\" y=\"303\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">لا توجد أيونات</text>\n</g>\n</svg>"
+  },
+  {
+   "title": "التركيز ودرجة التفكك",
+   "alt": "رسم بياني بمنحنى قطع زائد هابط: درجة التفكك ⁦α⁩ على المحور الرأسي والتركيز على الأفقي، وكل ما التركيز يقل تزيد درجة التفكك.",
+   "after": 9,
+   "svg": "<svg viewBox=\"0 0 720 350\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<text x=\"360\" y=\"24\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">العلاقة بين تركيز المحلول ودرجة التفكك</text>\n<path d=\"M96 40v234h566\"/>\n<text x=\"112\" y=\"36\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">درجة التفكك α</text>\n<text x=\"600\" y=\"294\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">التركيز [mol/L]</text>\n<text x=\"88\" y=\"56\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.10</text>\n<path d=\"M96 50h6\" stroke-width=\"1.6\"/>\n<text x=\"88\" y=\"160\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.05</text>\n<path d=\"M96 154h6\" stroke-width=\"1.6\"/>\n<text x=\"88\" y=\"278\" font-size=\"11\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0</text>\n<text x=\"96\" y=\"290\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0</text>\n<text x=\"238\" y=\"290\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.05</text>\n<text x=\"379\" y=\"290\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.10</text>\n<text x=\"521\" y=\"290\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.15</text>\n<text x=\"662\" y=\"290\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0.20</text>\n<path d=\"M96 274h566\" stroke-width=\"1.2\" stroke-dasharray=\"6 5\"/>\n<path d=\"M99 70L102 129L108 170L119 199L142 220L188 235L279 245L462 252L662 256\" stroke-width=\"2.6\"/>\n<circle cx=\"379\" cy=\"250\" r=\"4\" fill=\"currentColor\"/>\n<path d=\"M379 250v24\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n<text x=\"430\" y=\"216\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">التخفيف يزوّد α</text>\n<text x=\"430\" y=\"236\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">والتركيز يقللها</text>\n<text x=\"360\" y=\"330\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">كل ما المحلول يتخفف، نسبة الجزيئات المتفككة تزيد</text>\n</svg>"
+  },
+  {
+   "title": "سلّم الأس الهيدروجيني",
+   "alt": "شريط أفقي مقسوم من ⁦0⁩ إلى ⁦14⁩: يساره حمضي ووسطه متعادل عند ⁦7⁩ ويمينه قاعدي، وتحته معادلات ⁦pH⁩ و⁦Kw⁩ و⁦pOH.⁩",
+   "after": 11,
+   "svg": "<svg viewBox=\"0 0 720 320\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<text x=\"360\" y=\"24\" font-size=\"16\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">سلّم الأس الهيدروجيني وحاصل تأين الماء</text>\n<rect x=\"80\" y=\"112\" width=\"560\" height=\"36\" rx=\"6\" stroke-width=\"1.8\"/>\n<path d=\"M80 130h560\" stroke-width=\"1.2\" stroke-dasharray=\"5 5\"/>\n<text x=\"150\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">حمضي</text>\n<text x=\"360\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">متعادل</text>\n<text x=\"570\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قاعدي</text>\n<text x=\"80\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">0</text>\n<text x=\"120\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">1</text>\n<text x=\"160\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">2</text>\n<text x=\"200\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">3</text>\n<text x=\"240\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">4</text>\n<text x=\"280\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">5</text>\n<text x=\"320\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">6</text>\n<text x=\"360\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">7</text>\n<text x=\"400\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">8</text>\n<text x=\"440\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">9</text>\n<text x=\"480\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">10</text>\n<text x=\"520\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">11</text>\n<text x=\"560\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">12</text>\n<text x=\"600\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">13</text>\n<text x=\"640\" y=\"176\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">14</text>\n<path d=\"M360 112v-10M360 148v10\" stroke-width=\"1.6\"/>\n<text x=\"360\" y=\"222\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\" unicode-bidi=\"isolate\">pH = −log₁₀[H⁺]</text>\n<text x=\"360\" y=\"252\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">K_w = [H⁺][OH⁻] = 1.0×10⁻¹⁴ عند 25 °C</text>\n<text x=\"360\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">pH + pOH = 14 عند 25 °C</text>\n</svg>"
+  }
+ ]
+}
