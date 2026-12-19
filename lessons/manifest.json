@@ -738,7 +738,8 @@
      "lesson": "ph1-06"
     },
     {
-     "title": "كمية التحرك والدفع"
+     "title": "كمية التحرك والدفع",
+     "lesson": "ph1-07"
     },
     {
      "title": "حفظ كمية الحركة"
@@ -2907,6 +2908,20 @@
    "pass": 7,
    "file": "lessons/ph1-06.json",
    "audio": "audio/ph1-06.mp3"
+  },
+  {
+   "id": "ph1-07",
+   "branch": "s2b-t1",
+   "order": 7,
+   "title": "كمية التحرك والدفع",
+   "subtitle": "ليه الموبايل بيتكسر على البلاط وبيبقى سليم على السرير؟ وإيه اللي بيتغير في الحالتين؟",
+   "level": "الثانية بكالوريا",
+   "minutes": 18,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ph1-07.json",
+   "audio": null
   }
  ],
  "grades": [
