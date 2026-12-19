@@ -210,7 +210,7 @@
         : ('المحفوظ عندك: ' + saved.ids.length + ' درس · ' + fmtBytes(saved.bytes));
       var go = document.getElementById('dlGo');
       go.disabled = !ids.length || dlRun.running;
-      go.textContent = ids.length ? ('حمّل المحدد (' + fmtBytes(selBytes()) + ')') : 'حمّل المحدد';
+      go.textContent = ids.length ? ('حمّل ' + fmtBytes(selBytes())) : 'حمّل المحدد';
       var rm = document.getElementById('dlRemove');
       rm.hidden = dlRun.running || !ids.some(dlHas);
       bar.hidden = false;
