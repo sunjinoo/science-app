@@ -1,0 +1,285 @@
+{
+ "id": "ch1-12",
+ "branch": "s2b-t1",
+ "order": 12,
+ "title": "بنية البلورات الفلزية",
+ "subtitle": "الفصل الأول: حالات المادة",
+ "level": "الثانية بكالوريا",
+ "minutes": 36,
+ "rule": {
+  "label": "القاعدة",
+  "lines": [
+   "البلورة: مادة صلبة رُتّبت جسيماتها بنمط منتظم، والشبكة البلورية هي بنية هذا الترتيب",
+   "وحدة الخلية: أصغر وحدة بنائية متكررة في الشبكة، وتكرارها ينتج البلورة كلها",
+   "BCC: ذرتان في وحدة الخلية وتناسق 8، و FCC و HCP: تناسق 12"
+  ],
+  "note": "r = (√3/4)a في المكعب مركزي الجسم، و r = (√2/4)a في المكعب مركزي الأوجه."
+ },
+ "audio": null,
+ "explain": [
+  "الجسور المعلقة الفولاذية بتشيل أحمال هائلة، والطائرات المصنوعة من الفلزات بتقطع آلاف الكيلومترات، وكل ده لأن ذرات الفلز مرتبة بترتيب معين في الفراغ.",
+  "في الدرس ده هنتكلم عن الترتيب ثلاثي الأبعاد للذرات جوه الفلز، وإزاي الترتيب ده هو اللي بيحدد الخصائص والاستخدامات.",
+  "البلورة مادة صلبة رُتّبت فيها الجسيمات بنمط منتظم. والبنية اللي بتنظم الجسيمات دي بنسميها الشبكة البلورية.",
+  "وأصغر وحدة بنائية في الشبكة، اللي لما تتكرر في الاتجاهات المختلفة بتنتج البلورة كلها، اسمها وحدة الخلية.",
+  "والعدد التناسقي هو عدد أقرب الذرات أو الأيونات المجاورة اللي بتحيط مباشرة بالذرة أو الأيون داخل التركيب البلوري.",
+  "ولو الجسيمات مش مرتبة بانتظام، المادة تبقى صلبة لابلورية. يعني الفرق بين البلورة واللابلوري هو انتظام الترتيب.",
+  "البلورة الفلزية بلورة بتتكون من عدد كبير من ذرات فلزية مترابطة بروابط فلزية. والفلزات بتتخذ ثلاثة أنظمة بلورية رئيسية.",
+  "الأول: المكعب مركزي الجسم، واختصاره BCC. فيه ذرة في كل ركن من أركان المكعب وذرة في المركز. عدد الذرات في وحدة الخلية اتنين، والعدد التناسقي ثمانية. زي الحديد.",
+  "التاني: المكعب مركزي الأوجه، FCC. ذرة في كل ركن وذرة في مركز كل وجه. عدد الذرات أربعة، والعدد التناسقي اتناشر. زي النحاس.",
+  "التالت: السداسي محكم التراص، HCP. عدد الذرات في وحدة الخلية اتنين، والعدد التناسقي اتناشر. زي التيتانيوم.",
+  "تعال نحسب عدد الذرات في BCC: كل ذرة ركن بتتشارك فيها ثمانية خلايا، فبيبقى ليها تمن ذرة، وتمن في تمانية أركان يساوي واحد، زائد الذرة اللي في المركز يساوي اتنين.",
+  "وفي FCC: تمن في تمانية أركان يساوي واحد، وكل ذرة وجه بتتشارك فيها خليتين فنص ذرة، ونص في ستة أوجه يساوي تلاتة، فالمجموع أربعة.",
+  "وعندنا علاقة بين نصف القطر الذري وطول ضلع وحدة الخلية. في BCC قطر الجسم بيساوي جذر تلاتة في الضلع، والقطر ده بيساوي أربعة أنصاف أقطار، فيبقى r يساوي جذر تلاتة على أربعة في a.",
+  "وفي FCC قطر الوجه بيساوي جذر اتنين في الضلع، وبيساوي كمان أربعة أنصاف أقطار، فيبقى r يساوي جذر اتنين على أربعة في a.",
+  "وكفاءة التعبئة هي النسبة المئوية لحجم وحدة الخلية اللي بتشغلها الذرات، وبتتحدد بقسمة حجم الذرات في وحدة الخلية على حجم وحدة الخلية في مية.",
+  "وتطبيق حياتي مهم: البنية المكعب مركزي الأوجه للنحاس بتسمح للإلكترونات بالتدفق بحرية، وده اللي بيوفر الموصلية الكهربائية والحرارية العالية للأسلاك المنزلية ولوحات الدوائر المطبوعة والحوسبة الحديثة.",
+  "وخلاصة الدرس: البلورة ترتيب منتظم، ووحدة الخلية أصغر وحدة متكررة، والفلزات بتتبلور في BCC أو FCC أو HCP، ولكل نظام عدد ذرات وعدد تناسقي وعلاقة خاصة بين r و a."
+ ],
+ "steps": [
+  {
+   "title": "عدد الذرات في وحدة الخلية",
+   "detail": "الركن بيتشارك فيه 8 خلايا، ووجه المكعب بيتشارك فيه خليتين. عشان كده BCC فيها 2 و FCC فيها 4."
+  },
+  {
+   "title": "العدد التناسقي",
+   "detail": "BCC تناسقها 8، و FCC و HCP تناسقهم 12. متخلطش الرقمين."
+  },
+  {
+   "title": "علاقة r بـ a",
+   "detail": "BCC: قطر الجسم = √3a. FCC: قطر الوجه = √2a. الاتنين = 4r."
+  },
+  {
+   "title": "كفاءة التعبئة",
+   "detail": "نسبة مئوية، وبتتقاس بحجم الذرات على حجم وحدة الخلية × 100."
+  }
+ ],
+ "examples": [
+  {
+   "title": "المثال المحلول: عدد الذرات في BCC",
+   "problem": "احسب عدد الذرات في وحدة خلية للمكعب مركزي الجسم.",
+   "lines": [
+    {
+     "label": "ذرات الأركان",
+     "expr": "8 أركان × 1/8 = 1"
+    },
+    {
+     "label": "ذرة المركز",
+     "expr": "1 كاملة"
+    },
+    {
+     "label": "المجموع",
+     "expr": "1 + 1 = 2"
+    }
+   ],
+   "check": "وحدة خلية BCC تحتوي ذرتين."
+  },
+  {
+   "title": "المثال المحلول: العلاقة بين r و a في FCC",
+   "problem": "أثبت أن r = (√2/4)a في المكعب مركزي الأوجه.",
+   "lines": [
+    {
+     "label": "قطر الوجه",
+     "expr": "AC = √2a"
+    },
+    {
+     "label": "القطر بأربعة أنصاف أقطار",
+     "expr": "AC = 4r"
+    },
+    {
+     "label": "المساواة",
+     "expr": "4r = √2a"
+    },
+    {
+     "label": "الناتج",
+     "expr": "r = (√2/4)a"
+    }
+   ],
+   "check": "نصف القطر يساوي جذر اتنين على أربعة مضروب في طول الضلع."
+  },
+  {
+   "title": "المثال المحلول: كفاءة التعبئة في BCC",
+   "problem": "أوجد كفاءة التعبئة لبلورة الحديد الذي يتبلور في نظام المكعب مركزي الجسم.",
+   "lines": [
+    {
+     "label": "عدد الذرات",
+     "expr": "2"
+    },
+    {
+     "label": "حجم الذرات",
+     "expr": "2 × (4/3)πr³"
+    },
+    {
+     "label": "بالتعويض عن r",
+     "expr": "r = (√3/4)a"
+    },
+    {
+     "label": "النسبة",
+     "expr": "√3π/8 ≈ 68%"
+    }
+   ],
+   "check": "كفاءة التعبئة في BCC حوالي 68% من حجم وحدة الخلية."
+  }
+ ],
+ "warn": {
+  "title": "خد بالك",
+  "items": [
+   "البلورة ترتيب منتظم، واللابلوري ترتيب غير منتظم. متخلطش بينهم.",
+   "وحدة الخلية هي أصغر وحدة بتتكرر، مش البلورة نفسها.",
+   "في BCC عدد الذرات 2 والتناسق 8، وفي FCC عدد الذرات 4 والتناسق 12، وفي HCP عدد الذرات 2 والتناسق 12.",
+   "لما تحسب عدد الذرات، ذرة الركن تمن وذرة الوجه نص. من غير كده الرقم بيطلع غلط.",
+   "r = (√3/4)a للـ BCC و r = (√2/4)a للـ FCC. خد بالك من الجذر المناسب لكل نظام."
+  ]
+ },
+ "quiz": {
+  "size": 10,
+  "pass": 7,
+  "questions": [
+   {
+    "q": "البلورة هي مادة صلبة:",
+    "options": [
+     "رُتّبت جسيماتها بنمط منتظم",
+     "جسيماتها موزعة عشوائيًا",
+     "لا تحتوي على جسيمات",
+     "جسيماتها سائلة"
+    ],
+    "answer": 0,
+    "why": "الانتظام في الترتيب هو الفرق بين البلورة واللابلوري."
+   },
+   {
+    "q": "وحدة الخلية هي:",
+    "options": [
+     "أصغر وحدة بنائية متكررة في الشبكة البلورية",
+     "أكبر بلورة في المعدن",
+     "ذرة واحدة من الفلز",
+     "الرابطة بين ذرتين"
+    ],
+    "answer": 0,
+    "why": "تكرارها في الاتجاهات المختلفة ينتج البلورة كلها."
+   },
+   {
+    "q": "العدد التناسقي هو عدد:",
+    "options": [
+     "أقرب الذرات أو الأيونات المجاورة المحيطة بالذرة",
+     "الإلكترونات في مستوى التكافؤ",
+     "الذرات في وحدة الخلية",
+     "الروابط بين البلورات"
+    ],
+    "answer": 0,
+    "why": "بندور على الجيران المباشرين المحيطين بالذرة."
+   },
+   {
+    "q": "المادة الصلبة اللابلورية هي التي:",
+    "options": [
+     "لا يكون فيها ترتيب الجسيمات منتظمًا",
+     "جسيماتها مرتبة في شبكة",
+     "تحتوي على وحدة خلية",
+     "لها عدد تناسقي ثابت"
+    ],
+    "answer": 0,
+    "why": "عكس البلورة تمامًا في الترتيب."
+   },
+   {
+    "q": "نظام المكعب مركزي الجسم (BCC) يحتوي في وحدة الخلية على:",
+    "options": [
+     "ذرتين",
+     "أربع ذرات",
+     "ذرة واحدة",
+     "ست ذرات"
+    ],
+    "answer": 0,
+    "why": "1 من الأركان + 1 من المركز = 2."
+   },
+   {
+    "q": "عدد الذرات في وحدة خلية المكعب مركزي الأوجه (FCC) هو:",
+    "options": [
+     "4",
+     "2",
+     "6",
+     "8"
+    ],
+    "answer": 0,
+    "why": "1 من الأركان + 3 من الأوجه = 4."
+   },
+   {
+    "q": "العدد التناسقي في BCC هو:",
+    "options": [
+     "8",
+     "12",
+     "6",
+     "4"
+    ],
+    "answer": 0,
+    "why": "كل ذرة في BCC محاطة بثماني ذرات."
+   },
+   {
+    "q": "العدد التناسقي في FCC و HCP هو:",
+    "options": [
+     "12",
+     "8",
+     "6",
+     "10"
+    ],
+    "answer": 0,
+    "why": "النظامان تناسقهم 12."
+   },
+   {
+    "q": "في BCC، العلاقة بين نصف القطر r وطول الضلع a هي:",
+    "options": [
+     "r = (√3/4)a",
+     "r = (√2/4)a",
+     "r = a/2",
+     "r = 2a"
+    ],
+    "answer": 0,
+    "why": "قطر الجسم = √3a = 4r."
+   },
+   {
+    "q": "في FCC، العلاقة بين نصف القطر r وطول الضلع a هي:",
+    "options": [
+     "r = (√2/4)a",
+     "r = (√3/4)a",
+     "r = a/4",
+     "r = √3a"
+    ],
+    "answer": 0,
+    "why": "قطر الوجه = √2a = 4r."
+   },
+   {
+    "q": "كفاءة التعبئة تُحسب بقسمة:",
+    "options": [
+     "حجم الذرات في وحدة الخلية على حجم وحدة الخلية × 100",
+     "عدد الذرات على العدد التناسقي",
+     "طول الضلع على نصف القطر",
+     "حجم البلورة على كتلتها"
+    ],
+    "answer": 0,
+    "why": "النسبة المئوية للحجم المشغول بالذرات."
+   },
+   {
+    "q": "الحديد يتبلور في نظام، والنحاس في نظام آخر، على الترتيب:",
+    "options": [
+     "BCC ثم FCC",
+     "FCC ثم BCC",
+     "HCP ثم BCC",
+     "BCC ثم HCP"
+    ],
+    "answer": 0,
+    "why": "الحديد مكعب مركزي الجسم، والنحاس مكعب مركزي الأوجه."
+   }
+  ]
+ },
+ "figures": [
+  {
+   "title": "الأنظمة البلورية الثلاثة",
+   "alt": "ثلاث وحدات خلية: مكعب مركزي الجسم بذرتين وتناسق ٨، ومكعب مركزي الأوجه بأربع ذرات وتناسق ١٢، وسداسي محكم التراص بذرتين وتناسق ١٢.",
+   "after": 7,
+   "svg": "<svg viewBox=\"0 0 700 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"350\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">الأنظمة البلورية الثلاثة للفلزات</text>\n  <g>\n    <path d=\"M60 90l50-22 60 12-50 22z\"/><path d=\"M60 90v70l50 22v-70\"/><path d=\"M170 80v70l-60 12\"/>\n    <circle cx=\"60\" cy=\"90\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"68\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"170\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"120\" cy=\"102\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"60\" cy=\"160\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"138\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"170\" cy=\"150\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"120\" cy=\"172\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"115\" cy=\"120\" r=\"7\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"115\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">BCC</text>\n    <text x=\"115\" y=\"240\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مكعب مركزي الجسم</text>\n    <text x=\"115\" y=\"256\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">٢ ذرة · تناسق ٨</text>\n  </g>\n  <g>\n    <path d=\"M270 90l50-22 60 12-50 22z\"/><path d=\"M270 90v70l50 22v-70\"/><path d=\"M380 80v70l-60 12\"/>\n    <circle cx=\"270\" cy=\"90\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"320\" cy=\"68\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"380\" cy=\"80\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"330\" cy=\"102\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"270\" cy=\"160\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"320\" cy=\"138\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"380\" cy=\"150\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"330\" cy=\"172\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"300\" cy=\"91\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"350\" cy=\"91\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"300\" cy=\"161\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"350\" cy=\"161\" r=\"6\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"325\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">FCC</text>\n    <text x=\"325\" y=\"240\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">مكعب مركزي الأوجه</text>\n    <text x=\"325\" y=\"256\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">٤ ذرات · تناسق ١٢</text>\n  </g>\n  <g>\n    <path d=\"M500 78h80v92h-80z\"/>\n    <path d=\"M480 96l20-18M580 96l20-18M480 188l20 18M580 188l20 18\"/>\n    <path d=\"M480 96v92h20M580 96v92h-20\"/>\n    <circle cx=\"500\" cy=\"78\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"580\" cy=\"78\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"500\" cy=\"170\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"580\" cy=\"170\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"480\" cy=\"96\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"600\" cy=\"96\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"480\" cy=\"188\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"600\" cy=\"188\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"540\" cy=\"78\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"540\" cy=\"170\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"480\" cy=\"142\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"600\" cy=\"142\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"540\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">HCP</text>\n    <text x=\"540\" y=\"240\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">سداسي محكم التراص</text>\n    <text x=\"540\" y=\"256\" font-size=\"10\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">٢ ذرة · تناسق ١٢</text>\n  </g>\n</svg>"
+  },
+  {
+   "title": "العلاقة بين نصف القطر وطول الضلع",
+   "alt": "مكعب مركزي الجسم يوضح قطر الجسم بوصفه جذر ثلاثة في طول الضلع، ويساوي أربعة أنصاف أقطار.",
+   "after": 12,
+   "svg": "<svg viewBox=\"0 0 620 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"310\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">العلاقة بين نصف القطر وطول الضلع</text>\n  <path d=\"M180 90l70-30 90 18-70 30z\"/>\n  <path d=\"M180 90v110l70 30v-110\"/>\n  <path d=\"M340 78v110l-90 42\"/>\n  <path d=\"M180 200l90 30\" stroke-dasharray=\"5 4\"/>\n  <path d=\"M180 90l90 30\" stroke-dasharray=\"5 4\"/>\n  <path d=\"M270 120l70-42\" stroke-dasharray=\"5 4\" stroke-width=\"2.2\"/>\n  <circle cx=\"180\" cy=\"90\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"250\" cy=\"60\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"340\" cy=\"78\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"270\" cy=\"120\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"180\" cy=\"200\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"270\" cy=\"230\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"340\" cy=\"188\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"260\" cy=\"155\" r=\"7\" fill=\"currentColor\" stroke=\"none\"/>\n  <text x=\"238\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">a</text>\n  <text x=\"300\" y=\"76\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">√3a</text>\n  <text x=\"440\" y=\"120\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">AC = √3a</text>\n  <text x=\"440\" y=\"144\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">4r = √3a</text>\n  <text x=\"440\" y=\"168\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">r = (√3/4) a</text>\n  <text x=\"310\" y=\"278\" font-size=\"11\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">قطر الجسم يساوي أربعة أنصاف أقطار: ذرتان على الرأسين وذرتان في المنتصف</text>\n</svg>"
+  }
+ ]
+}

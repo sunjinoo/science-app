@@ -946,7 +946,8 @@
      "lesson": "ch1-11"
     },
     {
-     "title": "بنية البلورات الفلزية"
+     "title": "بنية البلورات الفلزية",
+     "lesson": "ch1-12"
     },
     {
      "title": "بنية البلورات الأيونية"
@@ -3954,10 +3955,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-11.json",
+   "audio": "audio/ch1-11.mp3",
+   "bytes": 20231,
+   "audioBytes": 1275367,
+   "jsonHash": "4e00aab6a9",
+   "audioHash": "7162c04e04"
+  },
+  {
+   "id": "ch1-12",
+   "branch": "s2b-t1",
+   "order": 35,
+   "title": "بنية البلورات الفلزية",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 36,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-12.json",
    "audio": null,
-   "bytes": 20173,
+   "bytes": 20000,
    "audioBytes": 0,
-   "jsonHash": "a8dac6f326",
+   "jsonHash": "4edf45315d",
    "audioHash": ""
   }
  ],
