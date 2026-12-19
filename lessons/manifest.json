@@ -926,7 +926,8 @@
      "lesson": "ch1-06"
     },
     {
-     "title": "الغاز المثالي والغاز الحقيقي"
+     "title": "الغاز المثالي والغاز الحقيقي",
+     "lesson": "ch1-07"
     },
     {
      "title": "خصائص المحاليل"
@@ -3864,6 +3865,24 @@
    "audioBytes": 1590026,
    "jsonHash": "9373e0fef2",
    "audioHash": "e5e55b1fc2"
+  },
+  {
+   "id": "ch1-07",
+   "branch": "s2b-t1",
+   "order": 30,
+   "title": "الغاز المثالي والغاز الحقيقي",
+   "subtitle": "الفصل الأول: حالات المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 34,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch1-07.json",
+   "audio": null,
+   "bytes": 19212,
+   "audioBytes": 0,
+   "jsonHash": "a914cb1af2",
+   "audioHash": ""
   }
  ],
  "grades": [
