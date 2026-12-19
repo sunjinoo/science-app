@@ -1,2 +1,8 @@
+.gh_token
+books/
+tools/
+txt/
+gen/
+*.pdf
 _check.html
 _*.html
