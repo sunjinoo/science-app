@@ -2136,7 +2136,45 @@
       (cap ? '<figcaption>' + esc(cap) + '</figcaption>' : '') + '</figure>';
   }
 
-  /* الرسمة بتتفتح بحجم كامل بالضغط عليها، وتتقفل بالضغط تاني أو بـEsc. */
+  /* في وضع الزوم الرسمة بتتفتح بعرضها الطبيعي أو أكبر، وأصغر نص فيها يبقى 12 بكسل فعلي على الأقل.
+     مش بنصغر الرسمة عشان تدخل الشاشة: اللي مش داخل بيتسحب. */
+  function figZoomFit(fig) {
+    var svg = fig.querySelector('svg');
+    if (!svg) return;
+    var vb = svg.viewBox && svg.viewBox.baseVal ? svg.viewBox.baseVal.width : 0;
+    if (!vb) vb = parseFloat(svg.getAttribute('width')) || 720;
+    var min = 999;
+    svg.querySelectorAll('text').forEach(function (t) {
+      var fs = parseFloat(getComputedStyle(t).fontSize) || parseFloat(t.getAttribute('font-size')) || 16;
+      if (fs < min) min = fs;
+    });
+    if (min === 999) min = 12;
+    var k = Math.max(1, 12 / min);
+    svg.style.width = (vb * k).toFixed(1) + 'px';
+    svg.style.maxWidth = 'none';
+    /* لو الرسمة أوسع من الشاشة، تلميح صغير بيظهر ثانيتين ويختفي */
+    requestAnimationFrame(function () {
+      if (fig.scrollWidth - fig.clientWidth < 8) return;
+      var hint = document.createElement('span');
+      hint.className = 'fig-hint';
+      hint.textContent = 'اسحب لرؤية باقي الرسمة';
+      fig.appendChild(hint);
+      requestAnimationFrame(function () { hint.classList.add('is-on'); });
+      setTimeout(function () {
+        hint.classList.remove('is-on');
+        setTimeout(function () { if (hint.parentNode) hint.parentNode.removeChild(hint); }, 400);
+      }, 2000);
+    });
+  }
+
+  function figZoomReset(fig) {
+    var svg = fig.querySelector('svg');
+    if (svg) { svg.style.width = ''; svg.style.maxWidth = ''; }
+    var hint = fig.querySelector('.fig-hint');
+    if (hint && hint.parentNode) hint.parentNode.removeChild(hint);
+  }
+
+  /* الرسمة بتتفتح بحجم كامل بالضغط عليها، وتتقفل بالضغط على الخلفية أو زرار الاغلاق أو Esc. */
   function bindFigZoom() {
     document.addEventListener('click', function (e) {
       var t = e.target;
@@ -2146,6 +2184,7 @@
       if (!fig) return;
       e.preventDefault();
       var open = fig.classList.toggle('is-zoom');
+      if (open) figZoomFit(fig); else figZoomReset(fig);
       document.body.classList.toggle('fig-open', open);
     });
     document.addEventListener('keydown', function (e) {
@@ -2153,6 +2192,7 @@
       var f = document.querySelector('.figure.is-zoom');
       if (!f) return;
       f.classList.remove('is-zoom');
+      figZoomReset(f);
       document.body.classList.remove('fig-open');
     });
   }

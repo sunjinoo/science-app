@@ -1215,6 +1215,8 @@ html[data-theme="light"] { color-scheme: light; }
   pointer-events: none;
 }
 
+/* وضع الزوم: الرسمة بتتفتح بعرضها الطبيعي أو أكبر (عشان النص يبقى 12 بكسل فعلي على الأقل)،
+   واللي مش داخل بيتسحب افقي وراسي، ومش بتتصغر عشان تدخل. */
 .figure.is-zoom {
   position: fixed;
   inset: 0;
@@ -1223,18 +1225,56 @@ html[data-theme="light"] { color-scheme: light; }
   padding: 0;
   background: #05080f;
   overflow: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y pinch-zoom;
 }
 
 .figure.is-zoom .fig-btn {
   cursor: zoom-out;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  justify-content: safe center;
+  align-items: center;
+  box-sizing: border-box;
+  width: 100%;
   min-height: 100vh;
-  padding: 16px;
+  padding: 14px;
 }
 
-.figure.is-zoom .fig-wrap { width: auto; color: #eef4fb; }
-.figure.is-zoom .fig-wrap svg { width: 660px; max-width: none; height: auto; margin: 0 auto; }
+.figure.is-zoom .fig-wrap { width: 100%; color: #eef4fb; }
+.figure.is-zoom .fig-wrap svg { width: 720px; max-width: none; height: auto; display: block; margin-inline: auto; }
+.figure.is-zoom .fig-zoom-icon {
+  position: fixed;
+  inset-inline-start: 10px;
+  top: 10px;
+  width: 34px;
+  height: 34px;
+  font-size: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #eef4fb;
+}
+.figure.is-zoom .fig-zoom-icon::before { content: "\00d7"; font-size: 24px; line-height: 1; }
 .figure.is-zoom figcaption { display: none; }
+.fig-hint {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 20px;
+  z-index: 81;
+  width: max-content;
+  max-width: 82%;
+  margin-inline: auto;
+  padding: 8px 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.17);
+  color: #eef4fb;
+  font-size: 13px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+.fig-hint.is-on { opacity: 1; }
 body.fig-open { overflow: hidden; }
 
 /* ---------- الامتحان الشامل ---------- */
