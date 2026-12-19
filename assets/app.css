@@ -1221,7 +1221,7 @@ html[data-theme="light"] { color-scheme: light; }
   z-index: 80;
   margin: 0;
   padding: 0;
-  background: rgba(4, 8, 14, 0.96);
+  background: #05080f;
   overflow: auto;
 }
 
@@ -1233,6 +1233,6 @@ html[data-theme="light"] { color-scheme: light; }
 }
 
 .figure.is-zoom .fig-wrap { width: auto; color: #eef4fb; }
-.figure.is-zoom .fig-wrap svg { width: 660px; max-width: none; height: auto; }
+.figure.is-zoom .fig-wrap svg { width: 660px; max-width: none; height: auto; margin: 0 auto; }
 .figure.is-zoom figcaption { display: none; }
 body.fig-open { overflow: hidden; }
