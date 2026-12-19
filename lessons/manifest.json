@@ -989,7 +989,8 @@
      "lesson": "ch2-08"
     },
     {
-     "title": "الاتزان الكيميائي"
+     "title": "الاتزان الكيميائي",
+     "lesson": "ch2-09"
     },
     {
      "title": "مبدأ لوشاتيليه"
@@ -2525,9 +2526,9 @@
    "pass": 7,
    "file": "lessons/p1-01.json",
    "audio": "audio/p1-01.mp3",
-   "bytes": 9357,
+   "bytes": 9375,
    "audioBytes": 1509741,
-   "jsonHash": "09a254861f",
+   "jsonHash": "f2ce8d761f",
    "audioHash": "11dc0436e9"
   },
   {
@@ -2579,9 +2580,9 @@
    "pass": 7,
    "file": "lessons/p1-04.json",
    "audio": "audio/p1-04.mp3",
-   "bytes": 9491,
+   "bytes": 9497,
    "audioBytes": 1946925,
-   "jsonHash": "0c7edec97b",
+   "jsonHash": "f5ed8d3899",
    "audioHash": "0e1cd1d30c"
   },
   {
@@ -3371,9 +3372,9 @@
    "pass": 7,
    "file": "lessons/ph1-01.json",
    "audio": "audio/ph1-01.mp3",
-   "bytes": 15311,
+   "bytes": 15317,
    "audioBytes": 2278027,
-   "jsonHash": "7b3e7f8ac2",
+   "jsonHash": "c0bf64d909",
    "audioHash": "562d90c918"
   },
   {
@@ -3425,9 +3426,9 @@
    "pass": 7,
    "file": "lessons/ph1-04.json",
    "audio": "audio/ph1-04.mp3",
-   "bytes": 17764,
+   "bytes": 17782,
    "audioBytes": 2169566,
-   "jsonHash": "4ce9cdd868",
+   "jsonHash": "a316936fbb",
    "audioHash": "b7c4af8ce8"
   },
   {
@@ -3443,9 +3444,9 @@
    "pass": 7,
    "file": "lessons/ph1-05.json",
    "audio": "audio/ph1-05.mp3",
-   "bytes": 17573,
+   "bytes": 17585,
    "audioBytes": 2323166,
-   "jsonHash": "530dd0688d",
+   "jsonHash": "99f9bced97",
    "audioHash": "9413e98481"
   },
   {
@@ -3479,9 +3480,9 @@
    "pass": 7,
    "file": "lessons/ph1-07.json",
    "audio": "audio/ph1-07.mp3",
-   "bytes": 15996,
+   "bytes": 16014,
    "audioBytes": 2404668,
-   "jsonHash": "aa7caea5f4",
+   "jsonHash": "38df72e64a",
    "audioHash": "c98d386e2d"
   },
   {
@@ -3497,9 +3498,9 @@
    "pass": 7,
    "file": "lessons/ph1-08.json",
    "audio": "audio/ph1-08.mp3",
-   "bytes": 19143,
+   "bytes": 19185,
    "audioBytes": 2725661,
-   "jsonHash": "c77176cfc2",
+   "jsonHash": "d130c9d6f1",
    "audioHash": "5ad6e75346"
   },
   {
@@ -3587,9 +3588,9 @@
    "pass": 7,
    "file": "lessons/ph1-13.json",
    "audio": "audio/ph1-13.mp3",
-   "bytes": 19690,
+   "bytes": 19708,
    "audioBytes": 3047280,
-   "jsonHash": "38e5f539c0",
+   "jsonHash": "a8f1979f70",
    "audioHash": "9d5827b679"
   },
   {
@@ -3713,9 +3714,9 @@
    "pass": 7,
    "file": "lessons/ph1-20.json",
    "audio": "audio/ph1-20.mp3",
-   "bytes": 19815,
+   "bytes": 19833,
    "audioBytes": 3737227,
-   "jsonHash": "4938dd1057",
+   "jsonHash": "0bc132eac1",
    "audioHash": "51af319bc9"
   },
   {
@@ -3749,9 +3750,9 @@
    "pass": 7,
    "file": "lessons/ph1-22.json",
    "audio": "audio/ph1-22.mp3",
-   "bytes": 26545,
+   "bytes": 26587,
    "audioBytes": 3851329,
-   "jsonHash": "b1b7e3d4f3",
+   "jsonHash": "3f9095d98e",
    "audioHash": "3eee1a36e2"
   },
   {
@@ -4019,9 +4020,9 @@
    "pass": 7,
    "file": "lessons/ch2-01.json",
    "audio": "audio/ch2-01.mp3",
-   "bytes": 18741,
+   "bytes": 18771,
    "audioBytes": 1394216,
-   "jsonHash": "3feaa626dd",
+   "jsonHash": "980df57253",
    "audioHash": "ddbee763ee"
   },
   {
@@ -4037,9 +4038,9 @@
    "pass": 7,
    "file": "lessons/ch2-02.json",
    "audio": "audio/ch2-02.mp3",
-   "bytes": 18634,
+   "bytes": 18772,
    "audioBytes": 1174719,
-   "jsonHash": "6fa461a57d",
+   "jsonHash": "f6b6e434e6",
    "audioHash": "0215f9cb1a"
   },
   {
@@ -4148,6 +4149,24 @@
    "bytes": 21683,
    "audioBytes": 0,
    "jsonHash": "4b4ea91be0",
+   "audioHash": ""
+  },
+  {
+   "id": "ch2-09",
+   "branch": "s2b-t1",
+   "order": 45,
+   "title": "الاتزان الكيميائي",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-09.json",
+   "audio": null,
+   "bytes": 20018,
+   "audioBytes": 0,
+   "jsonHash": "b203d7088e",
    "audioHash": ""
   }
  ],
