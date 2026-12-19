@@ -1219,7 +1219,7 @@
         '<span class="chip">' + sec.count + ' في الخطة</span>' +
       '</div>' +
       (sec.count
-        ? dlCardHtml('القسم كله', secIds) + examCardHtml(bid, sec.at, 'امتحان على القسم ده') + '<div class="plan">' + rows + '</div>' + dlBarHtml()
+        ? dlCardHtml('القسم كله', secIds) + examCardHtml(bid, sec.at, 'امتحان القسم: ' + sec.name) + '<div class="plan">' + rows + '</div>' + dlBarHtml()
         : '<div class="empty">القسم ده قيد النشر: كتبه لسه ما نزلتش، ومش هنكتب حاجة من عندنا.</div>');
     if (sec.count) wireDl(secIds);
   }
@@ -2224,11 +2224,16 @@
     }
     var b = branchById(bid);
     state.exam = { key: examKey(bid, at), bid: bid, at: at, seed: seed, paper: paper, i: 0, answers: [], scope: lessons.length };
-    var label = (at === null || at === undefined || isNaN(at)) ? (b.name || 'الامتحان') : null;
+    var secObj = null;
+    if (!(at === null || at === undefined || isNaN(at))) {
+      (subjectSections(b) || []).forEach(function (s) { if (s.at === at) secObj = s; });
+    }
+    var examTitle = secObj ? ('امتحان القسم: ' + (secObj.name || '')) : 'امتحان شامل';
+    var label = secObj ? null : (b.name || 'الامتحان');
     appEl.innerHTML =
       '<nav class="crumbs"><a href="#/grade/' + b.grade + '">' + esc((gradeById(b.grade) || {}).name || 'الصف') + '</a><span>/</span>' +
-        '<span>امتحان شامل</span></nav>' +
-      '<h1 class="page-title">امتحان شامل' + (label ? ' · ' + esc(label) : '') + '</h1>' +
+        '<span>' + esc(examTitle) + '</span></nav>' +
+      '<h1 class="page-title">' + esc(examTitle) + (label ? ' · ' + esc(label) : '') + '</h1>' +
       '<p class="page-sub">' + paper.length + ' سؤال من ' + lessons.length + ' درس · النموذج ' + seed + '</p>' +
       '<div class="quiz-top"><div class="bar"><span id="qbar" style="width:0%"></span></div>' +
         '<span class="quiz-count" id="qcount"></span></div>' +
