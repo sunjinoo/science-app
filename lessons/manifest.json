@@ -4258,11 +4258,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch3-01.json",
-   "audio": null,
-   "bytes": 28337,
-   "audioBytes": 0,
-   "jsonHash": "ad2efc668d",
-   "audioHash": ""
+   "audio": "audio/ch3-01.mp3",
+   "bytes": 28395,
+   "audioBytes": 2638620,
+   "jsonHash": "a6de35cfa3",
+   "audioHash": "aca85c04a1"
   }
  ],
  "grades": [

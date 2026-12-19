@@ -268,7 +268,10 @@
    }
   ]
  },
- "audio": null,
+ "audio": {
+  "src": "audio/ch3-01.mp3",
+  "label": "شرح صوتي"
+ },
  "figures": [
   {
    "title": "بالونان: هيليوم وهيدروجين",
