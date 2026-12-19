@@ -3,8 +3,10 @@
 importScripts('./assets/version.js');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
+/* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
+const OFFLINE = 'sci-offline-v1';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v75';
+const BUILD_STAMP = 'v76';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
@@ -117,7 +119,13 @@ self.addEventListener('fetch', (event) => {
 
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    const hit = await cache.match(url.href, { ignoreVary: true });
+    let hit = await cache.match(url.href, { ignoreVary: true });
+    if (!hit) {
+      try {
+        const off = await caches.open(OFFLINE);
+        hit = await off.match(url.href, { ignoreVary: true });
+      } catch (e) { /* المتصفح مش بيدعم caches: كمّل عادي */ }
+    }
     if (hit) return media ? serveFromCache(req, hit) : hit;
 
     try {

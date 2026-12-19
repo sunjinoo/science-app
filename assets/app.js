@@ -9,6 +9,339 @@
     if (!CACHE_NAME) return Promise.reject(new Error('cache version missing'));
     return caches.open(CACHE_NAME);
   }
+  /* ---------------- التحميل للاستخدام من غير نت ---------------- */
+
+  /* كاش مستقل عن كاش التطبيق: تحديث التطبيق بيمسح كاشه هو، لكن اللي المستخدم
+     حمّله بنفسه بيفضل محفوظ. */
+  var OFFLINE_CACHE = 'sci-offline-v1';
+  var DL_KEY = 'sci.downloads.v1';
+
+  function offlineCache() { return caches.open(OFFLINE_CACHE); }
+  function absPath(p) { return new URL(p, location.href).href; }
+
+  function dlRead() {
+    try { return JSON.parse(localStorage.getItem(DL_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function dlWrite(o) {
+    try { localStorage.setItem(DL_KEY, JSON.stringify(o)); } catch (e) {}
+  }
+  function dlHas(id) { return !!dlRead()[id]; }
+  function dlSaved() {
+    var o = dlRead(), ids = [], bytes = 0;
+    Object.keys(o).forEach(function (k) { ids.push(k); bytes += (o[k] && o[k].bytes) || 0; });
+    return { ids: ids, bytes: bytes };
+  }
+  function lessonBytes(meta) { return ((meta && meta.bytes) || 0) + ((meta && meta.audioBytes) || 0); }
+
+  function fmtBytes(b) {
+    if (!b) return '0 كيلو';
+    if (b < 1048576) return Math.max(1, Math.round(b / 1024)) + ' كيلو';
+    var mb = b / 1048576;
+    return (mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10) + ' ميجا';
+  }
+
+  function dlSummaryText() {
+    var s = dlSaved();
+    if (!s.ids.length) return 'مفيش دروس محفوظة على الجهاز دلوقتي.';
+    return 'محفوظ عندك ' + s.ids.length + ' درس · ' + fmtBytes(s.bytes) + '، وبيشتغلوا من غير نت.';
+  }
+
+  var dlRun = { running: false, done: 0, total: 0, bytes: 0, failed: [] };
+
+  /* بينزّل درس ورا درس، ولما ملف يفشل الدرس كله يتحسب فاشل ويتشال نصه. */
+  function downloadLessons(ids, onTick) {
+    if (!('caches' in window)) return Promise.reject(new Error('no-cache'));
+    var list = ids.slice();
+    var rec = dlRead();
+    dlRun = { running: true, done: 0, total: list.length, bytes: 0, failed: [] };
+    function tick() { if (onTick) onTick(dlRun); }
+    tick();
+    return offlineCache().then(function (cache) {
+      var i = 0;
+      function step() {
+        if (i >= list.length) {
+          dlRun.running = false;
+          tick();
+          return { ok: list.length - dlRun.failed.length, failed: dlRun.failed.slice() };
+        }
+        var id = list[i++];
+        var meta = metaById(id);
+        if (!meta) { dlRun.failed.push(id); dlRun.done++; tick(); return step(); }
+        var files = [absPath('./' + meta.file)];
+        if (meta.audio) files.push(absPath('./' + meta.audio));
+        var j = 0;
+        function nextFile() {
+          if (j >= files.length) {
+            rec[id] = { bytes: lessonBytes(meta), at: Date.now() };
+            dlWrite(rec);
+            dlRun.bytes += lessonBytes(meta);
+            dlRun.done++;
+            tick();
+            return step();
+          }
+          var f = files[j++];
+          return fetch(f, { cache: 'no-store' }).then(function (res) {
+            if (!res || !res.ok) throw new Error('bad');
+            return cache.put(f, res.clone()).then(nextFile);
+          }).catch(function () {
+            dlRun.failed.push(id);
+            dlRun.done++;
+            tick();
+            return Promise.all(files.map(function (u) {
+              return cache.delete(u).catch(function () {});
+            })).then(step);
+          });
+        }
+        return nextFile();
+      }
+      return Promise.resolve(step());
+    }).catch(function (e) {
+      dlRun.running = false;
+      tick();
+      throw e;
+    });
+  }
+
+  function removeLessons(ids) {
+    var rec = dlRead();
+    return offlineCache().then(function (cache) {
+      return Promise.all(ids.map(function (id) {
+        var meta = metaById(id);
+        delete rec[id];
+        var urls = [];
+        if (meta) {
+          urls.push(absPath('./' + meta.file));
+          if (meta.audio) urls.push(absPath('./' + meta.audio));
+        }
+        return Promise.all(urls.map(function (u) { return cache.delete(u).catch(function () {}); }));
+      })).then(function () { dlWrite(rec); });
+    });
+  }
+
+  function dlCardHtml(label, ids) {
+    if (!ids || !ids.length) return '';
+    var bytes = 0;
+    ids.forEach(function (id) { bytes += lessonBytes(metaById(id)); });
+    return '<div class="dl-card">' +
+        '<label class="dl-card-all"><input type="checkbox" id="dlAll"><span>' + esc(label) + '</span></label>' +
+        '<span class="dl-card-size">' + ids.length + ' درس · ' + fmtBytes(bytes) + '</span>' +
+      '</div>' +
+      '<p class="dl-hint">علّم على اللي عايزه يشتغل من غير نت، وبعدين اضغط «حمّل المحدد». مفيش حاجة بتتحمّل لوحدها.</p>';
+  }
+
+  function dlBarHtml() {
+    return '<div class="dl-bar" id="dlBar" hidden>' +
+        '<div class="dl-prog" id="dlProg" hidden><i id="dlProgFill"></i></div>' +
+        '<div class="dl-bar-row">' +
+          '<span class="dl-bar-count" id="dlCount"></span>' +
+          '<button class="btn btn-sm btn-primary" type="button" id="dlGo" disabled>حمّل المحدد</button>' +
+          '<button class="btn btn-ghost btn-sm" type="button" id="dlRemove" hidden>إزالة</button>' +
+          '<button class="btn btn-ghost btn-sm" type="button" id="dlCancel">إلغاء</button>' +
+        '</div>' +
+        '<p class="dl-note" id="dlNote"></p>' +
+      '</div>';
+  }
+
+  /* شاشة الدرس: زر واحد للدرس نفسه. */
+  function dlOneHtml(meta) {
+    var b = fmtBytes(lessonBytes(meta));
+    if (dlHas(meta.id)) {
+      return '<div class="dl-one is-saved" id="dlOne">' +
+          '<span class="dl-one-txt">محفوظ على الجهاز · ' + b + ' · بيشتغل من غير نت</span>' +
+          '<button class="btn btn-ghost btn-sm" type="button" id="dlOneRemove">إزالة</button>' +
+        '</div>';
+    }
+    return '<div class="dl-one" id="dlOne">' +
+        '<span class="dl-one-txt">تحميل الدرس للاستخدام من غير نت · ' + b + '</span>' +
+        '<button class="btn btn-sm" type="button" id="dlOneBtn">حمّل الدرس</button>' +
+      '</div>';
+  }
+
+  function bindDlOnce() {
+    if (state.dlBound) return;
+    state.dlBound = true;
+    appEl.addEventListener('change', function (e) {
+      var d = state.dl;
+      if (d && d.onChange && e.target && e.target.tagName === 'INPUT') d.onChange(e.target);
+    });
+    appEl.addEventListener('click', function (e) {
+      var d = state.dl;
+      if (!d || !d.onAction || !e.target) return;
+      var id = e.target.id;
+      if (!id) return;
+      if (/^dl(Go|Remove|Cancel|Retry|OneBtn|OneRemove)$/.test(id)) {
+        e.preventDefault();
+        d.onAction(id);
+      }
+    });
+  }
+
+  function wireDl(allIds, groups) {
+    bindDlOnce();
+    var bar = document.getElementById('dlBar');
+    if (!bar) return;
+    var sel = {};
+    groups = groups || {};
+
+    function selBytes() {
+      var b = 0;
+      Object.keys(sel).forEach(function (id) { b += lessonBytes(metaById(id)); });
+      return b;
+    }
+    function paintRows() {
+      var marks = document.querySelectorAll('[data-size-for]');
+      for (var i = 0; i < marks.length; i++) {
+        var id = marks[i].getAttribute('data-size-for');
+        var saved = dlHas(id);
+        marks[i].textContent = fmtBytes(lessonBytes(metaById(id))) + (saved ? ' · محفوظ ✓' : '');
+        marks[i].className = 'plan-size' + (saved ? ' is-saved' : '');
+      }
+    }
+    function refresh() {
+      var ids = Object.keys(sel);
+      var all = document.getElementById('dlAll');
+      if (all) {
+        all.checked = ids.length > 0 && ids.length === allIds.length;
+        all.indeterminate = ids.length > 0 && ids.length < allIds.length;
+      }
+      var saved = dlSaved();
+      document.getElementById('dlCount').textContent = ids.length
+        ? ('المحدد: ' + ids.length + ' درس · ' + fmtBytes(selBytes()))
+        : ('المحفوظ عندك: ' + saved.ids.length + ' درس · ' + fmtBytes(saved.bytes));
+      var go = document.getElementById('dlGo');
+      go.disabled = !ids.length || dlRun.running;
+      go.textContent = ids.length ? ('حمّل المحدد (' + fmtBytes(selBytes()) + ')') : 'حمّل المحدد';
+      var rm = document.getElementById('dlRemove');
+      rm.hidden = dlRun.running || !ids.some(dlHas);
+      bar.hidden = false;
+    }
+    function onTick(run) {
+      var prog = document.getElementById('dlProg');
+      var fill = document.getElementById('dlProgFill');
+      var note = document.getElementById('dlNote');
+      if (!prog || !fill) return;
+      if (run.running) {
+        prog.hidden = false;
+        fill.style.width = Math.round(run.done / Math.max(1, run.total) * 100) + '%';
+        note.textContent = 'بيحمّل ' + run.done + ' من ' + run.total + ' · ' + fmtBytes(run.bytes);
+        var go = document.getElementById('dlGo');
+        if (go) go.disabled = true;
+        var rm = document.getElementById('dlRemove');
+        if (rm) rm.hidden = true;
+      } else if (run.total) {
+        fill.style.width = '100%';
+      }
+      paintRows();
+    }
+    function done(res) {
+      paintRows();
+      refresh();
+      var note = document.getElementById('dlNote');
+      if (res.failed.length) {
+        var names = res.failed.map(function (id) {
+          var m = metaById(id);
+          return m ? m.title : id;
+        }).join('، ');
+        note.innerHTML = 'فشل ' + res.failed.length + ' درس: ' + esc(names) +
+          ' <button class="btn btn-ghost btn-sm" type="button" id="dlRetry">حمّل اللي فشل بس</button>';
+      } else {
+        note.textContent = 'اتحمّل ' + res.ok + ' درس (' + fmtBytes(dlRun.bytes) + '). هتشتغل من غير نت.';
+        toast('اتحمّل ' + res.ok + ' درس');
+      }
+    }
+    function fail() {
+      var note = document.getElementById('dlNote');
+      if (note) note.textContent = 'التحميل مش راضي يكمّل. اتأكد من النت وجرّب تاني.';
+      paintRows();
+      refresh();
+    }
+    function start(ids) {
+      if (!ids.length) return;
+      downloadLessons(ids, onTick).then(done).catch(fail);
+    }
+
+    state.dl = {
+      onChange: function (input) {
+        if (input.id === 'dlAll') {
+          sel = {};
+          if (input.checked) allIds.forEach(function (id) { sel[id] = 1; });
+          var boxes = document.querySelectorAll('input[data-lesson]');
+          for (var i = 0; i < boxes.length; i++) boxes[i].checked = input.checked;
+          refresh();
+          return;
+        }
+        if (input.hasAttribute('data-group')) {
+          var g = input.getAttribute('data-group');
+          var mine = groups[g] || [];
+          var on = input.checked;
+          mine.forEach(function (id) {
+            if (on) sel[id] = 1; else delete sel[id];
+            var box = document.querySelector('input[data-lesson="' + id + '"]');
+            if (box) box.checked = on;
+          });
+          refresh();
+          return;
+        }
+        var id = input.getAttribute('data-lesson');
+        if (!id) return;
+        if (input.checked) sel[id] = 1; else delete sel[id];
+        refresh();
+      },
+      onAction: function (which) {
+        if (which === 'dlGo') return start(Object.keys(sel));
+        if (which === 'dlRetry') return start(dlRun.failed.slice());
+        if (which === 'dlCancel') {
+          sel = {};
+          var boxes = document.querySelectorAll('input[data-lesson], input[data-group]');
+          for (var i = 0; i < boxes.length; i++) boxes[i].checked = false;
+          refresh();
+          return;
+        }
+        if (which === 'dlRemove') {
+          var savedIds = Object.keys(sel).filter(dlHas);
+          if (!savedIds.length) return;
+          removeLessons(savedIds).then(function () {
+            paintRows();
+            refresh();
+            document.getElementById('dlNote').textContent = 'اتشال ' + savedIds.length + ' درس من الجهاز.';
+            toast('اتشال');
+          });
+        }
+      }
+    };
+    refresh();
+  }
+
+  /* شاشة درس واحد: تحميل أو إزالة. */
+  function wireDlOne(meta) {
+    bindDlOnce();
+    function repaint() {
+      var box = document.getElementById('dlOne');
+      if (box) box.outerHTML = dlOneHtml(meta);
+    }
+    state.dl = {
+      onChange: null,
+      onAction: function (which) {
+        if (which === 'dlOneBtn') {
+          downloadLessons([meta.id], function (run) {
+            var txt = document.querySelector('#dlOne .dl-one-txt');
+            if (txt && run.running) txt.textContent = 'بيحمّل ' + run.done + ' من ' + run.total + ' · ' + fmtBytes(run.bytes);
+          }).then(function (res) {
+            repaint();
+            if (res.failed.length) toast('التحميل فشل. جرّب تاني والنت شغال.');
+            else toast('اتحمّل الدرس');
+          }).catch(function () {
+            repaint();
+            toast('التحميل مش راضي يكمّل.');
+          });
+        }
+        if (which === 'dlOneRemove') {
+          removeLessons([meta.id]).then(function () { repaint(); toast('اتشال'); });
+        }
+      }
+    };
+  }
+
   var STORE_KEY = 'sci.progress.v1';
   var THEME_KEY = 'sci.theme';
   var PASS_DEFAULT = 7;
@@ -674,7 +1007,7 @@
     return secs.length >= 2 ? secs : null;
   }
 
-  function planRowHtml(item, lessonNo, ready, progress) {
+  function planRowHtml(item, lessonNo, ready, progress, dlOn, grp) {
     var num = '<span class="plan-num">' + lessonNo + '</span>';
     var meta = item.lesson ? ready[item.lesson] : null;
     if (meta) {
@@ -683,12 +1016,23 @@
       var size = meta.questions || 10;
       var badge = r && r.best !== null ? ('أعلى نتيجة ' + r.best + '/' + size) : 'افتح الدرس';
       var check = lessonFinished(meta.id) ? '<span class="plan-check" aria-label="خلصت الدرس" title="خلصت الدرس">✓</span>' : '';
-      return '<a class="plan-row is-ready' + (check ? ' is-done' : '') + '" href="#/lesson/' + meta.id + '">' + check + num +
-        '<span class="plan-title">' + esc(meta.title) + '</span>' +
-        '<span class="plan-badge' + (r && r.best !== null && r.best >= pass ? ' is-pass' : '') + '">' + badge + '</span>' +
-      '</a>';
+      var box = dlOn
+        ? '<label class="dl-box"><input type="checkbox" data-lesson="' + meta.id + '" aria-label="اختار الدرس للتحميل"><span></span></label>'
+        : '<span class="dl-box dl-box-off"></span>';
+      var saved = dlHas(meta.id);
+      var g = (grp === undefined || grp === null) ? '' : ' data-g="' + grp + '"';
+      return '<div class="plan-row is-ready' + (check ? ' is-done' : '') + '"' + g + '>' + box +
+        '<a class="plan-link" href="#/lesson/' + meta.id + '">' + check + num +
+          '<span class="plan-body">' +
+            '<span class="plan-title">' + esc(meta.title) + '</span>' +
+            '<span class="plan-size' + (saved ? ' is-saved' : '') + '" data-size-for="' + meta.id + '">' +
+              fmtBytes(lessonBytes(meta)) + (saved ? ' · محفوظ ✓' : '') + '</span>' +
+          '</span>' +
+          '<span class="plan-badge' + (r && r.best !== null && r.best >= pass ? ' is-pass' : '') + '">' + badge + '</span>' +
+        '</a>' +
+      '</div>';
     }
-    return '<div class="plan-row is-coming">' + num +
+    return '<div class="plan-row is-coming"><span class="dl-box dl-box-off"></span>' + num +
       '<span class="plan-title">' + esc(item.title) + '</span>' +
       '<span class="plan-badge">قريب</span>' +
     '</div>';
@@ -712,13 +1056,29 @@
     var readyCount = 0;
 
     var lessonNo = 0;
+    var gidx = -1;
+    var groups = {};
+    cur.forEach(function (item) {
+      if (item.heading) { gidx++; return; }
+      if (item.lesson && ready[item.lesson]) (groups[gidx] = groups[gidx] || []).push(item.lesson);
+    });
     var rows = cur.map(function (item) {
       if (item.heading) {
-        return '<div class="plan-head">' + esc(item.heading) + '</div>';
+        var g = gidx;
+        var gids = groups[g] || [];
+        var gb = 0;
+        gids.forEach(function (id) { gb += lessonBytes(ready[id]); });
+        return '<div class="plan-head">' +
+            (gids.length
+              ? '<label class="plan-head-all"><input type="checkbox" data-group="' + g + '" aria-label="اختار القسم كله">' +
+                '<span>' + esc(item.heading) + '</span></label>' +
+                '<span class="plan-head-size">' + gids.length + ' درس · ' + fmtBytes(gb) + '</span>'
+              : '<span>' + esc(item.heading) + '</span>') +
+          '</div>';
       }
       lessonNo++;
       if (item.lesson && ready[item.lesson]) readyCount++;
-      return planRowHtml(item, lessonNo, ready, progress);
+      return planRowHtml(item, lessonNo, ready, progress, true, gidx);
     }).join('');
 
     var realCount = cur.filter(function (it) { return !it.heading && !it.coming; }).length;
@@ -738,6 +1098,7 @@
       '</div>' : '');
 
     /* فصل فيه مواضيع: العناوين الأولى كروت، والدروس جوه شاشة الموضوع. */
+    var dlIds = lessonsOfBranch(bid).map(function (l) { return l.id; });
     var secs = realCount ? subjectSections(b) : null;
     if (secs) {
       var cards = secs.map(function (s) {
@@ -749,14 +1110,19 @@
           '</span>' +
         '</a>';
       }).join('');
-      appEl.innerHTML = head + '<div class="grid grid-2">' + cards + '</div>';
+      appEl.innerHTML = head + dlCardHtml('الصف كله', dlIds) +
+        '<div class="grid grid-2">' + cards + '</div>' + dlBarHtml();
+      wireDl(dlIds);
       return;
     }
 
     var comingTitle = '';
     cur.forEach(function (it) { if (it.coming && it.title && !comingTitle) comingTitle = it.title; });
     var emptyNote = '<div class="empty">' + esc(comingTitle || 'المنهج ده لسه ما نزلش عليه دروس. أول ما ينزل درس، هيظهر هنا على طول.') + '</div>';
-    appEl.innerHTML = head + (realCount ? '<div class="plan">' + rows + '</div>' : emptyNote);
+    appEl.innerHTML = head + (realCount
+      ? dlCardHtml('الصف كله', dlIds) + '<div class="plan">' + rows + '</div>' + dlBarHtml()
+      : emptyNote);
+    if (realCount) wireDl(dlIds, groups);
   }
 
   function renderSubject(bid, at) {
@@ -783,10 +1149,13 @@
 
     var readyCount = 0;
     var rows = sec.rows.map(function (r) {
-      if (r.head) return '<div class="plan-head">' + esc(r.head) + '</div>';
+      if (r.head) return '<div class="plan-head"><span>' + esc(r.head) + '</span></div>';
       if (r.item.lesson && ready[r.item.lesson]) readyCount++;
-      return planRowHtml(r.item, numbers[r.at], ready, progress);
+      return planRowHtml(r.item, numbers[r.at], ready, progress, true);
     }).join('');
+    var secIds = sec.rows.filter(function (r) {
+      return r.item && r.item.lesson && ready[r.item.lesson];
+    }).map(function (r) { return r.item.lesson; });
 
     var oneBranch = branchesOfGrade(b.grade).length === 1;
     appEl.innerHTML =
@@ -799,7 +1168,55 @@
         '<span class="chip chip-ok">' + readyCount + ' جاهز دلوقتي</span>' +
         '<span class="chip">' + sec.count + ' في الخطة</span>' +
       '</div>' +
-      (sec.count ? '<div class="plan">' + rows + '</div>' : '<div class="empty">القسم ده قيد النشر: كتبه لسه ما نزلتش، ومش هنكتب حاجة من عندنا.</div>');
+      (sec.count
+        ? dlCardHtml('القسم كله', secIds) + '<div class="plan">' + rows + '</div>' + dlBarHtml()
+        : '<div class="empty">القسم ده قيد النشر: كتبه لسه ما نزلتش، ومش هنكتب حاجة من عندنا.</div>');
+    if (sec.count) wireDl(secIds);
+  }
+
+  /* ---------------- الدروس المحفوظة ---------------- */
+
+  function renderDownloads() {
+    var s = dlSaved();
+    var byGrade = {};
+    s.ids.forEach(function (id) {
+      var m = metaById(id);
+      if (!m) return;
+      var b = branchById(m.branch) || { grade: 'x' };
+      (byGrade[b.grade] = byGrade[b.grade] || []).push(m);
+    });
+    var body = s.ids.length ? Object.keys(byGrade).map(function (gid) {
+      var g = gradeById(gid) || { name: gid };
+      var list = byGrade[gid].sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+      return '<div class="plan-head"><span>' + esc(g.name) + '</span></div>' + list.map(function (m) {
+        return '<div class="plan-row"><a class="plan-link" href="#/lesson/' + m.id + '">' +
+            '<span class="plan-body"><span class="plan-title">' + esc(m.title) + '</span>' +
+            '<span class="plan-size is-saved">' + fmtBytes(lessonBytes(m)) + ' · محفوظ ✓</span></span>' +
+          '</a>' +
+          '<span class="dl-row-act"><button class="btn btn-ghost btn-sm" type="button" data-remove="' + m.id + '">إزالة</button></span>' +
+        '</div>';
+      }).join('');
+    }).join('') : '<div class="empty">مفيش دروس محفوظة. افتح أي صف وعلّم على الدروس اللي عايزها تشتغل من غير نت.</div>';
+
+    appEl.innerHTML =
+      '<nav class="crumbs"><a href="#/settings">الإعدادات</a><span>/</span><span>الدروس المحفوظة</span></nav>' +
+      '<h1 class="page-title">الدروس المحفوظة</h1>' +
+      '<p class="page-sub">' + dlSummaryText() + '</p>' +
+      '<div class="plan">' + body + '</div>' +
+      (s.ids.length ? '<div style="margin-top:14px"><button class="btn btn-danger btn-block" type="button" id="dlClearAll">امسح كل الدروس المحفوظة</button></div>' : '');
+
+    var btns = appEl.querySelectorAll('[data-remove]');
+    for (var i = 0; i < btns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          removeLessons([btn.getAttribute('data-remove')]).then(function () { toast('اتشال'); render(); });
+        });
+      })(btns[i]);
+    }
+    var clr = document.getElementById('dlClearAll');
+    if (clr) clr.addEventListener('click', function () {
+      removeLessons(dlSaved().ids).then(function () { toast('اتمسح كله'); render(); });
+    });
   }
 
   function notFound() {
@@ -857,9 +1274,9 @@
 
       '<section class="set-block">' +
         '<h2>بدون نت</h2>' +
-        '<p class="set-hint">بينزّل الدروس الجاهزة وصوتها على الجهاز، عشان تشتغل من غير نت.</p>' +
-        '<button class="btn btn-block" type="button" id="offlineBtn">حمّل كل الدروس دلوقتي</button>' +
-        '<p class="set-hint" id="offlineStatus" style="margin-top:10px"></p>' +
+        '<p class="set-hint">اللي بتحمّله من الدروس بيشتغل من غير نت: الشرح والرسومات والامتحان والصوت.</p>' +
+        '<p class="set-hint" id="offlineStatus" style="margin-top:0">' + dlSummaryText() + '</p>' +
+        '<a class="btn btn-block" href="#/downloads">إدارة الدروس المحفوظة</a>' +
       '</section>' +
 
       '<section class="set-block">' +
@@ -907,24 +1324,6 @@
       });
     });
 
-    document.getElementById('offlineBtn').addEventListener('click', function () {
-      var st = document.getElementById('offlineStatus');
-      if (!('caches' in window)) { st.textContent = 'المتصفح ده مش بيدعم التحميل للأوفلاين.'; return; }
-      st.textContent = 'بيحمّل...';
-      var files = ['./index.html', './assets/app.css', './assets/app.js', './lessons/manifest.json'];
-      state.manifest.lessons.forEach(function (l) { files.push('./' + l.file); });
-      state.manifest.lessons.forEach(function (l) { if (l.audio) files.push('./' + l.audio); });
-      cacheOpen().then(function (cache) {
-        var done = 0, failed = 0;
-        return Promise.all(files.map(function (f) {
-          return cache.add(f).then(function () { done++; }, function () { failed++; });
-        })).then(function () {
-          st.textContent = failed
-            ? ('اتحمّل ' + done + ' ملف، وفشل ' + failed + '. جرّب تاني والنت محتاج يكون شغال.')
-            : ('كل الدروس اتحملت (' + done + ' ملف). التطبيق شغال من غير نت.');
-        });
-      }).catch(function () { st.textContent = 'التحميل مش راضي يكمّل. جرّب تاني.'; });
-    });
   }
 
   async function getLesson(id) {
@@ -1115,7 +1514,8 @@
     }
 
     var b = branchById(lesson.branch) || { id: lesson.branch, name: '' };
-    appEl.innerHTML = lessonHeader(lesson, b) + '<div id="lessonPane"></div>';
+    appEl.innerHTML = lessonHeader(lesson, b) + dlOneHtml(meta) + '<div id="lessonPane"></div>';
+    wireDlOne(meta);
     paintLessonPane(lesson, b);
   }
 
@@ -1784,6 +2184,7 @@
     if (parts[0] === 'lesson' && parts[1]) return { name: 'lesson', id: parts[1] };
     if (parts[0] === 'quiz' && parts[1]) return { name: 'quiz', id: parts[1], n: qn };
     if (parts[0] === 'settings') return { name: 'settings' };
+    if (parts[0] === 'downloads') return { name: 'downloads' };
     if (parts[0] === 'search') return { name: 'search' };
     if (parts[0] === 'grades') return { name: 'grades' };
     if (parts[0] === 'stage' && parts[1]) return { name: 'stage', id: parts[1] };
@@ -1794,6 +2195,7 @@
 
   function render() {
     stopAudio();
+    state.dl = null;
     var r = parseRoute();
     if (r.name === 'home') return renderHome();
     if (r.name === 'branch') return renderBranch(r.id);
@@ -1801,6 +2203,7 @@
     if (r.name === 'lesson') return renderLesson(r.id);
     if (r.name === 'quiz') return renderQuiz(r.id, r.n);
     if (r.name === 'settings') return renderSettings();
+    if (r.name === 'downloads') return renderDownloads();
     if (r.name === 'search') return renderSearch();
     if (r.name === 'grades') return renderGradeList();
     if (r.name === 'stage') return renderStageGrades(r.id);
