@@ -4221,11 +4221,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-12.json",
-   "audio": null,
-   "bytes": 26678,
-   "audioBytes": 0,
-   "jsonHash": "018324a5b1",
-   "audioHash": ""
+   "audio": "audio/ch2-12.mp3",
+   "bytes": 26812,
+   "audioBytes": 3714865,
+   "jsonHash": "5e9b82d26d",
+   "audioHash": "d79d940f1f"
   },
   {
    "id": "ch2-13",
@@ -4240,9 +4240,9 @@
    "pass": 7,
    "file": "lessons/ch2-13.json",
    "audio": null,
-   "bytes": 24583,
+   "bytes": 24881,
    "audioBytes": 0,
-   "jsonHash": "ee98b373a2",
+   "jsonHash": "037b7f0fc1",
    "audioHash": ""
   }
  ],
