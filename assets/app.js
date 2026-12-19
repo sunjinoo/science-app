@@ -1036,17 +1036,25 @@
       '<ul>' + lesson.steps.slice(0, 4).map(function (st) { return '<li>' + fmt(st.title) + '</li>'; }).join('') + '</ul>' +
     '</div>';
 
-    var body =
-      '<div class="player" id="player" style="margin-top:16px">' +
-        '<button class="play-btn" type="button" aria-label="تشغيل الشرح الصوتي">' + PLAY_ICON + '</button>' +
-        '<div class="player-main">' +
-          '<div class="player-top"><span class="player-label">' + esc(lesson.audio.label || 'شرح صوتي') + '</span>' +
-          '<span class="player-time">0:00 / --:--</span></div>' +
-          '<div class="player-bar"><div class="player-track"><div class="player-fill"></div></div></div>' +
+    var hasAudio = !!(lesson.audio && lesson.audio.src);
+    var playerBlock = hasAudio
+      ? '<div class="player" id="player" style="margin-top:16px">' +
+          '<button class="play-btn" type="button" aria-label="تشغيل الشرح الصوتي">' + PLAY_ICON + '</button>' +
+          '<div class="player-main">' +
+            '<div class="player-top"><span class="player-label">' + esc(lesson.audio.label || 'شرح صوتي') + '</span>' +
+            '<span class="player-time">0:00 / --:--</span></div>' +
+            '<div class="player-bar"><div class="player-track"><div class="player-fill"></div></div></div>' +
+          '</div>' +
+          '<button class="rate-btn" type="button" aria-label="سرعة التشغيل">1×</button>' +
         '</div>' +
-        '<button class="rate-btn" type="button" aria-label="سرعة التشغيل">1×</button>' +
-      '</div>' +
-      '<p class="audio-note" id="audioNote" hidden></p>' +
+        '<p class="audio-note" id="audioNote" hidden></p>'
+      : '<div class="card" style="margin-top:16px">' +
+          '<div class="brief-title">الشرح الصوتي لسه</div>' +
+          '<p>الدرس ده مستني التسجيل بالصوت الجديد. الشرح المكتوب والأمثلة والامتحان شغالين عادي.</p>' +
+        '</div>';
+
+    var body =
+      playerBlock +
       figureBlock(lesson.figure) +
       firstFigure(lesson) +
       brief +
@@ -1080,6 +1088,7 @@
       paintLessonPane(lesson, b);
     });
 
+    if (!hasAudio) return;
     mountAudio(lesson.audio.src, lesson.audio.label, function onEnd() {
       if (!isUnlocked(lesson.id)) {
         unlock(lesson.id);
