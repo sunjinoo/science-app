@@ -1062,13 +1062,16 @@
      "heading": "الفصل الرابع: المركبات العضوية"
     },
     {
-     "title": "الروابط التساهمية"
+     "title": "الروابط التساهمية",
+     "lesson": "ch4-01"
     },
     {
-     "title": "خصائص وتراكيب المركبات العضوية"
+     "title": "خصائص وتراكيب المركبات العضوية",
+     "lesson": "ch4-02"
     },
     {
-     "title": "تحديد الصيغ البنائية للمركبات العضوية"
+     "title": "تحديد الصيغ البنائية للمركبات العضوية",
+     "lesson": "ch4-03"
     },
     {
      "title": "الهيدروكربونات المشبعة"
@@ -4453,6 +4456,60 @@
    "audioBytes": 2655758,
    "jsonHash": "a1a885f577",
    "audioHash": "839061345c"
+  },
+  {
+   "id": "ch4-01",
+   "branch": "s2b-t1",
+   "order": 61,
+   "title": "الروابط التساهمية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch4-01.json",
+   "audio": "audio/ch4-01.mp3",
+   "bytes": 35146,
+   "audioBytes": 2321599,
+   "jsonHash": "97c8836187",
+   "audioHash": "e7c98e8509"
+  },
+  {
+   "id": "ch4-02",
+   "branch": "s2b-t1",
+   "order": 62,
+   "title": "خصائص وتراكيب المركبات العضوية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch4-02.json",
+   "audio": "audio/ch4-02.mp3",
+   "bytes": 36954,
+   "audioBytes": 4181412,
+   "jsonHash": "296e30b94e",
+   "audioHash": "3b82ddcd21"
+  },
+  {
+   "id": "ch4-03",
+   "branch": "s2b-t1",
+   "order": 63,
+   "title": "تحديد الصيغ البنائية للمركبات العضوية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-03.json",
+   "audio": "audio/ch4-03.mp3",
+   "bytes": 37463,
+   "audioBytes": 4329997,
+   "jsonHash": "7dd429e07c",
+   "audioHash": "bfa91cb361"
   }
  ],
  "grades": [

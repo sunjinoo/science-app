@@ -1,0 +1,288 @@
+{
+ "id": "ch4-01",
+ "branch": "s2b-t1",
+ "order": 12,
+ "title": "الروابط التساهمية",
+ "subtitle": "الفصل الرابع: المركبات العضوية",
+ "level": "الثانية بكالوريا",
+ "minutes": 45,
+ "rule": {
+  "label": "القاعدة",
+  "lines": [
+   "الرابطة التساهمية بتتكون من مشاركة إلكترونات التكافؤ بين الذرات، والجزيء بيتكون من ذرتين أو أكثر مرتبطة بروابط تساهمية.",
+   "رمز لويس بيحط نقاط حول رمز العنصر لتمثيل إلكترونات التكافؤ، والإلكترونان المزدوجان يكونا زوجًا حرًّا لو مش مرتبطين بذرة تانية.",
+   "الرابطة الناتجة عن مشاركة زوج واحد أحادية، وعن زوجين ثنائية، وعن ثلاثة أزواج ثلاثية.",
+   "الصيغة البنائية بتمثل الروابط بخطوط، وبتتكتب باستبدال كل زوج إلكترونات مشترك بخط واحد."
+  ],
+  "note": "الكربون بيكوّن أربع روابط دايمًا. أي تركيب فيه كربون بخمس روابط مستحيل كيميائيًّا."
+ },
+ "explain": [
+  "تخيل إنك بتشاهد غازين غير مرئيين: الهيدروجين والأكسجين. الهيدروجين منفردًا شديد الاشتعال، والأكسجين بيساعد على الاشتعال. ومع ذلك، لما يتفاعلوا مع بعض بيتكون الماء، وهو سائل يمكنه إطفاء الحريق.",
+  "وكل نَفَس بتتنفسه، وكل قطرة ماء بتشربها، وكل جزيء في جسمك، موجود لأن الذرات بتتشارك الإلكترونات بطريقة مدهشة. والسؤال اللي بيقود الدرس: إزاي السماح بتشارك الإلكترونات للذرات بتكوين جزيئات مستقرة ليها خواص مختلفة تمامًا عن خواص الذرات المنفردة؟",
+  "من الحقائق الأساسية: الروابط التساهمية بتتكون عن طريق تشارك الإلكترونات، والجزيئات بتتكون من ذرات مرتبطة بروابط تساهمية، وأزواج الإلكترونات المشتركة بتكوّن روابط تساهمية، والأزواج الحرة لا تشارك في تكوين الروابط.",
+  "وفي الاستكشاف، طالب كيمياء بيّن أربعة نماذج جزيئية: الهيدروجين ليه رابطة واحدة، والأكسجين ليه رابطتين، والنيتروجين ليه ثلاث روابط، والكربون ليه أربع روابط. وده بيربط عدد الإلكترونات المفردة بعدد الروابط المتكوّنة.",
+  "نبدأ بالرابطة التساهمية: هي رابطة بتتكون نتيجة مشاركة إلكترونات التكافؤ بين الذرات. والجزيء هو جسيم بيتكون من ذرتين أو أكثر ترتبط بروابط تساهمية.",
+  "ورمز لويس طريقة بنحط فيها نقاط حول رمز العنصر لتمثيل إلكترونات التكافؤ. ومن إلكترونات التكافؤ، الإلكترونان المزدوجان بيُسمّوا زوجًا حرًّا لو مش مرتبطين بذرة تانية، بينما الإلكترون المفرد اللي مش مرتبط بإلكترون آخر اسمه إلكترون غير مزدوج.",
+  "وتراكيب لويس للجزيئات: الرابطة التساهمية بتتكون لما يتزاوج إلكترون غير مزدوج في ذرة مع إلكترون غير مزدوج في ذرة أخرى. وزوج الإلكترونات اللي بتتشاركه الذرات لتكوين الرابطة اسمه زوج الإلكترونات المشترك، والزوج غير المشارك بين الذرات اسمه زوج الإلكترونات الحر.",
+  "وأنواع الروابط بتتحدد بعدد الأزواج المشتركة: الرابطة الناتجة عن مشاركة زوج واحد اسمها أحادية، واللي بتنتج عن مشاركة زوجين ثنائية، واللي بتنتج عن ثلاثة أزواج ثلاثية.",
+  "والصيغة البنائية صيغة كيميائية بتمثل الروابط التساهمية داخل الجزيء باستخدام خطوط. وبنرسمها باستبدال زوج واحد من الإلكترونات المشتركة في تركيب لويس بخط واحد. فالهيدروجين H—H، والماء H—O—H، والأمونيا فيها ثلاث روابط، والميثان فيه أربع روابط.",
+  "وفي جزيء الإيثيلين C₂H₄، ذرتين كربون وأربع ذرات هيدروجين بيتشاركوا الإلكترونات، والنتيجة رابطة ثنائية بين ذرتي الكربون.",
+  "وفي التطبيق الحياتي: جزيء الحمض النووي DNA بيتماسك بفضل ملايين الروابط التساهمية اللي بتربط الذرات في سلاسل طويلة، وبدونها ما كان يمكن تخزين المعلومات الوراثية. وكذلك البروتينات والكربوهيدرات والدهون كلها بتتكون من ذرات مرتبطة بروابط تساهمية، وكسر الروابط دي وتكوينها بيحرر الطاقة أثناء عمليات الأيض.",
+  "والخلاصة: عدد الروابط اللي بيكوّنها العنصر مرتبط بعدد إلكتروناته المفردة، والكربون بيكوّن أربع روابط دايمًا، وده أساس كل الكيمياء العضوية اللي جاية."
+ ],
+ "steps": [
+  {
+   "title": "عد إلكترونات التكافؤ",
+   "detail": "حط نقاط لويس حول رمز العنصر بعدد إلكترونات المستوى الأخير."
+  },
+  {
+   "title": "زوّج الإلكترونات المفردة",
+   "detail": "كل إلكترون مفرد في ذرة بيتزاوج مع إلكترون مفرد في ذرة تانية ويكوّن رابطة."
+  },
+  {
+   "title": "حدد نوع الرابطة",
+   "detail": "زوج واحد أحادية، زوجين ثنائية، ثلاثة أزواج ثلاثية."
+  },
+  {
+   "title": "حوّل لصيغة بنائية",
+   "detail": "كل زوج مشترك بيتحول لخط، والأزواج الحرة تفضل نقاط."
+  }
+ ],
+ "examples": [
+  {
+   "title": "المثال المحلول: تركيب لويس للماء",
+   "problem": "اكتب تركيب لويس والصيغة البنائية لجزيء الماء.",
+   "lines": [
+    {
+     "label": "إلكترونات التكافؤ",
+     "expr": "الأكسجين ٦ والهيدروجين ١ لكل ذرة"
+    },
+    {
+     "label": "الروابط",
+     "expr": "ذرتا هيدروجين ← رابطتان أحاديتان"
+    },
+    {
+     "label": "الأزواج الحرة",
+     "expr": "زوجان على الأكسجين"
+    },
+    {
+     "label": "الصيغة البنائية",
+     "expr": "H—O—H"
+    }
+   ],
+   "check": "مجموع الإلكترونات حول الأكسجين ٨ (٤ مشتركة + ٤ حرة)، وده اللي بيخلي التركيب صحيح."
+  },
+  {
+   "title": "المثال المحلول: الإيثيلين C₂H₄",
+   "problem": "فسّر تكوّن الرابطة الثنائية في الإيثيلين.",
+   "lines": [
+    {
+     "label": "الذرات",
+     "expr": "ذرتا كربون وأربع ذرات هيدروجين"
+    },
+    {
+     "label": "الروابط",
+     "expr": "كل كربون بيكوّن رابطتين مع الهيدروجين"
+    },
+    {
+     "label": "بين الكربونين",
+     "expr": "زوجان مشتركان ← رابطة ثنائية"
+    },
+    {
+     "label": "الصيغة",
+     "expr": "H₂C=CH₂"
+    }
+   ],
+   "check": "الكربون لازم يوصل لأربع روابط، فالرابطة الثنائية هي اللي بتكمل العدد."
+  },
+  {
+   "title": "المثال المحلول: خطأ في ضبط الجودة",
+   "problem": "شركة أدوية رسمت ذرة كربون بخمس روابط تساهمية. حدد الخطأ وفسّره.",
+   "lines": [
+    {
+     "label": "الخطأ",
+     "expr": "الكربون بخمس روابط"
+    },
+    {
+     "label": "السبب",
+     "expr": "الكربون عنده ٤ إلكترونات تكافؤ فقط"
+    },
+    {
+     "label": "الصحيح",
+     "expr": "أربع روابط كحد أقصى"
+    },
+    {
+     "label": "الإجراء",
+     "expr": "إعادة رسم تركيب لويس وتصحيح الصيغة"
+    }
+   ],
+   "check": "لو الرسم فيه خمس روابط لكربون، الرسم غلط مهما كانت باقي التفاصيل صح."
+  }
+ ],
+ "warn": {
+  "title": "خد بالك",
+  "items": [
+   "الأزواج الحرة لا تشارك في تكوين الروابط، لكنها لازم تظهر في تركيب لويس.",
+   "الرابطة الثنائية بتتكون من مشاركة زوجين، مش من رابطتين منفصلتين على ذرتين مختلفتين.",
+   "الكربون أربع روابط، والنيتروجين ثلاث، والأكسجين رابطتان، والهيدروجين رابطة واحدة.",
+   "الصيغة البنائية بتستخدم خطوط بدل أزواج الإلكترونات المشتركة، والأزواج الحرة بتفضل نقاط."
+  ]
+ },
+ "quiz": {
+  "size": 10,
+  "pass": 7,
+  "questions": [
+   {
+    "q": "الرابطة التساهمية تتكون نتيجة:",
+    "options": [
+     "مشاركة إلكترونات التكافؤ بين الذرات",
+     "انتقال إلكترون من ذرة لذرة",
+     "تشارك النيوترونات",
+     "تجاذب الأيونات"
+    ],
+    "answer": 0,
+    "why": "المشاركة في إلكترونات التكافؤ هي أساس الرابطة التساهمية."
+   },
+   {
+    "q": "عدد الروابط التي يكونها الكربون في المركبات العضوية:",
+    "options": [
+     "أربع",
+     "اثنتان",
+     "ثلاث",
+     "خمس"
+    ],
+    "answer": 0,
+    "why": "الكربون عنده أربعة إلكترونات تكافؤ، فبيكوّن أربع روابط."
+   },
+   {
+    "q": "الرابطة الناتجة عن مشاركة ثلاثة أزواج من الإلكترونات تسمى:",
+    "options": [
+     "ثلاثية",
+     "ثنائية",
+     "أحادية",
+     "أيونية"
+    ],
+    "answer": 0,
+    "why": "عدد الأزواج المشتركة بيحدد نوع الرابطة."
+   },
+   {
+    "q": "زوج الإلكترونات الحر هو:",
+    "options": [
+     "زوج غير مشارك بين الذرات",
+     "زوج مشترك بين ذرتين",
+     "إلكترون مفرد",
+     "بروتون"
+    ],
+    "answer": 0,
+    "why": "الأزواج الحرة مش بتشارك في الرابطة، لكنها بتظهر في تركيب لويس."
+   },
+   {
+    "q": "في جزيء الماء H₂O عدد الأزواج الحرة على الأكسجين:",
+    "options": [
+     "اثنان",
+     "واحد",
+     "ثلاثة",
+     "صفر"
+    ],
+    "answer": 0,
+    "why": "الأكسجين بيكوّن رابطتين مع الهيدروجين ويفضل عنده زوجان حران."
+   },
+   {
+    "q": "عدد الروابط في جزيء الأمونيا NH₃:",
+    "options": [
+     "ثلاث",
+     "اثنتان",
+     "أربع",
+     "واحد"
+    ],
+    "answer": 0,
+    "why": "النيتروجين بيكوّن ثلاث روابط، ويفضل عنده زوج حر واحد."
+   },
+   {
+    "q": "الصيغة البنائية تعتمد على:",
+    "options": [
+     "استبدال كل زوج إلكترونات مشترك بخط",
+     "كتابة الصيغة الجزيئية فقط",
+     "رسم النقاط فقط",
+     "كتابة الأسماء"
+    ],
+    "answer": 0,
+    "why": "الخطوط في الصيغة البنائية بتمثل أزواج الإلكترونات المشتركة."
+   },
+   {
+    "q": "الصيغة البنائية للإيثيلين C₂H₄ تحتوي على:",
+    "options": [
+     "رابطة ثنائية بين ذرتي الكربون",
+     "رابطة ثلاثية",
+     "أربع روابط بين الكربونين",
+     "لا رابطة بين الكربونين"
+    ],
+    "answer": 0,
+    "why": "H₂C=CH₂ فيها رابطة ثنائية بين الكربونين."
+   },
+   {
+    "q": "أي جزيء يحتوي على رابطة ثلاثية؟",
+    "options": [
+     "C₂H₂",
+     "H₂O",
+     "NH₃",
+     "CH₄"
+    ],
+    "answer": 0,
+    "why": "الأستيلين C₂H₂ فيه رابطة ثلاثية بين ذرتي الكربون."
+   },
+   {
+    "q": "لماذا يعتبر تركيب فيه كربون بخمس روابط مستحيلًا؟",
+    "options": [
+     "لأن الكربون له أربعة إلكترونات تكافؤ فقط",
+     "لأن الكربون لا يكوّن روابط",
+     "لأن الروابط الثنائية ممنوعة",
+     "لأن الهيدروجين لا يرتبط بالكربون"
+    ],
+    "answer": 0,
+    "why": "عدد إلكترونات التكافؤ بيحدد أقصى عدد روابط."
+   },
+   {
+    "q": "أهمية الروابط التساهمية في الحمض النووي DNA:",
+    "options": [
+     "تربط الذرات في سلاسل طويلة فتُخزَّن المعلومات الوراثية",
+     "تكوّن الماء فقط",
+     "تمد الجسم بالطاقة مباشرة",
+     "تحمي الجلد من الشمس"
+    ],
+    "answer": 0,
+    "why": "ملايين الروابط التساهمية بتماسك سلاسل DNA."
+   },
+   {
+    "q": "كسر الروابط التساهمية وتكوينها في الجسم يؤدي إلى:",
+    "options": [
+     "إطلاق الطاقة أثناء عمليات الأيض",
+     "تكوّن الأيونات فقط",
+     "توقف التفاعلات",
+     "فقدان الذرات"
+    ],
+    "answer": 0,
+    "why": "عمليات الأيض بتكسر روابط وبتكوّن غيرها مع إطلاق طاقة."
+   }
+  ]
+ },
+ "figures": [
+  {
+   "svg": "<svg viewBox=\"0 0 700 340\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"جدول يحول تركيب لويس إلى الصيغة البنائية لستة جزيئات مع عدد الروابط والأزواج الحرة\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#f8fafc\" rx=\"14\"/><text x=\"350\" y=\"30\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"18\" font-weight=\"bold\" fill=\"#0f172a\">من تركيب لويس إلى الصيغة البنائية</text><rect x=\"20\" y=\"46\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"85\" y=\"68\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">الجزيء</text><rect x=\"150\" y=\"46\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"240\" y=\"68\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">الصيغة البنائية</text><rect x=\"330\" y=\"46\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"400\" y=\"68\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">عدد الروابط</text><rect x=\"470\" y=\"46\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1\"/><text x=\"535\" y=\"68\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">أزواج حرة</text><rect x=\"20\" y=\"84\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦H₂⁩</text><rect x=\"150\" y=\"84\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—H</text><rect x=\"330\" y=\"84\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">١</text><rect x=\"470\" y=\"84\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٠</text><rect x=\"20\" y=\"120\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"142\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦HCl⁩</text><rect x=\"150\" y=\"120\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"142\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—Cl</text><rect x=\"330\" y=\"120\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">١</text><rect x=\"470\" y=\"120\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"142\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٣</text><rect x=\"20\" y=\"156\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"178\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦H₂O⁩</text><rect x=\"150\" y=\"156\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"178\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—O—H</text><rect x=\"330\" y=\"156\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"178\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٢</text><rect x=\"470\" y=\"156\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"178\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٢</text><rect x=\"20\" y=\"192\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"214\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦NH₃⁩</text><rect x=\"150\" y=\"192\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"214\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—N—H</text><rect x=\"330\" y=\"192\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"214\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٣</text><rect x=\"470\" y=\"192\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"214\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">١</text><rect x=\"20\" y=\"228\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"250\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦CH₄⁩</text><rect x=\"150\" y=\"228\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"250\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—C—H</text><rect x=\"330\" y=\"228\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"250\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٤</text><rect x=\"470\" y=\"228\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"250\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٠</text><rect x=\"20\" y=\"264\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"85\" y=\"286\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦C₂H₄⁩</text><rect x=\"150\" y=\"264\" width=\"180\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"240\" y=\"286\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">⁦H₂C=CH₂⁩</text><rect x=\"330\" y=\"264\" width=\"140\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"400\" y=\"286\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٥</text><rect x=\"470\" y=\"264\" width=\"130\" height=\"34\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1\"/><text x=\"535\" y=\"286\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"normal\" fill=\"#0f172a\">٠</text><text x=\"350\" y=\"316\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#475569\">كل زوج إلكترونات مشترك يتحول إلى خط واحد في الصيغة البنائية</text></svg>",
+   "alt": "جدول لستة جزيئات يوضح الصيغة البنائية وعدد الروابط والأزواج الحرة: الهيدروجين وكلوريد الهيدروجين والماء والأمونيا والميثان والإيثيلين."
+  },
+  {
+   "svg": "<svg viewBox=\"0 0 700 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"أنواع الروابط التساهمية الأحادية والثنائية والثلاثية بأمثلة\">\n<rect x=\"0\" y=\"0\" width=\"700\" height=\"320\" fill=\"#f8fafc\" rx=\"14\"/>\n<text x=\"350\" y=\"30\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"18\" font-weight=\"bold\" fill=\"#0f172a\">أنواع الروابط التساهمية</text>\n<rect x=\"20\" y=\"56\" width=\"210\" height=\"150\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n<text x=\"125\" y=\"82\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"14\" font-weight=\"bold\" fill=\"#1e3a8a\">أحادية</text>\n<text x=\"125\" y=\"108\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">زوج إلكترونات واحد</text>\n<text x=\"125\" y=\"138\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—H</text>\n<text x=\"125\" y=\"166\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—Cl</text>\n<text x=\"125\" y=\"192\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#1e3a8a\">الهيدروجين وكلوريد الهيدروجين</text>\n<rect x=\"245\" y=\"56\" width=\"210\" height=\"150\" rx=\"12\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\"/>\n<text x=\"350\" y=\"82\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"14\" font-weight=\"bold\" fill=\"#92400e\">ثنائية</text>\n<text x=\"350\" y=\"108\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">زوجان مشتركان</text>\n<text x=\"350\" y=\"138\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H₂C=CH₂</text>\n<text x=\"350\" y=\"166\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">O=O</text>\n<text x=\"350\" y=\"192\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#92400e\">الإيثيلين وجزيء الأكسجين</text>\n<rect x=\"470\" y=\"56\" width=\"210\" height=\"150\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n<text x=\"575\" y=\"82\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"14\" font-weight=\"bold\" fill=\"#14532d\">ثلاثية</text>\n<text x=\"575\" y=\"108\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">ثلاثة أزواج مشتركة</text>\n<text x=\"575\" y=\"138\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#0f172a\" direction=\"ltr\" unicode-bidi=\"isolate\">H—C≡C—H</text>\n<text x=\"575\" y=\"166\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"16\" font-weight=\"bold\" fill=\"#14532d\" direction=\"ltr\" unicode-bidi=\"isolate\">N≡N</text>\n<text x=\"575\" y=\"192\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#14532d\">الأستيلين وجزيء النيتروجين</text>\n<rect x=\"20\" y=\"228\" width=\"660\" height=\"66\" rx=\"12\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n<text x=\"350\" y=\"254\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" font-weight=\"bold\" fill=\"#334155\">عدد الروابط التي يكوّنها العنصر يعتمد على عدد إلكتروناته المفردة</text>\n<text x=\"350\" y=\"278\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">H رابطة واحدة — O رابطتان — N ثلاث روابط — C أربع روابط</text>\n</svg>",
+   "alt": "ثلاثة أنواع من الروابط التساهمية: الأحادية بمشاركة زوج واحد مثل الهيدروجين وكلوريد الهيدروجين، والثنائية بمشاركة زوجين مثل الإيثيلين والأكسجين، والثلاثية بثلاثة أزواج مثل الأستيلين والنيتروجين."
+  },
+  {
+   "svg": "<svg viewBox=\"0 0 700 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"أهمية الروابط التساهمية في الحمض النووي والبروتينات والدهون وكسرها في الأيض\">\n<rect x=\"0\" y=\"0\" width=\"700\" height=\"300\" fill=\"#f8fafc\" rx=\"14\"/>\n<text x=\"350\" y=\"30\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"18\" font-weight=\"bold\" fill=\"#0f172a\">الروابط التساهمية في الكائن الحي</text>\n<rect x=\"20\" y=\"54\" width=\"320\" height=\"118\" rx=\"12\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n<text x=\"180\" y=\"80\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"13\" font-weight=\"bold\" fill=\"#1e3a8a\">الحمض النووي DNA</text>\n<text x=\"180\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">ملايين الروابط التساهمية</text>\n<text x=\"180\" y=\"130\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">تربط الذرات في سلاسل طويلة</text>\n<text x=\"180\" y=\"146\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#1e3a8a\">وبدونها لا تُخزَّن المعلومات الوراثية</text>\n<rect x=\"360\" y=\"54\" width=\"320\" height=\"118\" rx=\"12\" fill=\"#dcfce7\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n<text x=\"520\" y=\"80\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"13\" font-weight=\"bold\" fill=\"#14532d\">الغذاء والأيض</text>\n<text x=\"520\" y=\"106\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">بروتينات وكربوهيدرات ودهون</text>\n<text x=\"520\" y=\"130\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">كلها ذرات بروابط تساهمية</text>\n<text x=\"520\" y=\"146\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"11\" fill=\"#14532d\">كسرها وتكوينها يحرر الطاقة</text>\n<rect x=\"20\" y=\"186\" width=\"660\" height=\"96\" rx=\"12\" fill=\"#fef9c3\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/>\n<text x=\"350\" y=\"212\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"13\" font-weight=\"bold\" fill=\"#713f12\">قاعدة تحكم كل المركبات العضوية</text>\n<text x=\"350\" y=\"240\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#0f172a\">الكربون يكوّن أربع روابط تساهمية في كل مركباته</text>\n<text x=\"350\" y=\"266\" text-anchor=\"middle\" font-family=\"Tahoma\" font-size=\"12\" fill=\"#b91c1c\">أي تركيب فيه كربون بخمس روابط مستحيل كيميائيًّا</text>\n</svg>",
+   "alt": "أهمية الروابط التساهمية: تماسك سلاسل الحمض النووي وتخزين المعلومات الوراثية، وبناء البروتينات والكربوهيدرات والدهون وكسرها في الأيض، وقاعدة أن الكربون يكوّن أربع روابط."
+  }
+ ],
+ "narration": "في الدرس ده هنتعرف على الرابطة التساهمية، وإزاي تشارك الإلكترونات بيخلي الذرات تكوّن جزيئات مستقرة، وإزاي بنرسمها بتركيب لويس والصيغة البنائية.\nتخيل إنك بتشاهد غازين غير مرئيين: الهيدروجين والأكسجين. الهيدروجين منفردًا شديد الاشتعال، والأكسجين بيساعد على الاشتعال. ومع ذلك، لما يتفاعلوا مع بعض بيتكون الماء، وهو سائل يمكنه إطفاء الحريق. وكل نَفَس بتتنفسه، وكل قطرة ماء بتشربها، وكل جزيء في جسمك، موجود لأن الذرات بتتشارك الإلكترونات بطريقة مدهشة.\nوالسؤال اللي بيقود الدرس: إزاي السماح بتشارك الإلكترونات للذرات بتكوين جزيئات مستقرة ليها خواص مختلفة تمامًا عن خواص الذرات المنفردة؟\nمن الحقائق الأساسية: الروابط التساهمية بتتكون عن طريق تشارك الإلكترونات، والجزيئات بتتكون من ذرات مرتبطة بروابط تساهمية، وأزواج الإلكترونات المشتركة بتكوّن روابط تساهمية، والأزواج الحرة لا تشارك في تكوين الروابط. وفي الاستكشاف، الهيدروجين ليه رابطة واحدة، والأكسجين رابطتين، والنيتروجين ثلاث روابط، والكربون أربع روابط.\nوالرابطة التساهمية هي رابطة بتتكون نتيجة مشاركة إلكترونات التكافؤ بين الذرات، والجزيء جسيم بيتكون من ذرتين أو أكثر ترتبط بروابط تساهمية.\nورمز لويس طريقة بنحط فيها نقاط حول رمز العنصر لتمثيل إلكترونات التكافؤ. والإلكترونان المزدوجان لو مش مرتبطين بذرة تانية بيُسمّوا زوجًا حرًّا، بينما الإلكترون المفرد اللي مش مرتبط بإلكترون آخر اسمه إلكترون غير مزدوج.\nوالرابطة بتتكون لما يتزاوج إلكترون غير مزدوج في ذرة مع إلكترون غير مزدوج في ذرة أخرى. وزوج الإلكترونات اللي بتتشاركه الذرات اسمه زوج الإلكترونات المشترك، والزوج غير المشارك اسمه زوج الإلكترونات الحر.\nوأنواع الروابط بتتحدد بعدد الأزواج المشتركة: زوج واحد رابطة أحادية، وزوجان رابطة ثنائية، وثلاثة أزواج رابطة ثلاثية.\nوالصيغة البنائية صيغة كيميائية بتمثل الروابط بخطوط، وبنرسمها باستبدال زوج الإلكترونات المشترك بخط واحد. فالهيدروجين خط واحد، والماء فيه رابطتان، والأمونيا ثلاث روابط، والميثان أربع روابط. وفي الإيثيلين، ذرتين كربون وأربع ذرات هيدروجين، والنتيجة رابطة ثنائية بين ذرتي الكربون.\nوفي التطبيق الحياتي: الحمض النووي بيتماسك بفضل ملايين الروابط التساهمية اللي بتربط الذرات في سلاسل طويلة، وبدونها ما كان يمكن تخزين المعلومات الوراثية. والبروتينات والكربوهيدرات والدهون كلها ذرات مرتبطة بروابط تساهمية، وكسر الروابط دي وتكوينها بيحرر الطاقة أثناء الأيض.\nوالخلاصة: الكربون بيكوّن أربع روابط دايمًا، والأكسجين رابطتين، والنيتروجين ثلاث، والهيدروجين رابطة واحدة، وده أساس كل الكيمياء العضوية اللي جاية.",
+ "audio": {
+  "src": "audio/ch4-01.mp3",
+  "label": "شرح صوتي"
+ }
+}
