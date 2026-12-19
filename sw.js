@@ -1,20 +1,20 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=130');
+importScripts('./assets/version.js?v=131');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v130';
+const BUILD_STAMP = 'v131';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=130',
-  './assets/version.js?v=130',
-  './assets/app.js?v=130',
+  './assets/app.css?v=131',
+  './assets/version.js?v=131',
+  './assets/app.js?v=131',
   './lessons/manifest.json',
   './lessons/search.json',
   './icon.svg',

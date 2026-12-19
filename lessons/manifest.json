@@ -1010,7 +1010,8 @@
      "lesson": "ch2-02"
     },
     {
-     "title": "الأكسجين والكبريت ومركباتهما"
+     "title": "الأكسجين والكبريت ومركباتهما",
+     "lesson": "ch2-03"
     },
     {
      "title": "النيتروجين والفوسفور ومركباتهما"
@@ -4030,10 +4031,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-02.json",
+   "audio": "audio/ch2-02.mp3",
+   "bytes": 18634,
+   "audioBytes": 1174719,
+   "jsonHash": "6fa461a57d",
+   "audioHash": "0215f9cb1a"
+  },
+  {
+   "id": "ch2-03",
+   "branch": "s2b-t1",
+   "order": 39,
+   "title": "الخلايا الكهروكيميائية (١) — خلية دانيال",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 40,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-03.json",
    "audio": null,
-   "bytes": 18576,
+   "bytes": 19167,
    "audioBytes": 0,
-   "jsonHash": "e1e33fd8cd",
+   "jsonHash": "6a6ec3b70d",
    "audioHash": ""
   }
  ],
