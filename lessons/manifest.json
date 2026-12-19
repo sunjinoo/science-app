@@ -4602,9 +4602,9 @@
    "pass": 9,
    "file": "lessons/ch4-08.json",
    "audio": "audio/ch4-08.mp3",
-   "bytes": 30947,
+   "bytes": 30860,
    "audioBytes": 2873618,
-   "jsonHash": "95b18612bf",
+   "jsonHash": "58658e571e",
    "audioHash": "047e5a15f4"
   },
   {
@@ -4620,9 +4620,9 @@
    "pass": 9,
    "file": "lessons/ch4-09.json",
    "audio": "audio/ch4-09.mp3",
-   "bytes": 29999,
+   "bytes": 29912,
    "audioBytes": 2812178,
-   "jsonHash": "84ee92b3cd",
+   "jsonHash": "5c8e80d654",
    "audioHash": "757d45f900"
   }
  ],
