@@ -3840,11 +3840,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-05.json",
-   "audio": null,
-   "bytes": 18134,
-   "audioBytes": 0,
-   "jsonHash": "c3ad8066fa",
-   "audioHash": ""
+   "audio": "audio/ch1-05.mp3",
+   "bytes": 18192,
+   "audioBytes": 1657876,
+   "jsonHash": "8417ad7903",
+   "audioHash": "946ebc9646"
   }
  ],
  "grades": [
