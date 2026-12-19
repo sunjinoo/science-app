@@ -1019,13 +1019,16 @@
      "lesson": "ch3-01"
     },
     {
-     "title": "الهالوجينات ومركباتها"
+     "title": "الهالوجينات ومركباتها",
+     "lesson": "ch3-02"
     },
     {
-     "title": "الأكسجين والكبريت ومركباتهما"
+     "title": "الأكسجين والكبريت ومركباتهما",
+     "lesson": "ch3-03"
     },
     {
-     "title": "النيتروجين والفوسفور ومركباتهما"
+     "title": "النيتروجين والفوسفور ومركباتهما",
+     "lesson": "ch3-04"
     },
     {
      "title": "الكربون والسيليكون ومركباتهما"
@@ -4263,6 +4266,60 @@
    "audioBytes": 2638620,
    "jsonHash": "a6de35cfa3",
    "audioHash": "aca85c04a1"
+  },
+  {
+   "id": "ch3-02",
+   "branch": "s2b-t1",
+   "order": 51,
+   "title": "الهالوجينات ومركباتها",
+   "subtitle": "الفصل الثالث: المواد غير العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch3-02.json",
+   "audio": "audio/ch3-02.mp3",
+   "bytes": 26399,
+   "audioBytes": 2043238,
+   "jsonHash": "ffb9e63fa6",
+   "audioHash": "e537672af1"
+  },
+  {
+   "id": "ch3-03",
+   "branch": "s2b-t1",
+   "order": 52,
+   "title": "الأكسجين والكبريت ومركباتهما",
+   "subtitle": "الفصل الثالث: المواد غير العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch3-03.json",
+   "audio": "audio/ch3-03.mp3",
+   "bytes": 25934,
+   "audioBytes": 1855156,
+   "jsonHash": "903610f1e3",
+   "audioHash": "cbfb035b62"
+  },
+  {
+   "id": "ch3-04",
+   "branch": "s2b-t1",
+   "order": 53,
+   "title": "النيتروجين والفوسفور ومركباتهما",
+   "subtitle": "الفصل الثالث: المواد غير العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch3-04.json",
+   "audio": "audio/ch3-04.mp3",
+   "bytes": 26887,
+   "audioBytes": 1796851,
+   "jsonHash": "681d5cce14",
+   "audioHash": "b2b790a6f9"
   }
  ],
  "grades": [
