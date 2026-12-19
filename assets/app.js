@@ -13,7 +13,9 @@
 
   /* كاش مستقل عن كاش التطبيق: تحديث التطبيق بيمسح كاشه هو، لكن اللي المستخدم
      حمّله بنفسه بيفضل محفوظ. */
-  var OFFLINE_CACHE = 'sci-offline-v1';
+  /* كاش التحميل بياخد رقم نسخة التطبيق: تحديث الموقع بيمسح اللي قبله، فمفيش درس
+     محفوظ ممكن يفضل على نسخة قديمة من الشرح أو الصوت. */
+  var OFFLINE_CACHE = 'sci-offline-' + (self.SCI_CACHE_VERSION || 'v1');
   var DL_KEY = 'sci.downloads.v1';
 
   function offlineCache() { return caches.open(OFFLINE_CACHE); }
@@ -28,10 +30,14 @@
   function absPath(p) { return new URL(p, location.href).href; }
 
   function dlRead() {
-    try { return JSON.parse(localStorage.getItem(DL_KEY) || '{}') || {}; } catch (e) { return {}; }
+    try {
+      var o = JSON.parse(localStorage.getItem(DL_KEY) || '{}') || {};
+      if (o.v !== OFFLINE_CACHE) return {};   /* نسخة قديمة: الملفات اتمسحت معاها */
+      return o.items || {};
+    } catch (e) { return {}; }
   }
   function dlWrite(o) {
-    try { localStorage.setItem(DL_KEY, JSON.stringify(o)); } catch (e) {}
+    try { localStorage.setItem(DL_KEY, JSON.stringify({ v: OFFLINE_CACHE, items: o })); } catch (e) {}
   }
   function dlHas(id) { return !!dlRead()[id]; }
   function dlSaved() {
