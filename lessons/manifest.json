@@ -3992,11 +3992,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-13.json",
-   "audio": null,
-   "bytes": 20656,
-   "audioBytes": 0,
-   "jsonHash": "d267d903a9",
-   "audioHash": ""
+   "audio": "audio/ch1-13.mp3",
+   "bytes": 20714,
+   "audioBytes": 1399977,
+   "jsonHash": "0f7ceacd95",
+   "audioHash": "47ae84eae4"
   }
  ],
  "grades": [
