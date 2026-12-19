@@ -3935,11 +3935,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-10.json",
-   "audio": null,
-   "bytes": 18330,
-   "audioBytes": 0,
-   "jsonHash": "c7e27ab059",
-   "audioHash": ""
+   "audio": "audio/ch1-10.mp3",
+   "bytes": 18388,
+   "audioBytes": 1348316,
+   "jsonHash": "b6153dbd40",
+   "audioHash": "4da88f68c7"
   }
  ],
  "grades": [
