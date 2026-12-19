@@ -1001,7 +1001,8 @@
      "lesson": "ch2-11"
     },
     {
-     "title": "الأملاح والمحاليل المائية"
+     "title": "الأملاح والمحاليل المائية",
+     "lesson": "ch2-12"
     },
     {
      "title": "حاصل الإذابة"
@@ -4201,10 +4202,28 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch2-11.json",
+   "audio": "audio/ch2-11.mp3",
+   "bytes": 26049,
+   "audioBytes": 4254032,
+   "jsonHash": "97e445cadf",
+   "audioHash": "9157685252"
+  },
+  {
+   "id": "ch2-12",
+   "branch": "s2b-t1",
+   "order": 48,
+   "title": "الأملاح والمحاليل المائية",
+   "subtitle": "الفصل الثاني: التغير والاتزان في المادة",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ch2-12.json",
    "audio": null,
-   "bytes": 25688,
+   "bytes": 26678,
    "audioBytes": 0,
-   "jsonHash": "5ee05c9344",
+   "jsonHash": "018324a5b1",
    "audioHash": ""
   }
  ],
