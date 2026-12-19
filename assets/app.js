@@ -1020,7 +1020,7 @@
       '<button class="btn btn-block" type="button" id="expandBtn">الشرح الكتابي كامل</button>' +
       '<div id="fullText" hidden>' +
         '<section class="block"><h2 class="block-title">الشرح</h2><div class="card script">' +
-          explainWithFigures(lesson) +
+          explainWithFigures(lesson, true) +
         '</div></section>' +
         '<section class="block"><h2 class="block-title">الخطوات</h2>' + stepsBlock(lesson) + '</section>' +
         '<section class="block"><h2 class="block-title">كل الأمثلة</h2>' + examplesBlock(lesson) + '</section>' +
@@ -1580,8 +1580,8 @@
     return fs.length ? figSvg(fs[0]) : '';
   }
 
-  function explainWithFigures(lesson) {
-    var fs = figuresOf(lesson);
+  function explainWithFigures(lesson, skipFirst) {
+    var fs = figuresOf(lesson).slice(skipFirst ? 1 : 0);
     var byAfter = {};
     fs.forEach(function (f, i) {
       var k = (typeof f.after === 'number') ? f.after : i;
