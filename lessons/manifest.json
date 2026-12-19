@@ -3770,9 +3770,9 @@
    "pass": 7,
    "file": "lessons/ch1-01.json",
    "audio": "audio/ch1-01.mp3",
-   "bytes": 25459,
+   "bytes": 25543,
    "audioBytes": 3463568,
-   "jsonHash": "fb58e9dad4",
+   "jsonHash": "10809aef05",
    "audioHash": "b4de06b2fd"
   },
   {
@@ -3788,9 +3788,9 @@
    "pass": 7,
    "file": "lessons/ch1-02.json",
    "audio": "audio/ch1-02.mp3",
-   "bytes": 24546,
+   "bytes": 24612,
    "audioBytes": 2760456,
-   "jsonHash": "1a6fa6e1d7",
+   "jsonHash": "e225125096",
    "audioHash": "6cb045fc43"
   },
   {
@@ -3806,9 +3806,9 @@
    "pass": 7,
    "file": "lessons/ch1-03.json",
    "audio": "audio/ch1-03.mp3",
-   "bytes": 23289,
+   "bytes": 23337,
    "audioBytes": 1749074,
-   "jsonHash": "7b817c57f3",
+   "jsonHash": "ae3036cc2a",
    "audioHash": "2617f3d8a9"
   },
   {
@@ -3842,9 +3842,9 @@
    "pass": 7,
    "file": "lessons/ch1-05.json",
    "audio": "audio/ch1-05.mp3",
-   "bytes": 18192,
+   "bytes": 18228,
    "audioBytes": 1657876,
-   "jsonHash": "8417ad7903",
+   "jsonHash": "ea766206ec",
    "audioHash": "946ebc9646"
   },
   {
@@ -3860,9 +3860,9 @@
    "pass": 7,
    "file": "lessons/ch1-06.json",
    "audio": "audio/ch1-06.mp3",
-   "bytes": 20218,
+   "bytes": 20242,
    "audioBytes": 1590026,
-   "jsonHash": "f15ba3e733",
+   "jsonHash": "f2c062fdf6",
    "audioHash": "e5e55b1fc2"
   }
  ],
