@@ -805,7 +805,8 @@
      "lesson": "ph1-22"
     },
     {
-     "title": "تجربة الشق المزدوج ليونج"
+     "title": "تجربة الشق المزدوج ليونج",
+     "lesson": "ph1-23"
     },
     {
      "heading": "المادة: الفيزياء — الجزء الثاني"
@@ -3439,6 +3440,22 @@
    "audio": "audio/ph1-22.mp3",
    "bytes": 26433,
    "audioBytes": 3851329
+  },
+  {
+   "id": "ph1-23",
+   "branch": "s2b-t1",
+   "order": 23,
+   "title": "تجربة الشق المزدوج ليونج",
+   "subtitle": "الفصل الثاني: الحركة الاهتزازية والموجات",
+   "level": "الثانية بكالوريا",
+   "minutes": 34,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ph1-23.json",
+   "audio": null,
+   "bytes": 22641,
+   "audioBytes": 0
   }
  ],
  "grades": [
