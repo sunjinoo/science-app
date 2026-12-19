@@ -1509,10 +1509,11 @@
       firstFigure(lesson) +
       brief +
       '<section class="block"><h2 class="block-title">مثال محلول</h2>' + examplesBlock({ examples: firstExamples }) + '</section>' +
+      restFigures(lesson) +
       '<button class="btn btn-block" type="button" id="expandBtn">الشرح الكتابي كامل</button>' +
       '<div id="fullText" hidden>' +
         '<section class="block"><h2 class="block-title">الشرح</h2><div class="card script">' +
-          explainWithFigures(lesson, true) +
+          explainText(lesson) +
         '</div></section>' +
         '<section class="block"><h2 class="block-title">الخطوات</h2>' + stepsBlock(lesson) + '</section>' +
         '<section class="block"><h2 class="block-title">كل الأمثلة</h2>' + examplesBlock(lesson) + '</section>' +
@@ -2075,6 +2076,18 @@
   function firstFigure(lesson) {
     var fs = figuresOf(lesson);
     return fs.length ? figSvg(fs[0]) : '';
+  }
+
+  /* الرسومات من التانية وراي، ظاهرة في جسم الدرس من غير ما تحتاج تفتح الشرح الكتابي. */
+  function restFigures(lesson) {
+    var fs = figuresOf(lesson).slice(1);
+    if (!fs.length) return '';
+    return '<section class="block"><h2 class="block-title">الرسومات</h2>' + fs.map(function (f) { return figSvg(f); }).join('') + '</section>';
+  }
+
+  function explainText(lesson) {
+    var paras = lesson.explain || [];
+    return paras.map(function (p) { return '<p>' + fmt(p) + '</p>'; }).join('');
   }
 
   function explainWithFigures(lesson, skipFirst) {
