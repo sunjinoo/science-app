@@ -1074,13 +1074,16 @@
      "lesson": "ch4-03"
     },
     {
-     "title": "الهيدروكربونات المشبعة"
+     "title": "الهيدروكربونات المشبعة",
+     "lesson": "ch4-04"
     },
     {
-     "title": "الهيدروكربونات غير المشبعة (1): الألكينات"
+     "title": "الهيدروكربونات غير المشبعة (1): الألكينات",
+     "lesson": "ch4-05"
     },
     {
-     "title": "الهيدروكربونات غير المشبعة (2): الألكاينات"
+     "title": "الهيدروكربونات غير المشبعة (2): الألكاينات",
+     "lesson": "ch4-06"
     },
     {
      "title": "الكحولات والإيثرات"
@@ -4510,6 +4513,60 @@
    "audioBytes": 4329997,
    "jsonHash": "e08a4fa7d7",
    "audioHash": "bfa91cb361"
+  },
+  {
+   "id": "ch4-04",
+   "branch": "s2b-t1",
+   "order": 64,
+   "title": "الهيدروكربونات المشبعة",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-04.json",
+   "audio": "audio/ch4-04.mp3",
+   "bytes": 34401,
+   "audioBytes": 3872332,
+   "jsonHash": "e71af99b9a",
+   "audioHash": "5cb934066b"
+  },
+  {
+   "id": "ch4-05",
+   "branch": "s2b-t1",
+   "order": 65,
+   "title": "الهيدروكربونات غير المشبعة (1): الألكينات",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-05.json",
+   "audio": "audio/ch4-05.mp3",
+   "bytes": 33866,
+   "audioBytes": 3437237,
+   "jsonHash": "4dd92e3043",
+   "audioHash": "3f2e15cc66"
+  },
+  {
+   "id": "ch4-06",
+   "branch": "s2b-t1",
+   "order": 66,
+   "title": "الهيدروكربونات غير المشبعة (2): الألكاينات",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-06.json",
+   "audio": "audio/ch4-06.mp3",
+   "bytes": 29395,
+   "audioBytes": 2736319,
+   "jsonHash": "55eb7ea620",
+   "audioHash": "c7756f989c"
   }
  ],
  "grades": [
