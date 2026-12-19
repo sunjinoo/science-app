@@ -4,7 +4,7 @@ importScripts('./assets/version.js');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v74';
+const BUILD_STAMP = 'v75';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
@@ -104,7 +104,12 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (req.mode === 'navigate') {
-    event.respondWith(fetch(req).catch(() => caches.match('./index.html')));
+    /* cache: 'reload' عشان الصفحة نفسها (index.html) ما تتجابش من كاش المتصفح العادي،
+       اللي GitHub Pages بيسيبه عشر دقايق؛ من غير كده الزائر القديم يفضل على النسخة القديمة. */
+    event.respondWith(
+      fetch(new Request(req.url, { cache: 'reload', credentials: 'same-origin' }))
+        .catch(() => caches.match('./index.html'))
+    );
     return;
   }
 
