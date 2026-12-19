@@ -2279,7 +2279,7 @@
     appEl.innerHTML =
       '<h1 class="page-title">نتيجة الامتحان</h1>' +
       '<div class="card" style="margin-top:14px;text-align:center">' +
-        '<div style="font-size:44px;font-weight:800;color:var(--accent)">' + score + ' / ' + total + '</div>' +
+        '<div style="font-size:44px;font-weight:800;color:var(--accent)">' + score + ' من ' + total + '</div>' +
         '<p style="color:var(--muted);margin:6px 0 0">' + pct + '% · النموذج ' + ex.seed + '</p>' +
       '</div>' +
       (weak.length
