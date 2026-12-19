@@ -1118,7 +1118,7 @@
           '</span>' +
         '</a>';
       }).join('');
-      appEl.innerHTML = head + dlCardHtml('الصف كله', dlIds) +
+      appEl.innerHTML = head + dlCardHtml('الصف كله', dlIds) + examCardHtml(bid, null, 'امتحان شامل على الصف') +
         '<div class="grid grid-2">' + cards + '</div>' + dlBarHtml();
       wireDl(dlIds);
       return;
@@ -1128,7 +1128,7 @@
     cur.forEach(function (it) { if (it.coming && it.title && !comingTitle) comingTitle = it.title; });
     var emptyNote = '<div class="empty">' + esc(comingTitle || 'المنهج ده لسه ما نزلش عليه دروس. أول ما ينزل درس، هيظهر هنا على طول.') + '</div>';
     appEl.innerHTML = head + (realCount
-      ? dlCardHtml('الصف كله', dlIds) + '<div class="plan">' + rows + '</div>' + dlBarHtml()
+      ? dlCardHtml('الصف كله', dlIds) + examCardHtml(bid, null, 'امتحان شامل على الصف') + '<div class="plan">' + rows + '</div>' + dlBarHtml()
       : emptyNote);
     if (realCount) wireDl(dlIds, groups);
   }
@@ -1177,7 +1177,7 @@
         '<span class="chip">' + sec.count + ' في الخطة</span>' +
       '</div>' +
       (sec.count
-        ? dlCardHtml('القسم كله', secIds) + '<div class="plan">' + rows + '</div>' + dlBarHtml()
+        ? dlCardHtml('القسم كله', secIds) + examCardHtml(bid, sec.at, 'امتحان على القسم ده') + '<div class="plan">' + rows + '</div>' + dlBarHtml()
         : '<div class="empty">القسم ده قيد النشر: كتبه لسه ما نزلتش، ومش هنكتب حاجة من عندنا.</div>');
     if (sec.count) wireDl(secIds);
   }
@@ -2093,6 +2093,223 @@
     });
   }
 
+  /* ---------------- الامتحان الشامل ---------------- */
+
+  var EXAM_SIZE = 20;
+  var EXAM_KEY = 'sci.exams.v1';
+
+  function examRead() {
+    try { return JSON.parse(localStorage.getItem(EXAM_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function examSave(key, rec) {
+    var o = examRead();
+    var cur = o[key];
+    if (!cur || rec.best > cur.best) o[key] = rec;
+    try { localStorage.setItem(EXAM_KEY, JSON.stringify(o)); } catch (e) {}
+  }
+  function examBest(key) {
+    var r = examRead()[key];
+    return r ? r.best : null;
+  }
+
+  function examLessons(bid, at) {
+    var b = branchById(bid);
+    if (!b) return [];
+    var all = lessonsOfBranch(bid);
+    if (at === null || at === undefined || isNaN(at)) return all;
+    var secs = subjectSections(b);
+    if (!secs) return all;
+    var sec = null;
+    secs.forEach(function (s) { if (s.at === at) sec = s; });
+    if (!sec) return all;
+    var ids = {};
+    sec.rows.forEach(function (r) { if (r.item && r.item.lesson) ids[r.item.lesson] = 1; });
+    var out = all.filter(function (l) { return ids[l.id]; });
+    return out.length ? out : all;
+  }
+
+  function examKey(bid, at) { return bid + (at === null || at === undefined || isNaN(at) ? '' : '@' + at); }
+
+  /* بيبني ورقة من بنوك أسئلة الدروس: توزيع عادل على الدروس، وترتيب مختلف لكل نموذج. */
+  async function buildExamPaper(lessons, seedNum) {
+    var rand = rng(hashStr('exam') + seedNum * 7919);
+    var pool = [];
+    for (var i = 0; i < lessons.length; i++) {
+      var L = null;
+      try { L = await getLesson(lessons[i].id); } catch (e) { L = null; }
+      if (!L || !L.quiz || !L.quiz.questions) continue;
+      L.quiz.questions.forEach(function (q) {
+        pool.push({ lid: lessons[i].id, ltitle: lessons[i].title, q: q, k: rand() });
+      });
+    }
+    pool.sort(function (a, b) { return a.k - b.k; });
+    var cap = Math.max(1, Math.ceil(EXAM_SIZE / Math.max(1, lessons.length)));
+    var count = {};
+    var picked = [];
+    pool.forEach(function (p) {
+      if (picked.length >= EXAM_SIZE) return;
+      count[p.lid] = count[p.lid] || 0;
+      if (count[p.lid] >= cap) return;
+      count[p.lid]++;
+      picked.push(p);
+    });
+    pool.forEach(function (p) {
+      if (picked.length >= EXAM_SIZE) return;
+      if (picked.indexOf(p) === -1) picked.push(p);
+    });
+    return picked.map(function (p) {
+      var idx = takeSorted(p.q.options.map(function (o, i) { return { item: i, k: rand() }; }));
+      return {
+        lid: p.lid,
+        ltitle: p.ltitle,
+        q: p.q.q,
+        options: idx.map(function (i) { return p.q.options[i]; }),
+        answer: idx.indexOf(p.q.answer),
+        why: p.q.why
+      };
+    });
+  }
+
+  async function renderExam(bid, at, seedNum) {
+    var lessons = examLessons(bid, at);
+    if (!lessons.length) return notFound();
+    var seed = (seedNum && seedNum > 0) ? seedNum : 1;
+    appEl.innerHTML = '<div class="skeleton"></div><div class="skeleton" style="margin-top:14px;height:160px"></div>';
+    var paper = await buildExamPaper(lessons, seed);
+    if (!paper.length) {
+      appEl.innerHTML = '<div class="empty">مفيش أسئلة كفاية للامتحان ده.</div>';
+      return;
+    }
+    var b = branchById(bid);
+    state.exam = { key: examKey(bid, at), bid: bid, at: at, seed: seed, paper: paper, i: 0, answers: [], scope: lessons.length };
+    var label = (at === null || at === undefined || isNaN(at)) ? (b.name || 'الامتحان') : null;
+    appEl.innerHTML =
+      '<nav class="crumbs"><a href="#/grade/' + b.grade + '">' + esc((gradeById(b.grade) || {}).name || 'الصف') + '</a><span>/</span>' +
+        '<span>امتحان شامل</span></nav>' +
+      '<h1 class="page-title">امتحان شامل' + (label ? ' · ' + esc(label) : '') + '</h1>' +
+      '<p class="page-sub">' + paper.length + ' سؤال من ' + lessons.length + ' درس · النموذج ' + seed + '</p>' +
+      '<div class="quiz-top"><div class="bar"><span id="qbar" style="width:0%"></span></div>' +
+        '<span class="quiz-count" id="qcount"></span></div>' +
+      '<div id="quizBody"></div>';
+    paintExamQuestion();
+  }
+
+  function paintExamQuestion() {
+    var ex = state.exam;
+    var item = ex.paper[ex.i];
+    var body = document.getElementById('quizBody');
+    if (!body) return;
+    document.getElementById('qbar').style.width = (ex.i / ex.paper.length * 100) + '%';
+    document.getElementById('qcount').textContent = 'سؤال ' + (ex.i + 1) + ' من ' + ex.paper.length;
+
+    var keys = ['أ', 'ب', 'ج', 'د'];
+    body.innerHTML =
+      '<h2 class="q-text">' + fmt(item.q) + '</h2>' +
+      '<p class="q-sub">' + esc(item.ltitle) + '</p>' +
+      '<div class="opts" id="opts">' + item.options.map(function (o, i) {
+        return '<button class="opt" type="button" data-i="' + i + '">' +
+          '<span class="key">' + keys[i] + '</span><span>' + fmtOpt(o) + '</span></button>';
+      }).join('') + '</div>' +
+      '<div id="feedback"></div>' +
+      '<div id="qnext" style="margin-top:16px"></div>';
+
+    var btns = document.querySelectorAll('.opt');
+    for (var i = 0; i < btns.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () { chooseExamOption(parseInt(btn.getAttribute('data-i'), 10)); });
+      })(btns[i]);
+    }
+  }
+
+  function chooseExamOption(i) {
+    var ex = state.exam;
+    var item = ex.paper[ex.i];
+    var correct = i === item.answer;
+    ex.answers.push({ correct: correct, chosen: i, item: item });
+
+    var opts = Array.prototype.slice.call(document.querySelectorAll('.opt'));
+    opts.forEach(function (btn) {
+      var idx = parseInt(btn.getAttribute('data-i'), 10);
+      btn.disabled = true;
+      if (idx === item.answer) btn.classList.add('is-correct');
+      else if (idx === i) btn.classList.add('is-wrong');
+      else btn.classList.add('is-muted');
+    });
+    document.getElementById('feedback').innerHTML =
+      '<div class="feedback ' + (correct ? 'good' : 'bad') + '">' +
+        '<b>' + (correct ? 'صح ✓' : 'الإجابة الصح: ' + fmtOpt(item.options[item.answer])) + '</b>' +
+        (item.why ? fmt(item.why) : '') + '</div>';
+
+    var last = ex.i === ex.paper.length - 1;
+    document.getElementById('qnext').innerHTML =
+      '<button class="btn btn-primary btn-block" type="button" id="nextBtn">' +
+        (last ? 'شوف النتيجة' : 'السؤال اللي بعده') + '</button>';
+    document.getElementById('nextBtn').addEventListener('click', function () {
+      if (last) return finishExam();
+      ex.i++;
+      paintExamQuestion();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.getElementById('qbar').style.width = ((ex.i + 1) / ex.paper.length * 100) + '%';
+  }
+
+  function finishExam() {
+    var ex = state.exam;
+    var total = ex.paper.length;
+    var score = ex.answers.filter(function (a) { return a.correct; }).length;
+    var pct = Math.round(score / total * 100);
+    examSave(ex.key, { best: score, total: total, at: Date.now() });
+
+    /* أضعف الدروس: اللي فيه أكتر من غلطة */
+    var wrong = {};
+    ex.answers.forEach(function (a) {
+      if (a.correct) return;
+      wrong[a.item.lid] = wrong[a.item.lid] || { title: a.item.ltitle, n: 0 };
+      wrong[a.item.lid].n++;
+    });
+    var weak = Object.keys(wrong).map(function (k) { return wrong[k]; })
+      .sort(function (a, b) { return b.n - a.n; }).slice(0, 3);
+
+    appEl.innerHTML =
+      '<h1 class="page-title">نتيجة الامتحان</h1>' +
+      '<div class="card" style="margin-top:14px;text-align:center">' +
+        '<div style="font-size:44px;font-weight:800;color:var(--accent)">' + score + ' / ' + total + '</div>' +
+        '<p style="color:var(--muted);margin:6px 0 0">' + pct + '% · النموذج ' + ex.seed + '</p>' +
+      '</div>' +
+      (weak.length
+        ? '<div class="set-block"><h2>راجع الدروس دي</h2>' + weak.map(function (w) {
+            return '<p class="set-hint" style="margin:6px 0">' + esc(w.title) + ' · ' + w.n + ' غلط</p>';
+          }).join('') + '</div>'
+        : '<div class="set-block"><h2>كل الأسئلة صح</h2><p class="set-hint">جرّب نموذج تاني بأسئلة مختلفة.</p></div>') +
+      '<div class="set-block"><h2>الأجوبة</h2>' +
+        ex.answers.map(function (a, i) {
+          return '<div style="margin:0 0 12px"><b>' + (i + 1) + '. ' + fmt(a.item.q) + '</b>' +
+            '<p class="set-hint" style="margin:4px 0">' +
+            (a.correct ? 'إجابتك صح ✓' : 'إجابتك: ' + fmtOpt(a.item.options[a.chosen]) + ' · الصح: ' + fmtOpt(a.item.options[a.item.answer])) +
+            '</p></div>';
+        }).join('') +
+      '</div>' +
+      '<div style="margin-top:16px">' +
+        '<a class="btn btn-primary btn-block" href="#/exam/' + ex.bid +
+          (ex.at === null || ex.at === undefined || isNaN(ex.at) ? '' : '/' + ex.at) + '?n=' + (ex.seed + 1) + '">نموذج تاني</a>' +
+      '</div>' +
+      '<div style="margin-top:10px"><a class="btn btn-ghost btn-block" href="#/grade/' + branchById(ex.bid).grade + '">رجوع للصف</a></div>';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function examCardHtml(bid, at, label) {
+    var lessons = examLessons(bid, at);
+    if (lessons.length < 2) return '';
+    var best = examBest(examKey(bid, at));
+    return '<a class="exam-card" href="#/exam/' + bid + (at === null || at === undefined ? '' : '/' + at) + '">' +
+        '<span class="exam-card-body">' +
+          '<span class="exam-card-title">' + esc(label) + '</span>' +
+          '<span class="exam-card-sub">' + EXAM_SIZE + ' سؤال من ' + lessons.length + ' درس · 4 نماذج مختلفة</span>' +
+        '</span>' +
+        '<span class="exam-card-best">' + (best !== null ? 'أعلى نتيجة ' + best : 'ابدأ') + '</span>' +
+      '</a>';
+  }
+
   /* ---------------- search ---------------- */
 
   function snorm(v) {
@@ -2220,6 +2437,7 @@
     if (parts[0] === 'quiz' && parts[1]) return { name: 'quiz', id: parts[1], n: qn };
     if (parts[0] === 'settings') return { name: 'settings' };
     if (parts[0] === 'downloads') return { name: 'downloads' };
+    if (parts[0] === 'exam' && parts[1]) return { name: 'exam', id: parts[1], at: (parts[2] !== undefined ? parseInt(parts[2], 10) : null), n: qn };
     if (parts[0] === 'search') return { name: 'search' };
     if (parts[0] === 'grades') return { name: 'grades' };
     if (parts[0] === 'stage' && parts[1]) return { name: 'stage', id: parts[1] };
@@ -2231,6 +2449,7 @@
   function render() {
     stopAudio();
     state.dl = null;
+    state.exam = null;
     var r = parseRoute();
     if (r.name === 'home') return renderHome();
     if (r.name === 'branch') return renderBranch(r.id);
@@ -2239,6 +2458,7 @@
     if (r.name === 'quiz') return renderQuiz(r.id, r.n);
     if (r.name === 'settings') return renderSettings();
     if (r.name === 'downloads') return renderDownloads();
+    if (r.name === 'exam') return renderExam(r.id, r.at, r.n);
     if (r.name === 'search') return renderSearch();
     if (r.name === 'grades') return renderGradeList();
     if (r.name === 'stage') return renderStageGrades(r.id);

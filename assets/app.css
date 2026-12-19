@@ -1236,3 +1236,34 @@ html[data-theme="light"] { color-scheme: light; }
 .figure.is-zoom .fig-wrap svg { width: 660px; max-width: none; height: auto; margin: 0 auto; }
 .figure.is-zoom figcaption { display: none; }
 body.fig-open { overflow: hidden; }
+
+/* ---------- الامتحان الشامل ---------- */
+.exam-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  color: inherit;
+}
+
+.exam-card:active { transform: scale(0.995); }
+.exam-card-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.exam-card-title { font-size: 16px; font-weight: 700; }
+.exam-card-sub { font-size: 13px; color: var(--muted); }
+.exam-card-best {
+  flex: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 10px;
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+.q-sub { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
