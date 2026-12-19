@@ -3784,11 +3784,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-02.json",
-   "audio": null,
-   "bytes": 24488,
-   "audioBytes": 0,
-   "jsonHash": "e133eab8e8",
-   "audioHash": ""
+   "audio": "audio/ch1-02.mp3",
+   "bytes": 24546,
+   "audioBytes": 2760456,
+   "jsonHash": "1a6fa6e1d7",
+   "audioHash": "6cb045fc43"
   },
   {
    "id": "ch1-03",
@@ -3802,11 +3802,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-03.json",
-   "audio": null,
-   "bytes": 23231,
-   "audioBytes": 0,
-   "jsonHash": "9510296bdc",
-   "audioHash": ""
+   "audio": "audio/ch1-03.mp3",
+   "bytes": 23289,
+   "audioBytes": 1749074,
+   "jsonHash": "7b817c57f3",
+   "audioHash": "2617f3d8a9"
   }
  ],
  "grades": [
