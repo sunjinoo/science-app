@@ -17,6 +17,14 @@
   var DL_KEY = 'sci.downloads.v1';
 
   function offlineCache() { return caches.open(OFFLINE_CACHE); }
+
+  /* كل رابط ملف درَس أو صوت بياخد رقم النسخة: GitHub Pages بيخلي المتصفح يخزن
+     الملفات عشر دقايق، فمن غير الرقم ده ممكن الصوت القديم أو الدرس القديم يفضل
+     ظاهر بعد النشر. الرقم بيتغير مع كل نشر. */
+  function avUrl(p) {
+    var v = self.SCI_CACHE_VERSION || '0';
+    return p + (p.indexOf('?') === -1 ? '?' : '&') + 'v=' + encodeURIComponent(v);
+  }
   function absPath(p) { return new URL(p, location.href).href; }
 
   function dlRead() {
@@ -67,8 +75,8 @@
         var id = list[i++];
         var meta = metaById(id);
         if (!meta) { dlRun.failed.push(id); dlRun.done++; tick(); return step(); }
-        var files = [absPath('./' + meta.file)];
-        if (meta.audio) files.push(absPath('./' + meta.audio));
+        var files = [absPath(avUrl('./' + meta.file))];
+        if (meta.audio) files.push(absPath(avUrl('./' + meta.audio)));
         var j = 0;
         function nextFile() {
           if (j >= files.length) {
@@ -110,8 +118,8 @@
         delete rec[id];
         var urls = [];
         if (meta) {
-          urls.push(absPath('./' + meta.file));
-          if (meta.audio) urls.push(absPath('./' + meta.audio));
+          urls.push(absPath(avUrl('./' + meta.file)));
+          if (meta.audio) urls.push(absPath(avUrl('./' + meta.audio)));
         }
         return Promise.all(urls.map(function (u) { return cache.delete(u).catch(function () {}); }));
       })).then(function () { dlWrite(rec); });
@@ -1330,7 +1338,7 @@
     if (state.lessons[id]) return state.lessons[id];
     var meta = metaById(id);
     if (!meta) return null;
-    var res = await fetch(meta.file, { cache: 'force-cache' });
+    var res = await fetch(avUrl(meta.file), { cache: 'force-cache' });
     var data = await res.json();
     state.lessons[id] = data;
     return data;
@@ -1489,7 +1497,7 @@
     });
 
     if (!hasAudio) return;
-    mountAudio(lesson.audio.src, lesson.audio.label, function onEnd() {
+    mountAudio(avUrl(lesson.audio.src), lesson.audio.label, function onEnd() {
       if (!isUnlocked(lesson.id)) {
         unlock(lesson.id);
         toast('خلصت الشرح، الامتحان اتفتح');
