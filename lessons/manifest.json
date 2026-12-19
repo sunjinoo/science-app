@@ -2641,7 +2641,7 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/is1-01.json",
-   "audio": "audio/is1-01.mp3"
+   "audio": null
   },
   {
    "id": "is1-02",
