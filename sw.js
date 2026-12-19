@@ -1,20 +1,20 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=81');
+importScripts('./assets/version.js?v=82');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline-v1';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v81';
+const BUILD_STAMP = 'v82';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=81',
-  './assets/version.js?v=81',
-  './assets/app.js?v=81',
+  './assets/app.css?v=82',
+  './assets/version.js?v=82',
+  './assets/app.js?v=82',
   './lessons/manifest.json',
   './lessons/search.json',
   './icon.svg',
@@ -102,6 +102,26 @@ self.addEventListener('fetch', (event) => {
      عشان الصفحة تعرف إن في نسخة جديدة بدل ما تقرا version.js القديمة من الكاش. */
   if (url.searchParams.has('__fresh')) {
     event.respondWith(fetch(new Request(url.href, { cache: 'no-store' })));
+    return;
+  }
+
+  /* قائمة الدروس والبحث بيتجيبوا من الشبكة الأول دايمًا: لو المانيفست اتخزن وقت
+     نشر لسه ما خلصش، الدرس الجديد يفضل ظاهر من غير صوته لحد النشر اللي بعده. */
+  if (/\/(manifest|search)\.json$/.test(url.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      try {
+        const res = await fetch(new Request(url.href, { cache: 'no-store' }));
+        if (res && res.status === 200) {
+          try { await cache.put(url.href, res.clone()); } catch (e) {}
+        }
+        return res;
+      } catch (e) {
+        const hit = await cache.match(url.href, { ignoreVary: true });
+        if (hit) return hit;
+        throw e;
+      }
+    })());
     return;
   }
 
