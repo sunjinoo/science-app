@@ -1188,6 +1188,7 @@ html[data-theme="light"] { color-scheme: light; }
 
 /* ---------- تكبير الرسمة ---------- */
 .fig-btn {
+  color: inherit;
   display: block;
   width: 100%;
   margin: 0;
@@ -1231,7 +1232,7 @@ html[data-theme="light"] { color-scheme: light; }
   padding: 16px;
 }
 
-.figure.is-zoom .fig-wrap { width: auto; }
+.figure.is-zoom .fig-wrap { width: auto; color: #eef4fb; }
 .figure.is-zoom .fig-wrap svg { width: 660px; max-width: none; height: auto; }
 .figure.is-zoom figcaption { display: none; }
 body.fig-open { overflow: hidden; }
