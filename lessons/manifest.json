@@ -3821,11 +3821,11 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ch1-04.json",
-   "audio": null,
-   "bytes": 19183,
-   "audioBytes": 0,
-   "jsonHash": "a27f57706c",
-   "audioHash": ""
+   "audio": "audio/ch1-04.mp3",
+   "bytes": 19241,
+   "audioBytes": 1549670,
+   "jsonHash": "1d13969ebe",
+   "audioHash": "596d308000"
   }
  ],
  "grades": [
