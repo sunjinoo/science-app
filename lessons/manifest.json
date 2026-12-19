@@ -777,7 +777,8 @@
      "lesson": "ph1-15"
     },
     {
-     "title": "الموجات الجيبية"
+     "title": "الموجات الجيبية",
+     "lesson": "ph1-16"
     },
     {
      "title": "تداخل الموجات والموجات الموقوفة"
@@ -3041,6 +3042,20 @@
    "pool": 12,
    "pass": 7,
    "file": "lessons/ph1-15.json",
+   "audio": null
+  },
+  {
+   "id": "ph1-16",
+   "branch": "s2b-t1",
+   "order": 16,
+   "title": "الموجات الجيبية",
+   "subtitle": "الفصل الثاني: الحركة الاهتزازية والموجات",
+   "level": "الثانية بكالوريا",
+   "minutes": 34,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/ph1-16.json",
    "audio": null
   }
  ],
