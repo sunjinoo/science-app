@@ -749,7 +749,8 @@
      "lesson": "is1-03"
     },
     {
-     "title": "المحاليل المائية وخواصها"
+     "title": "المحاليل المائية وخواصها",
+     "lesson": "is1-04"
     },
     {
      "title": "الأهمية البيولوجية للماء"
@@ -2771,6 +2772,20 @@
    "pass": 7,
    "file": "lessons/is1-03.json",
    "audio": "audio/is1-03.mp3"
+  },
+  {
+   "id": "is1-04",
+   "branch": "s1-t1",
+   "order": 4,
+   "title": "المحاليل المائية وخواصها",
+   "subtitle": "إيه اللي بيحصل للمية لما يدوب فيها ملح؟",
+   "level": "الأول الثانوي",
+   "minutes": 17,
+   "questions": 10,
+   "pool": 12,
+   "pass": 7,
+   "file": "lessons/is1-04.json",
+   "audio": "audio/is1-04.mp3"
   }
  ],
  "grades": [
