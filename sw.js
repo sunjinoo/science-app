@@ -1,20 +1,20 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=83');
+importScripts('./assets/version.js?v=84');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline-v1';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v83';
+const BUILD_STAMP = 'v84';
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=83',
-  './assets/version.js?v=83',
-  './assets/app.js?v=83',
+  './assets/app.css?v=84',
+  './assets/version.js?v=84',
+  './assets/app.js?v=84',
   './lessons/manifest.json',
   './lessons/search.json',
   './icon.svg',
@@ -105,9 +105,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  /* قائمة الدروس والبحث بيتجيبوا من الشبكة الأول دايمًا: لو المانيفست اتخزن وقت
-     نشر لسه ما خلصش، الدرس الجديد يفضل ظاهر من غير صوته لحد النشر اللي بعده. */
-  if (/\/(manifest|search)\.json$/.test(url.pathname)) {
+  /* كل ملفات الدروس وقائمة الدروس بيتجيبوا من الشبكة الأول دايمًا، والكاش هو
+     الاحتياطي وقت انقطاع النت. السبب: لو الملف اتخزن وقت نشر لسه ما خلصش،
+     النسخة القديمة تفضل ظاهرة لحد النشر اللي بعده. */
+  if (/\/lessons\/[^/]+\.json$/.test(url.pathname)) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE);
       try {
