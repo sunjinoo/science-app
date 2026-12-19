@@ -2062,8 +2062,32 @@
     if (FIGURES[type]) { try { svg = FIGURES[type](spec); } catch (e) { svg = ''; } }
     var cap = fig.caption || spec.caption || '';
     if (!svg && !cap) return '';
-    return '<figure class="figure">' + (svg ? '<div class="fig-wrap">' + svg + '</div>' : '') +
+    return '<figure class="figure">' + (svg
+      ? '<button class="fig-btn" type="button" aria-label="كبّر الرسمة"><span class="fig-wrap">' + svg + '</span>' +
+        '<span class="fig-zoom-icon" aria-hidden="true">+</span></button>'
+      : '') +
       (cap ? '<figcaption>' + esc(cap) + '</figcaption>' : '') + '</figure>';
+  }
+
+  /* الرسمة بتتفتح بحجم كامل بالضغط عليها، وتتقفل بالضغط تاني أو بـEsc. */
+  function bindFigZoom() {
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      var btn = t && t.closest ? t.closest('.fig-btn') : null;
+      if (!btn) return;
+      var fig = btn.closest('.figure');
+      if (!fig) return;
+      e.preventDefault();
+      var open = fig.classList.toggle('is-zoom');
+      document.body.classList.toggle('fig-open', open);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var f = document.querySelector('.figure.is-zoom');
+      if (!f) return;
+      f.classList.remove('is-zoom');
+      document.body.classList.remove('fig-open');
+    });
   }
 
   /* ---------------- search ---------------- */
@@ -2244,6 +2268,7 @@
     applySize();
     bindTheme();
     registerSW();
+    bindFigZoom();
     try {
       var res = await fetch('lessons/manifest.json', { cache: 'no-cache' });
       state.manifest = await res.json();
