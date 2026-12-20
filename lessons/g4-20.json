@@ -221,5 +221,17 @@
     "why": "ده ملخص الدرس."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "هاتف بالخيط: كوبان وخيط مشدود بينهما.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"70\" width=\"580\" height=\"190\" rx=\"10\" fill=\"#f7f9fb\" stroke=\"#c9d3dc\" stroke-width=\"2\"/><path d=\"M 150 190 L 130 230 L 220 230 L 200 190 Z\" fill=\"#e8f1f8\" stroke=\"#2f6db0\" stroke-width=\"2\"/><path d=\"M 500 190 L 480 230 L 570 230 L 550 190 Z\" fill=\"#e8f1f8\" stroke=\"#2f6db0\" stroke-width=\"2\"/><line x1=\"175\" y1=\"190\" x2=\"525\" y2=\"190\" stroke=\"#8a97a3\" stroke-width=\"3\"/><text x=\"350\" y=\"160\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4a5560\" font-weight=\"700\">خيط مشدود</text><circle cx=\"250\" cy=\"190\" r=\"5\" fill=\"#2f6db0\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"350\" cy=\"190\" r=\"5\" fill=\"#2f6db0\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"450\" cy=\"190\" r=\"5\" fill=\"#2f6db0\" stroke=\"none\" stroke-width=\"0\"/><text x=\"175\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#2f6db0\">كوب</text><text x=\"525\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#2f6db0\">كوب</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">الصوت بيمشي من كوب للخيط للكوب التاني، والخيط المشدود بينقله أحسن</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "مقارنة انتقال الصوت في خيط مشدود وخيط مرتخي.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"370\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#fdecec\" stroke=\"#d98b8b\" stroke-width=\"2\"/><rect x=\"60\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#eef4e6\" stroke=\"#8fbf6a\" stroke-width=\"2\"/><text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4d7a2a\" font-weight=\"700\">خيط مشدود</text><line x1=\"90\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#8a97a3\" stroke-width=\"3\"/><line x1=\"110\" y1=\"140\" x2=\"290\" y2=\"140\" stroke=\"#2f6db0\" stroke-width=\"2.5\"/><path d=\"M 280.8 143.9 L 290 140 L 280.8 136.1\" fill=\"none\" stroke=\"#2f6db0\" stroke-width=\"2.5\"/><text x=\"195\" y=\"222\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#4d7a2a\">الصوت بيوصل</text><text x=\"505\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#a33\" font-weight=\"700\">خيط مرتخي</text><path d=\"M 400 160 q 52 40 104 0 q 52 -40 104 0\" fill=\"none\" stroke=\"#8a97a3\" stroke-width=\"3\"/><text x=\"505\" y=\"222\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#a33\">الصوت بيضعف</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">لو الخيط ارتخى، الاهتزاز بيضعف والصوت ممكن ما يوصلش</text></svg>"
+  }
+ ]
 }

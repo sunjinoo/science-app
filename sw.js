@@ -1,12 +1,12 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=195');
+importScripts('./assets/version.js?v=196');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v195';
+const BUILD_STAMP = 'v196';
 
 /* الصوت بيتخدم من GitHub Pages حتى لو الموقع نفسه على استضافة تانية (surge).
    الدومين ده هو الوحيد المسموح نتدخّل فيه من بره أصل الموقع، وبس لملفات الصوت. */
@@ -17,9 +17,9 @@ const AUDIO_PREFIX = '/science-app/audio/';
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=195',
-  './assets/version.js?v=195',
-  './assets/app.js?v=195',
+  './assets/app.css?v=196',
+  './assets/version.js?v=196',
+  './assets/app.js?v=196',
   './lessons/manifest.json',
   './lessons/search.json',
   './icon.svg',

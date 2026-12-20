@@ -217,5 +217,17 @@
     "why": "حركة الورقة مقياس بصري للاهتزاز."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "مقارنة اهتزاز صغير بصوت منخفض باهتزاز كبير بصوت عالي.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"370\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#fdf3e0\" stroke=\"#d8b45a\" stroke-width=\"2\"/><rect x=\"60\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#eef4e6\" stroke=\"#8fbf6a\" stroke-width=\"2\"/><text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4d7a2a\" font-weight=\"700\">ضربة خفيفة</text><line x1=\"90\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><path d=\"M 90 170 q 26 -10 52 0 q 26 10 52 0 q 26 -10 52 0 q 26 10 52 0\" fill=\"none\" stroke=\"#2f6db0\" stroke-width=\"2\"/><text x=\"195\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">اهتزاز صغير</text><text x=\"195\" y=\"244\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#4d7a2a\">صوت منخفض</text><text x=\"505\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#8a6d1f\" font-weight=\"700\">ضربة قوية</text><line x1=\"400\" y1=\"170\" x2=\"610\" y2=\"170\" stroke=\"#8a5a2b\" stroke-width=\"4\"/><path d=\"M 400 170 q 26 -40 52 0 q 26 40 52 0 q 26 -40 52 0 q 26 40 52 0\" fill=\"none\" stroke=\"#2f6db0\" stroke-width=\"2\"/><text x=\"505\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">اهتزاز كبير</text><text x=\"505\" y=\"244\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#8a6d1f\">صوت عالي</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">كل ما الاهتزاز يكبر، شدة الصوت تزيد والصوت يبقى أعلى</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "شريط مطاطي مشدود بين دعامتين يُنقر برفق وبقوة.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"70\" width=\"580\" height=\"190\" rx=\"10\" fill=\"#f7f9fb\" stroke=\"#c9d3dc\" stroke-width=\"2\"/><line x1=\"120\" y1=\"110\" x2=\"120\" y2=\"230\" stroke=\"#8a97a3\" stroke-width=\"4\"/><line x1=\"580\" y1=\"110\" x2=\"580\" y2=\"230\" stroke=\"#8a97a3\" stroke-width=\"4\"/><path d=\"M 120 150 q 230 -18 460 0\" fill=\"none\" stroke=\"#8a5a2b\" stroke-width=\"3\"/><circle cx=\"350\" cy=\"142\" r=\"10\" fill=\"#8a5a2b\" stroke=\"none\" stroke-width=\"0\"/><text x=\"350\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#6b441f\" font-weight=\"700\">شريط مشدود</text><text x=\"350\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#4a5560\">نقرة خفيفة → صوت منخفض، نقرة قوية → صوت عالي</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">بنقر الشريط برفق مرة وبقوة مرة، ونقارن شدة الصوت</text></svg>"
+  }
+ ]
 }

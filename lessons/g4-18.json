@@ -221,5 +221,17 @@
     "why": "الاهتزاز بيصدر الصوت."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "جسم يهتز فتنتقل موجات في الهوا حتى تصل للأذن.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><line x1=\"60\" y1=\"250\" x2=\"640\" y2=\"250\" stroke=\"#c9a06a\" stroke-width=\"4\"/><path d=\"M 130 250 L 130 130\" fill=\"#8a5a2b\" stroke=\"#6b441f\" stroke-width=\"5\"/><path d=\"M 130 150 q 40 -20 70 0\" fill=\"#8a5a2b\" stroke=\"#6b441f\" stroke-width=\"4\"/><circle cx=\"200\" cy=\"150\" r=\"10\" fill=\"#8a5a2b\" stroke=\"none\" stroke-width=\"0\"/><path d=\"M 246 124 a 26 26 0 0 1 0 52\" fill=\"none\" stroke=\"#4a90b8\" stroke-width=\"2\"/><path d=\"M 264 106 a 44 44 0 0 1 0 88\" fill=\"none\" stroke=\"#4a90b8\" stroke-width=\"2\"/><path d=\"M 282 88 a 62 62 0 0 1 0 124\" fill=\"none\" stroke=\"#4a90b8\" stroke-width=\"2\"/><text x=\"140\" y=\"286\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b441f\" font-weight=\"700\">جسم بيهتز</text><path d=\"M 600 116 q -26 -26 -54 -12 q -26 14 -20 40 q 4 20 22 26 q 10 4 6 16 q -6 14 -22 10\" fill=\"#f0c9a0\" stroke=\"#c9a06a\" stroke-width=\"3\"/><path d=\"M 566 128 q -14 10 -6 26\" fill=\"none\" stroke=\"#c9a06a\" stroke-width=\"2\"/><text x=\"540\" y=\"286\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#8a6d1f\" font-weight=\"700\">الأذن</text><text x=\"380\" y=\"150\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4a90b8\" font-weight=\"700\">الهوا بيهتز</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">الجسم لما يهتز، بيهزّ الهوا حواليه، والاهتزاز بيوصل لوداننا</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "إيد على الحلق بتحس بالاهتزاز وقت الكلام والسكون وقت السكوت.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"70\" width=\"580\" height=\"190\" rx=\"10\" fill=\"#fdf3e0\" stroke=\"#d8b45a\" stroke-width=\"2\"/><path d=\"M 250 220 q 0 -70 0 -100\" fill=\"#f0c9a0\" stroke=\"#c9a06a\" stroke-width=\"22\"/><circle cx=\"250\" cy=\"110\" r=\"30\" fill=\"#f0c9a0\" stroke=\"#c9a06a\" stroke-width=\"3\"/><path d=\"M 232 100 q 18 -12 36 0\" fill=\"#c9a06a\" stroke=\"2\" stroke-width=\"2\"/><text x=\"250\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#8a6d1f\" font-weight=\"700\">إيد على الحلق</text><path d=\"M 400 150 q 12 -14 24 0 q 12 14 24 0 q 12 -14 24 0\" fill=\"none\" stroke=\"#2f6db0\" stroke-width=\"2.5\"/><text x=\"440\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#2f6db0\">بتحس بالاهتزاز</text><line x1=\"470\" y1=\"150\" x2=\"540\" y2=\"150\" stroke=\"#8a97a3\" stroke-width=\"3\"/><text x=\"560\" y=\"250\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">ولما تسكت: سكون</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">الصوت بيطلع من الاهتزاز، ولما الاهتزاز يقف الصوت يقف</text></svg>"
+  }
+ ]
 }

@@ -225,5 +225,17 @@
     "why": "التركيز بيولّد حرارة مؤذية."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "عدسة مكبرة تجمع أشعة الشمس في نقطة صغيرة ساطعة على ورقة.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><circle cx=\"90\" cy=\"70\" r=\"30\" fill=\"#f2c14e\" stroke=\"#e0a83a\" stroke-width=\"2\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"150\" stroke=\"#e0a83a\" stroke-width=\"2\"/><path d=\"M 191.2 145.2 L 200 150 L 197.3 140.4\" fill=\"none\" stroke=\"#e0a83a\" stroke-width=\"2\"/><line x1=\"220\" y1=\"100\" x2=\"260\" y2=\"150\" stroke=\"#e0a83a\" stroke-width=\"2\"/><path d=\"M 251.2 145.2 L 260 150 L 257.3 140.4\" fill=\"none\" stroke=\"#e0a83a\" stroke-width=\"2\"/><line x1=\"280\" y1=\"100\" x2=\"320\" y2=\"150\" stroke=\"#e0a83a\" stroke-width=\"2\"/><path d=\"M 311.2 145.2 L 320 150 L 317.3 140.4\" fill=\"none\" stroke=\"#e0a83a\" stroke-width=\"2\"/><line x1=\"340\" y1=\"100\" x2=\"380\" y2=\"150\" stroke=\"#e0a83a\" stroke-width=\"2\"/><path d=\"M 371.2 145.2 L 380 150 L 377.3 140.4\" fill=\"none\" stroke=\"#e0a83a\" stroke-width=\"2\"/><line x1=\"400\" y1=\"100\" x2=\"440\" y2=\"150\" stroke=\"#e0a83a\" stroke-width=\"2\"/><path d=\"M 431.2 145.2 L 440 150 L 437.3 140.4\" fill=\"none\" stroke=\"#e0a83a\" stroke-width=\"2\"/><ellipse cx=\"330\" cy=\"165\" rx=\"60\" ry=\"16\" fill=\"#cfe6f5\" stroke=\"#4a90b8\" stroke-width=\"3\"/><path d=\"M 270 165 L 330 240 M 390 165 L 330 240\" fill=\"#9cc3e0\" stroke=\"2\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"244\" r=\"7\" fill=\"#e0684f\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"200\" y1=\"262\" x2=\"470\" y2=\"262\" stroke=\"#8a97a3\" stroke-width=\"5\"/><text x=\"330\" y=\"296\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#b24632\" font-weight=\"700\">نقطة صغيرة شديدة السطوع</text><text x=\"330\" y=\"84\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#8a6d1f\">أشعة الشمس</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">العدسة بتجمع ضوء الشمس في نقطة واحدة، فالنقطة بتبقى أسخن</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "مقارنة نقطة ضوء صغيرة ساطعة بنقطة كبيرة أقل سطوعا.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"370\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#e6f2f7\" stroke=\"#4a90b8\" stroke-width=\"2\"/><rect x=\"60\" y=\"70\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#e6f2f7\" stroke=\"#4a90b8\" stroke-width=\"2\"/><text x=\"195\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#2b6a8c\" font-weight=\"700\">نقطة صغيرة</text><circle cx=\"195\" cy=\"175\" r=\"10\" fill=\"#fff2c4\" stroke=\"#e0a83a\" stroke-width=\"3\"/><text x=\"195\" y=\"232\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#b24632\">سخونة أعلى</text><text x=\"505\" y=\"98\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#2b6a8c\" font-weight=\"700\">نقطة كبيرة</text><circle cx=\"505\" cy=\"175\" r=\"32\" fill=\"#fff2c4\" stroke=\"#e0a83a\" stroke-width=\"3\"/><text x=\"505\" y=\"232\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">سخونة أقل</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">كل ما النقطة تصغر، السطوع والحرارة فيها يزيدوا</text></svg>"
+  }
+ ]
 }
