@@ -3894,9 +3894,9 @@
    "pass": 9,
    "file": "lessons/ph2-05.json",
    "audio": "audio/ph2-05.mp3",
-   "bytes": 37828,
+   "bytes": 37821,
    "audioBytes": 4336893,
-   "jsonHash": "d9d44028dd",
+   "jsonHash": "280cc2706a",
    "audioHash": "67e790e0f1"
   },
   {
@@ -3912,9 +3912,9 @@
    "pass": 9,
    "file": "lessons/ph2-06.json",
    "audio": "audio/ph2-06.mp3",
-   "bytes": 34106,
+   "bytes": 34354,
    "audioBytes": 4412126,
-   "jsonHash": "ea62f367eb",
+   "jsonHash": "03c386b15a",
    "audioHash": "cb7ab823b6"
   },
   {
