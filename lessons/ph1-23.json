@@ -43,7 +43,7 @@
  "steps": [
   {
    "title": "اكتب المعادلة قبل التعويض",
-   "detail": "⁦Δy = λD/d⁩، وأعد ترتيبها حسب المطلوب: ⁦λ = dΔy/D⁩ أو ⁦D = dΔy/λ.⁩"
+   "detail": "⁦Δy = λD/d⁩، وأعد ترتيبها حسب المطلوب: ⁦λ = dΔy/D⁩، أو بعد إعادة الترتيب ⁦D = dΔy/λ⁩"
   },
   {
    "title": "وحّد الوحدات",
@@ -294,7 +294,7 @@
   },
   {
    "title": "هندسة فرق المسار بين الشقين",
-   "alt": "شقان ⁦S1⁩ و ⁦S2⁩ المسافة بينهما ⁦d⁩، وشاشة على بعد ⁦D⁩، ونقطة ⁦P⁩ على الشاشة على ارتفاع ⁦x⁩ من المركز ⁦O⁩، والشعاعان من الشقين إلى ⁦P⁩، مع توضيح أن فرق المسار يساوي تقريبًا ⁦x⁩ في ⁦d⁩ على ⁦D⁩",
+   "alt": "شقان، الأول ⁦S1⁩ والثاني ⁦S2⁩ المسافة بينهما ⁦d⁩، وشاشة على بعد ⁦D⁩، ونقطة ⁦P⁩ على الشاشة على ارتفاع ⁦x⁩ من المركز ⁦O⁩، والشعاعان من الشقين إلى ⁦P⁩، مع توضيح أن فرق المسار يساوي تقريبًا ⁦x⁩ في ⁦d⁩ على ⁦D⁩",
    "after": 9,
    "svg": "<svg viewBox=\"0 0 680 380\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" direction=\"rtl\" style=\"color:inherit\">\n  <text x=\"340\" y=\"26\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">هندسة فرق المسار بين الشقين</text>\n  <path d=\"M90 60v260M90 60h560M90 320h560\" stroke-width=\"1.2\" stroke-dasharray=\"6 5\"/>\n  <circle cx=\"90\" cy=\"130\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"70\" y=\"126\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">S₁</text>\n  <circle cx=\"90\" cy=\"200\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"70\" y=\"196\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">S₂</text>\n  <path d=\"M112 130v70\" stroke-width=\"1.4\"/>\n  <text x=\"124\" y=\"170\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">d</text>\n  <circle cx=\"600\" cy=\"110\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"612\" y=\"104\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">P</text>\n  <circle cx=\"600\" cy=\"200\" r=\"5\" fill=\"currentColor\"/>\n  <text x=\"612\" y=\"204\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">O</text>\n  <path d=\"M600 110v90\" stroke-width=\"1.4\"/>\n  <text x=\"586\" y=\"160\" font-size=\"13\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">x</text>\n  <path d=\"M90 130L600 110M90 200L600 110\" stroke-width=\"2\"/>\n  <path d=\"M90 320h510\" stroke-width=\"1.6\"/>\n  <text x=\"345\" y=\"342\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">D</text>\n  <path d=\"M340 200L600 110\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <text x=\"470\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">S₁P</text>\n  <text x=\"330\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" direction=\"ltr\">S₂P</text>\n  <text x=\"340\" y=\"374\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">فرق المسار Δ يساوي تقريبًا x·d ÷ D عندما تكون x و d أصغر بكثير من D</text>\n</svg>"
   }
