@@ -229,5 +229,17 @@
     "why": "البرسيم نبات زراعي."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "تصنيف الكائنات حسب اللون إلى مجموعة حمراء ومجموعة خضراء.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"360\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#eef4e6\" stroke=\"#8fbf6a\" stroke-width=\"2\"/><rect x=\"60\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#fdecec\" stroke=\"#d98b8b\" stroke-width=\"2\"/><text x=\"200\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#a33\" font-weight=\"700\">المجموعة الحمراء</text><circle cx=\"130\" cy=\"150\" r=\"22\" fill=\"#d9534f\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"200\" cy=\"150\" r=\"22\" fill=\"#d9534f\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"270\" cy=\"150\" r=\"22\" fill=\"#d9534f\" stroke=\"none\" stroke-width=\"0\"/><text x=\"200\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#a33\">لون واحد</text><text x=\"500\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#4d7a2a\" font-weight=\"700\">المجموعة الخضراء</text><circle cx=\"430\" cy=\"150\" r=\"22\" fill=\"#7fb069\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"500\" cy=\"150\" r=\"22\" fill=\"#7fb069\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"570\" cy=\"150\" r=\"22\" fill=\"#7fb069\" stroke=\"none\" stroke-width=\"0\"/><text x=\"500\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4d7a2a\">لون واحد</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">التصنيف باللون: بنحط اللي لونه واحد في مجموعة</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "تصنيف نفس الكائنات حسب الشكل إلى مدوّر وطويل.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"360\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#fff8e6\" stroke=\"#d8b45a\" stroke-width=\"2\"/><rect x=\"60\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#e8f1f8\" stroke=\"#2f6db0\" stroke-width=\"2\"/><text x=\"200\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#2f6db0\" font-weight=\"700\">مدوّر</text><circle cx=\"140\" cy=\"150\" r=\"26\" fill=\"#9cc3e0\" stroke=\"none\" stroke-width=\"0\"/><circle cx=\"260\" cy=\"150\" r=\"26\" fill=\"#9cc3e0\" stroke=\"none\" stroke-width=\"0\"/><text x=\"200\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#2f6db0\">شكل مدوّر</text><text x=\"500\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#8a6d1f\" font-weight=\"700\">طويل</text><rect x=\"418\" y=\"120\" width=\"24\" height=\"60\" rx=\"6\" fill=\"#f0d08a\" stroke=\"#c8a34f\" stroke-width=\"1.5\"/><rect x=\"488\" y=\"120\" width=\"24\" height=\"60\" rx=\"6\" fill=\"#f0d08a\" stroke=\"#c8a34f\" stroke-width=\"1.5\"/><rect x=\"558\" y=\"120\" width=\"24\" height=\"60\" rx=\"6\" fill=\"#f0d08a\" stroke=\"#c8a34f\" stroke-width=\"1.5\"/><text x=\"500\" y=\"220\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#8a6d1f\">شكل طويل</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">نفس الكائنات، لكن التصنيف المرة دي بالشكل مش باللون</text></svg>"
+  }
+ ]
 }

@@ -221,5 +221,12 @@
     "why": "التوافق بين التكيف والمكان هو القانون."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "مقارنة بين موطن صحراوي وموطن مائي والكائنات في كل منهما.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"360\" y=\"60\" width=\"300\" height=\"200\" rx=\"10\" fill=\"#e6f2f7\" stroke=\"#4a90b8\" stroke-width=\"2\"/><rect x=\"40\" y=\"60\" width=\"300\" height=\"200\" rx=\"10\" fill=\"#fdf3e0\" stroke=\"#d8b45a\" stroke-width=\"2\"/><text x=\"190\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#8a6d1f\" font-weight=\"700\">موطن صحراوي</text><path d=\"M 70 220 q 60 -50 120 0 q 60 30 120 0\" fill=\"#edd9a8\" stroke=\"#c8a34f\" stroke-width=\"2\"/><path d=\"M 150 200 q -10 -60 0 -80 M 150 140 q 20 -10 26 6\" fill=\"#4d7a2a\" stroke=\"#3c5f20\" stroke-width=\"4\"/><text x=\"190\" y=\"244\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#8a6d1f\">حرارة وجفاف</text><text x=\"510\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#2b6a8c\" font-weight=\"700\">موطن مائي</text><path d=\"M 380 180 q 30 -16 60 0 q 30 16 60 0 q 30 -16 60 0 q 30 16 60 0\" fill=\"none\" stroke=\"#4a90b8\" stroke-width=\"2.5\"/><ellipse cx=\"510\" cy=\"205\" rx=\"26\" ry=\"11\" fill=\"#7fb2cf\" stroke=\"none\" stroke-width=\"0\"/><text x=\"510\" y=\"244\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#2b6a8c\">ماء طول الوقت</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">الموطن هو المكان اللي الكائن بيعيش فيه، ولكل موطن كائناته</text></svg>"
+  }
+ ]
 }

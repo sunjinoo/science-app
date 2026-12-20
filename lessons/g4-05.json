@@ -221,5 +221,17 @@
     "why": "اليربوع من حيوانات الصحراء."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "نبات صحراوي بجذور عميقة وأوراق صغيرة لتقليل فقد الماء.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"70\" width=\"580\" height=\"200\" rx=\"10\" fill=\"#fdf3e0\" stroke=\"#d8b45a\" stroke-width=\"2\"/><path d=\"M 62 200 L 638 200 L 638 268 L 62 268 Z\" fill=\"#edd9a8\" stroke=\"#c8a34f\" stroke-width=\"1.5\"/><path d=\"M 300 200 L 300 118\" fill=\"#4d7a2a\" stroke=\"#3c5f20\" stroke-width=\"6\"/><path d=\"M 300 140 q -46 -6 -62 8 M 300 166 q 46 -6 62 8\" fill=\"#4d7a2a\" stroke=\"#3c5f20\" stroke-width=\"4\"/><path d=\"M 300 200 q -30 18 -40 44 M 300 200 L 300 252 M 300 200 q 30 18 40 44\" fill=\"#8a5a2b\" stroke=\"#6b441f\" stroke-width=\"3\"/><text x=\"470\" y=\"130\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#3c5f20\">أوراق صغيرة شوكية</text><text x=\"170\" y=\"240\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#6b441f\">جذور عميقة</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">النبات الصحراوي بيقلل فقد الماء ويوصل لجذور بعيدة عن الحرارة</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "مقارنة بين حيوان صحراوي نهارًا مختبئ وآخر ينشط ليلًا.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"360\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#eef4e6\" stroke=\"#8fbf6a\" stroke-width=\"2\"/><rect x=\"60\" y=\"60\" width=\"280\" height=\"200\" rx=\"10\" fill=\"#e8f1f8\" stroke=\"#2f6db0\" stroke-width=\"2\"/><text x=\"200\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#2f6db0\" font-weight=\"700\">بالنهار</text><circle cx=\"200\" cy=\"140\" r=\"26\" fill=\"#f2c14e\" stroke=\"none\" stroke-width=\"0\"/><text x=\"200\" y=\"205\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#2f6db0\">بيختبي في الجحور</text><text x=\"200\" y=\"232\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">الحيوان الصحراوي</text><text x=\"500\" y=\"92\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#4d7a2a\" font-weight=\"700\">بالليل</text><path d=\"M 500 120 a 26 26 0 1 0 1 0\" fill=\"#cfd6dd\" stroke=\"#8a97a3\" stroke-width=\"2\"/><text x=\"500\" y=\"205\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"13\" fill=\"#4d7a2a\">بينشط ويدور على الأكل</text><text x=\"500\" y=\"232\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#6b7783\">ونشاطه الليلي</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">النشاط الليلي بيحمي الحيوان من حرارة الشمس</text></svg>"
+  }
+ ]
 }

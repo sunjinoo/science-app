@@ -30,6 +30,16 @@
   }
   function absPath(p) { return new URL(p, location.href).href; }
 
+  /* أصل الصوت الوحيد: الصوت بيتخدم من GitHub Pages مهما كان الموقع نفسه مستضاف
+     فين (CORS مفتوح هناك)، لأن حجم الصوت أكبر من سقف استضافة الموقع. لو حبيت
+     تغيّر مكان الصوت، ده المكان الوحيد اللي بيتغيّر. */
+  var AUDIO_BASE = 'https://sunjinoo.github.io/science-app/audio/';
+  function audioPath(p) {
+    var s = String(p || '');
+    return AUDIO_BASE + s.slice(s.lastIndexOf('/') + 1);
+  }
+  function audioUrl(p) { return avUrl(audioPath(p)); }
+
   function dlRead() {
     try {
       var o = JSON.parse(localStorage.getItem(DL_KEY) || '{}') || {};
@@ -85,7 +95,7 @@
         /* كل ملف ليه مفتاح ثابت (من غير رقم نسخة) عشان يعيش بعد التحديث،
            وبصمة محتوى عشان نعرف هل اتغير فعلاً ولا لأ. */
         var files = [{ key: absPath('./' + meta.file), url: absPath(avUrl('./' + meta.file)), hash: meta.jsonHash || '' }];
-        if (meta.audio) files.push({ key: absPath('./' + meta.audio), url: absPath(avUrl('./' + meta.audio)), hash: meta.audioHash || '' });
+        if (meta.audio) files.push({ key: audioPath(meta.audio), url: audioUrl(meta.audio), hash: meta.audioHash || '' });
         var old = rec[id] || {};
         var j = 0;
         function nextFile() {
@@ -143,7 +153,7 @@
         var urls = [];
         if (meta) {
           urls.push(absPath('./' + meta.file));
-          if (meta.audio) urls.push(absPath('./' + meta.audio));
+          if (meta.audio) urls.push(audioPath(meta.audio));
         }
         return Promise.all(urls.map(function (u) { return cache.delete(u).catch(function () {}); }));
       })).then(function () { dlWrite(rec); });
@@ -1557,7 +1567,7 @@
     });
 
     if (!hasAudio) return;
-    mountAudio(avUrl(lesson.audio.src), lesson.audio.label, function onEnd() {
+    mountAudio(audioUrl(lesson.audio.src), lesson.audio.label, function onEnd() {
       if (!isUnlocked(lesson.id)) {
         unlock(lesson.id);
         toast('خلصت الشرح، الامتحان اتفتح');
