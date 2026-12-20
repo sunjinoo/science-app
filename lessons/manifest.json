@@ -1098,13 +1098,16 @@
      "lesson": "ch4-09"
     },
     {
-     "title": "الإسترات"
+     "title": "الإسترات",
+     "lesson": "ch4-10"
     },
     {
-     "title": "الدهون والزيوت والصابون"
+     "title": "الدهون والزيوت والصابون",
+     "lesson": "ch4-11"
     },
     {
-     "title": "الهيدروكربونات الأروماتية"
+     "title": "الهيدروكربونات الأروماتية",
+     "lesson": "ch4-12"
     },
     {
      "title": "الفينولات والأحماض الكربوكسيلية الأروماتية"
@@ -4624,6 +4627,60 @@
    "audioBytes": 2812178,
    "jsonHash": "5c8e80d654",
    "audioHash": "757d45f900"
+  },
+  {
+   "id": "ch4-10",
+   "branch": "s2b-t1",
+   "order": 70,
+   "title": "الإسترات",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-10.json",
+   "audio": "audio/ch4-10.mp3",
+   "bytes": 26721,
+   "audioBytes": 2210945,
+   "jsonHash": "b496f878c8",
+   "audioHash": "11608ae920"
+  },
+  {
+   "id": "ch4-11",
+   "branch": "s2b-t1",
+   "order": 71,
+   "title": "الدهون والزيوت والصابون",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-11.json",
+   "audio": "audio/ch4-11.mp3",
+   "bytes": 30142,
+   "audioBytes": 3343822,
+   "jsonHash": "b490324723",
+   "audioHash": "36248a5625"
+  },
+  {
+   "id": "ch4-12",
+   "branch": "s2b-t1",
+   "order": 72,
+   "title": "الهيدروكربونات الأروماتية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-12.json",
+   "audio": "audio/ch4-12.mp3",
+   "bytes": 28380,
+   "audioBytes": 2772681,
+   "jsonHash": "f7aaf7fb3d",
+   "audioHash": "295675c056"
   }
  ],
  "grades": [
