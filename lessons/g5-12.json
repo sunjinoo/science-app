@@ -220,5 +220,17 @@
     "why": "الاستطالة الرفيعة من علامات نقص الضوء."
    }
   ]
- }
+ },
+ "figures": [
+  {
+   "src": "fig-1.svg",
+   "alt": "نبات في الشمس بأوراق داكنة وساق سميكة، ونبات في الضلمة بأوراق مصفرة وساق رفيعة.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"60\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#eef4e6\" stroke=\"#8fbf6a\" stroke-width=\"2\"/><text x=\"195\" y=\"88\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"14\" fill=\"#4d7a2a\" font-weight=\"700\">في الشمس</text><path d=\"M 195 230 L 195 135\" fill=\"#3c5f20\" stroke=\"#3c5f20\" stroke-width=\"5\"/><ellipse cx=\"161\" cy=\"153\" rx=\"30.6\" ry=\"14.28\" fill=\"#4d7a2a\" stroke=\"none\" stroke-width=\"0\"/><ellipse cx=\"229\" cy=\"141\" rx=\"30.6\" ry=\"14.28\" fill=\"#4d7a2a\" stroke=\"none\" stroke-width=\"0\"/><text x=\"195\" y=\"238\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"10\" fill=\"#3c5f20\">أوراق داكنة وساق سميكة</text><rect x=\"370\" y=\"60\" width=\"270\" height=\"190\" rx=\"10\" fill=\"#fdf3e0\" stroke=\"#d8b45a\" stroke-width=\"2\"/><text x=\"505\" y=\"88\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"14\" fill=\"#8a6d1f\" font-weight=\"700\">في الضلمة</text><path d=\"M 505 230 L 505 120\" fill=\"#c9d06a\" stroke=\"#a8b04f\" stroke-width=\"4\"/><ellipse cx=\"485\" cy=\"170\" rx=\"20\" ry=\"9\" fill=\"#d9df9a\" stroke=\"none\" stroke-width=\"0\"/><ellipse cx=\"525\" cy=\"150\" rx=\"18\" ry=\"8\" fill=\"#d9df9a\" stroke=\"none\" stroke-width=\"0\"/><text x=\"505\" y=\"238\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"10\" fill=\"#8a6d1f\">أوراق مصفرة وساق رفيعة طويلة</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">النبات في الشمس بيبقى أقوى وأخضر، وفي الضلمة بيبقى ضعيف ومصفر</text></svg>"
+  },
+  {
+   "src": "fig-2.svg",
+   "alt": "شتلة مكشوفة للشمس وشتلة مغطاة بصندوق داكن.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\" role=\"img\"><rect x=\"0\" y=\"0\" width=\"700\" height=\"340\" fill=\"#fbfaf7\"/><rect x=\"60\" y=\"70\" width=\"580\" height=\"180\" rx=\"10\" fill=\"#f7f9fb\" stroke=\"#c9d3dc\" stroke-width=\"2\"/><path d=\"M 200 230 L 200 150\" fill=\"#4d7a2a\" stroke=\"#3c5f20\" stroke-width=\"5\"/><ellipse cx=\"174\" cy=\"168\" rx=\"23.400000000000002\" ry=\"10.92\" fill=\"#7fb069\" stroke=\"none\" stroke-width=\"0\"/><ellipse cx=\"226\" cy=\"156\" rx=\"23.400000000000002\" ry=\"10.92\" fill=\"#7fb069\" stroke=\"none\" stroke-width=\"0\"/><text x=\"200\" y=\"240\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#4d7a2a\" font-weight=\"700\">شتلة في الشمس</text><rect x=\"400\" y=\"110\" width=\"180\" height=\"120\" rx=\"4\" fill=\"#3a4f7a\" stroke=\"#22335a\" stroke-width=\"2\"/><text x=\"490\" y=\"150\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"12\" fill=\"#ffffff\">صندوق داكن</text><text x=\"490\" y=\"178\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"11\" fill=\"#dfe8f0\">بيغطي الشتلة</text><text x=\"350\" y=\"320\" text-anchor=\"middle\" font-family=\"Cairo,Tahoma,sans-serif\" font-size=\"15\" fill=\"#6b7783\">التجربة: شتلتين متماثلتين، واحدة في الشمس وواحدة مغطاة بصندوق داكن</text></svg>"
+  }
+ ]
 }
