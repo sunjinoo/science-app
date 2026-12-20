@@ -422,6 +422,9 @@ button { font: inherit; color: inherit; }
   border-radius: 6px;
   background: color-mix(in srgb, var(--surface-2) 75%, transparent);
   white-space: nowrap;
+  max-width: 100%;
+  overflow-x: auto;
+  vertical-align: middle;
 }
 
 .steps { margin: 0; padding: 0; list-style: none; counter-reset: st; }

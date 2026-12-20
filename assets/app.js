@@ -465,9 +465,17 @@
 
   /* ---------------- helpers ---------------- */
 
-  function esc(s) {
+  function escPlain(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  // كل جزء معزول بـLRI/PDI بيتحول لعنصر LTR مستقل ما بيتكسرش في نصه.
+  // من غير كده، لو المعادلة اتكسرت على سطرين، الكلام العربي اللي بعدها بيتقدم عليها.
+  function esc(s) {
+    return escPlain(s).replace(/\u2066([^\u2069]*)\u2069/g, function (m, inner) {
+      return '<span class="eq">' + inner + '</span>';
     });
   }
 
@@ -2071,7 +2079,7 @@
     if (!f || !f.svg) return '';
     return '<figure class="figure">' +
       '<button class="fig-btn" type="button" aria-label="كبّر الرسمة">' +
-        '<span class="fig-wrap" role="img" aria-label="' + esc(f.alt || f.title || '') + '">' + f.svg + '</span>' +
+        '<span class="fig-wrap" role="img" aria-label="' + escPlain(f.alt || f.title || '') + '">' + f.svg + '</span>' +
         '<span class="fig-zoom-icon" aria-hidden="true">+</span>' +
       '</button>' +
       (f.title && f.svg.indexOf('>' + f.title + '<') < 0 ? '<figcaption>' + esc(f.title) + '</figcaption>' : '') +
