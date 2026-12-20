@@ -1,40 +1,47 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=196');
+importScripts('./assets/version.js?v=197');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v196';
+const BUILD_STAMP = 'v197';
 
-/* الصوت بيتخدم من GitHub Pages حتى لو الموقع نفسه على استضافة تانية (surge).
-   الدومين ده هو الوحيد المسموح نتدخّل فيه من بره أصل الموقع، وبس لملفات الصوت. */
-const AUDIO_ORIGIN = 'https://sunjinoo.github.io';
-const AUDIO_PREFIX = '/science-app/audio/';
+/* المحتوى كله (المانيفست والدروس والصوت) بيتخدم من GitHub Pages حتى لو الموقع
+   نفسه على استضافة تانية (surge). الأصل ده هو الوحيد المسموح نتدخّل فيه من بره
+   أصل الموقع، وبس تحت /science-app/. */
+const CONTENT_ORIGIN = 'https://sunjinoo.github.io';
+const CONTENT_PREFIX = '/science-app/';
+const CONTENT_BASE = CONTENT_ORIGIN + CONTENT_PREFIX;
+/* نفس رقم النسخة اللي التطبيق بيحطه على روابط المحتوى، عشان مفاتيح الكاش تتطابق. */
+const CV = encodeURIComponent(CACHE);
+function contentUrl(p) { return CONTENT_BASE + String(p).replace(/^\.?\//, '') + '?v=' + CV; }
 
 /* الهيكل الأساسي: بيتحمّل مع أول فتحة. */
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=196',
-  './assets/version.js?v=196',
-  './assets/app.js?v=196',
-  './lessons/manifest.json',
-  './lessons/search.json',
+  './assets/app.css?v=197',
+  './assets/version.js?v=197',
+  './assets/app.js?v=197',
   './icon.svg',
   './manifest.webmanifest'
 ];
+
+/* المحتوى اللي بيتغير كتير: بيتجاب من أصل المحتوى مش من أصل الموقع. */
+const SHELL_CONTENT = ['lessons/manifest.json', 'lessons/search.json'];
 
 /* الدروس كلها بتتحفظ أوتوماتيك من المانيفست، فمش محتاج تضيف حاجة هنا.
    الصوت مش بيتحفظ هنا: بيتحفظ أول ما الدرس يتفتح، أو من زرار «حمّل كل الدروس». */
 async function precache() {
   const cache = await caches.open(CACHE);
   await cache.addAll(SHELL);
+  await Promise.all(SHELL_CONTENT.map((f) => cache.add(contentUrl(f)).catch(() => {})));
   try {
-    const res = await fetch('./lessons/manifest.json', { cache: 'no-cache' });
+    const res = await fetch(contentUrl('lessons/manifest.json'), { cache: 'no-cache' });
     const manifest = await res.json();
-    const files = (manifest.lessons || []).map((l) => './' + l.file.replace(/^\.?\//, ''));
+    const files = (manifest.lessons || []).map((l) => contentUrl(l.file));
     await Promise.all(files.map((f) => cache.add(f).catch(() => {})));
   } catch (e) {
     /* من غير نت في أول فتحة: الهيكل بس هو اللي بيتحفظ. */
@@ -101,8 +108,8 @@ self.addEventListener('fetch', (event) => {
 
   let url;
   try { url = new URL(req.url); } catch (e) { return; }
-  const foreignAudio = url.origin === AUDIO_ORIGIN && url.pathname.indexOf(AUDIO_PREFIX) === 0;
-  if (url.origin !== self.location.origin && !foreignAudio) return;
+  const foreignContent = url.origin === CONTENT_ORIGIN && url.pathname.indexOf(CONTENT_PREFIX) === 0;
+  if (url.origin !== self.location.origin && !foreignContent) return;
 
   /* طلبات فحص النسخة (__fresh) بتتخطى الكاش تمامًا: بنجيبها من الشبكة على طول،
      عشان الصفحة تعرف إن في نسخة جديدة بدل ما تقرا version.js القديمة من الكاش. */

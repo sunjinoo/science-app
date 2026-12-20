@@ -28,15 +28,20 @@
     var v = self.SCI_CACHE_VERSION || '0';
     return p + (p.indexOf('?') === -1 ? '?' : '&') + 'v=' + encodeURIComponent(v);
   }
-  function absPath(p) { return new URL(p, location.href).href; }
 
-  /* أصل الصوت الوحيد: الصوت بيتخدم من GitHub Pages مهما كان الموقع نفسه مستضاف
-     فين (CORS مفتوح هناك)، لأن حجم الصوت أكبر من سقف استضافة الموقع. لو حبيت
-     تغيّر مكان الصوت، ده المكان الوحيد اللي بيتغيّر. */
-  var AUDIO_BASE = 'https://sunjinoo.github.io/science-app/audio/';
+  /* أصل المحتوى الوحيد: المانيفست وملفات الدروس والصوت بيتخدموا من GitHub Pages
+     مهما كان الموقع نفسه مستضاف فين (CORS مفتوح هناك). السبب إن المحتوى بيتغيّر
+     كل شوية وحجم الصوت أكبر من سقف استضافة الموقع؛ فاللي بيفضل على استضافة
+     الموقع هو الكود بس: index.html و app.js و app.css و sw.js والأيقونات.
+     لو حبيت تغيّر مكان المحتوى، ده المكان الوحيد اللي بيتغيّر. */
+  var CONTENT_BASE = 'https://sunjinoo.github.io/science-app/';
+  function contentPath(p) {
+    return CONTENT_BASE + String(p || '').replace(/^\.?\//, '');
+  }
+  function contentUrl(p) { return avUrl(contentPath(p)); }
   function audioPath(p) {
     var s = String(p || '');
-    return AUDIO_BASE + s.slice(s.lastIndexOf('/') + 1);
+    return contentPath('audio/' + s.slice(s.lastIndexOf('/') + 1));
   }
   function audioUrl(p) { return avUrl(audioPath(p)); }
 
@@ -94,7 +99,7 @@
         if (!meta) { dlRun.failed.push(id); dlRun.done++; tick(); return step(); }
         /* كل ملف ليه مفتاح ثابت (من غير رقم نسخة) عشان يعيش بعد التحديث،
            وبصمة محتوى عشان نعرف هل اتغير فعلاً ولا لأ. */
-        var files = [{ key: absPath('./' + meta.file), url: absPath(avUrl('./' + meta.file)), hash: meta.jsonHash || '' }];
+        var files = [{ key: contentPath(meta.file), url: contentUrl(meta.file), hash: meta.jsonHash || '' }];
         if (meta.audio) files.push({ key: audioPath(meta.audio), url: audioUrl(meta.audio), hash: meta.audioHash || '' });
         var old = rec[id] || {};
         var j = 0;
@@ -152,7 +157,7 @@
         delete rec[id];
         var urls = [];
         if (meta) {
-          urls.push(absPath('./' + meta.file));
+          urls.push(contentPath(meta.file));
           if (meta.audio) urls.push(audioPath(meta.audio));
         }
         return Promise.all(urls.map(function (u) { return cache.delete(u).catch(function () {}); }));
@@ -1398,7 +1403,7 @@
     if (state.lessons[id]) return state.lessons[id];
     var meta = metaById(id);
     if (!meta) return null;
-    var res = await fetch(avUrl(meta.file), { cache: 'force-cache' });
+    var res = await fetch(contentUrl(meta.file), { cache: 'force-cache' });
     var data = await res.json();
     state.lessons[id] = data;
     return data;
@@ -2459,7 +2464,7 @@
   function loadSearchIndex() {
     if (state.searchIndex) return Promise.resolve(state.searchIndex);
     if (state.searchPending) return state.searchPending;
-    state.searchPending = fetch('lessons/search.json', { cache: 'force-cache' })
+    state.searchPending = fetch(contentUrl('lessons/search.json'), { cache: 'force-cache' })
       .then(function (r) { return r.json(); })
       .then(function (d) { state.searchIndex = d; state.searchPending = null; return d; })
       .catch(function () { state.searchPending = null; return null; });
@@ -2620,7 +2625,7 @@
     registerSW();
     bindFigZoom();
     try {
-      var res = await fetch('lessons/manifest.json', { cache: 'no-cache' });
+      var res = await fetch(contentUrl('lessons/manifest.json'), { cache: 'no-cache' });
       state.manifest = await res.json();
     } catch (e) {
       appEl.innerHTML = '<div class="empty">مش قادر أحمّل محتوى الدروس. جرّب تحديث الصفحة.</div>';
