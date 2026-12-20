@@ -1110,13 +1110,16 @@
      "lesson": "ch4-12"
     },
     {
-     "title": "الفينولات والأحماض الكربوكسيلية الأروماتية"
+     "title": "الفينولات والأحماض الكربوكسيلية الأروماتية",
+     "lesson": "ch4-13"
     },
     {
-     "title": "الأمينات الأروماتية ومركبات الآزو"
+     "title": "الأمينات الأروماتية ومركبات الآزو",
+     "lesson": "ch4-14"
     },
     {
-     "title": "فصل المركبات الأروماتية"
+     "title": "فصل المركبات الأروماتية",
+     "lesson": "ch4-15"
     },
     {
      "heading": "المسار: الأعمال"
@@ -4681,6 +4684,60 @@
    "audioBytes": 2772681,
    "jsonHash": "f7aaf7fb3d",
    "audioHash": "295675c056"
+  },
+  {
+   "id": "ch4-13",
+   "branch": "s2b-t1",
+   "order": 73,
+   "title": "الفينولات والأحماض الكربوكسيلية الأروماتية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-13.json",
+   "audio": "audio/ch4-13.mp3",
+   "bytes": 29570,
+   "audioBytes": 2615633,
+   "jsonHash": "913896665c",
+   "audioHash": "189b3ea706"
+  },
+  {
+   "id": "ch4-14",
+   "branch": "s2b-t1",
+   "order": 74,
+   "title": "الأمينات الأروماتية ومركبات الآزو",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-14.json",
+   "audio": "audio/ch4-14.mp3",
+   "bytes": 29482,
+   "audioBytes": 2709360,
+   "jsonHash": "1581635d54",
+   "audioHash": "4f5a9dead8"
+  },
+  {
+   "id": "ch4-15",
+   "branch": "s2b-t1",
+   "order": 75,
+   "title": "فصل المركبات الأروماتية",
+   "subtitle": "الفصل الرابع: المركبات العضوية",
+   "level": "الثانية بكالوريا",
+   "minutes": 45,
+   "questions": 12,
+   "pool": 12,
+   "pass": 9,
+   "file": "lessons/ch4-15.json",
+   "audio": "audio/ch4-15.mp3",
+   "bytes": 32718,
+   "audioBytes": 3106839,
+   "jsonHash": "aa6d39d73a",
+   "audioHash": "8634db86e0"
   }
  ],
  "grades": [
