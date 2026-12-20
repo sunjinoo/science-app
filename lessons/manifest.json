@@ -2272,9 +2272,9 @@
    "pass": 7,
    "file": "lessons/g6-07.json",
    "audio": "audio/g6-07.mp3",
-   "bytes": 8043,
+   "bytes": 12987,
    "audioBytes": 1072269,
-   "jsonHash": "cff4796bec",
+   "jsonHash": "54be122410",
    "audioHash": "2266425d6a"
   },
   {
@@ -2290,9 +2290,9 @@
    "pass": 7,
    "file": "lessons/g6-08.json",
    "audio": "audio/g6-08.mp3",
-   "bytes": 7766,
+   "bytes": 12695,
    "audioBytes": 1003725,
-   "jsonHash": "319265169e",
+   "jsonHash": "78dda5fbda",
    "audioHash": "fc6448b9e4"
   },
   {
@@ -2308,9 +2308,9 @@
    "pass": 7,
    "file": "lessons/g6-09.json",
    "audio": "audio/g6-09.mp3",
-   "bytes": 9366,
+   "bytes": 14465,
    "audioBytes": 1008621,
-   "jsonHash": "c0f3d1633f",
+   "jsonHash": "885408d78a",
    "audioHash": "76cba9821d"
   },
   {
@@ -2326,9 +2326,9 @@
    "pass": 7,
    "file": "lessons/g6-10.json",
    "audio": "audio/g6-10.mp3",
-   "bytes": 8313,
+   "bytes": 13186,
    "audioBytes": 818829,
-   "jsonHash": "e6300b113e",
+   "jsonHash": "7e6b5f5227",
    "audioHash": "e7a18af08b"
   },
   {
@@ -2344,9 +2344,9 @@
    "pass": 7,
    "file": "lessons/g6-11.json",
    "audio": "audio/g6-11.mp3",
-   "bytes": 8363,
+   "bytes": 14376,
    "audioBytes": 881325,
-   "jsonHash": "ecefe086bc",
+   "jsonHash": "0bc712c1ec",
    "audioHash": "6ad2a3275a"
   },
   {

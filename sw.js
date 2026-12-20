@@ -1,12 +1,12 @@
 /* كل الكاش بتاع التطبيق ده محصور في البادئة دي، عشان ميمسحش كاش أي موقع تاني
    على نفس الدومين (sunjinoo.github.io فيه مشاريع تانية). */
-importScripts('./assets/version.js?v=202');
+importScripts('./assets/version.js?v=203');
 const PREFIX = 'sci-app-';
 const CACHE = self.SCI_CACHE_VERSION;   /* المصدر الوحيد: assets/version.js */
 /* كاش التحميل اليدوي: مستقل عن كاش التطبيق، وعمره أطول منه (تحديث التطبيق مش بيمسحه). */
 const OFFLINE = 'sci-offline';
 /* سطر مولّد من سكربت النشر: بيخلي sw.js نفسه يتغيّر مع كل نشر، عشان المتصفح يلقط التحديث. */
-const BUILD_STAMP = 'v202';
+const BUILD_STAMP = 'v203';
 
 /* المحتوى كله (المانيفست والدروس والصوت) بيتخدم من GitHub Pages حتى لو الموقع
    نفسه على استضافة تانية (surge). الأصل ده هو الوحيد المسموح نتدخّل فيه من بره
@@ -22,9 +22,9 @@ function contentUrl(p) { return CONTENT_BASE + String(p).replace(/^\.?\//, '') +
 const SHELL = [
   './',
   './index.html',
-  './assets/app.css?v=202',
-  './assets/version.js?v=202',
-  './assets/app.js?v=202',
+  './assets/app.css?v=203',
+  './assets/version.js?v=203',
+  './assets/app.js?v=203',
   './icon.svg',
   './manifest.webmanifest'
 ];
