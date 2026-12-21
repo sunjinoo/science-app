@@ -2650,9 +2650,9 @@
    "pass": 7,
    "file": "lessons/p1-05.json",
    "audio": "audio/p1-05.mp3",
-   "bytes": 9983,
+   "bytes": 15659,
    "audioBytes": 1982061,
-   "jsonHash": "99c49dfa21",
+   "jsonHash": "e723438fdc",
    "audioHash": "c20651a9f9"
   },
   {
@@ -2668,9 +2668,9 @@
    "pass": 7,
    "file": "lessons/p1-06.json",
    "audio": "audio/p1-06.mp3",
-   "bytes": 9311,
+   "bytes": 14439,
    "audioBytes": 1713645,
-   "jsonHash": "277a64d917",
+   "jsonHash": "1979813e40",
    "audioHash": "fe39226970"
   },
   {
